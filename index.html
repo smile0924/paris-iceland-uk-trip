@@ -195,7 +195,7 @@ summary{cursor:pointer;font-size:18px;font-weight:700;min-height:44px;padding:8p
 <p style="margin-top:14px">沒標「固定班次」的時間都是我的建議。餐廳評分是 2026 年各網站的快照，會變動。冬季營業日和價格請訂位時再確認。</p>
 </section></div></div>
 
-<div class="band"><div class="in"><h2 class="h" data-i="book">資料來源</h2><p style="margin:14px 0 6px">餐廳來源放在每張餐廳卡的「看評論」或「官網」。營業時間是 Tripadvisor 登記的，去之前再確認一次。</p><details><summary>展開全部來源</summary><ul class="src" id="src"></ul></details></div></div>
+<div class="band"><div class="in"><h2 class="h" data-i="book">資料來源</h2><p style="margin:14px 0 6px">餐廳卡上的評分多數來自 Tripadvisor。「評論和照片」會用瀏覽器開 Google，不用下載 App，分數會跟卡片上的不同。營業時間是 Tripadvisor 登記的，去之前再確認一次。</p><details><summary>展開全部來源</summary><ul class="src" id="src"></ul></details></div></div>
 
 <script>{
 const TA='https://www.tripadvisor.com/Restaurant_Review-';
@@ -718,7 +718,11 @@ const V={
 const pic=d=>`<svg viewBox="0 0 240 262" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${C('s',120,136,96)}${V[+d.id.slice(4)]||''}</svg>`;
 const li=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
 const box=(k,t,h)=>`<section><h3>${ic(k)}${t}</h3>${h}</section>`;
-const food=(r,d,m,k)=>`<article class="r${r[8]?' top':''}">${r[8]?'<span class="pick">首選</span>':''}<div class="hn"><div class="dish">${ic(k)}</div><div><h4>${r[0]}</h4>${r[1]?`<p class="ad">${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${ic('star')}${r[2]}</b><small>${r[3]}</small></div>`:''}</div><p class="k"><b>點</b><span>${r[4]}</span></p><p class="k g"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(r[0]+' '+r[1]+' '+(m==='早餐'&&/^feb-(4|5|14)$/.test(d)?'Paris':city(d)))}">${ic('pin')}地圖與照片</a>`}${/marksandspencer|stpancras-|eurostar|relaisdelentrecote|garesetconnexions|sncf-connect|parisaeroport/.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:`<a href="${r[7]}">${ic('chat')}看評論</a>`}</div>`:''}</article>`;
+const OFF=/marksandspencer|stpancras-|eurostar|relaisdelentrecote|garesetconnexions|sncf-connect|parisaeroport/,
+rev=q=>'https://www.google.com/search?hl=zh-TW&q='+encodeURIComponent(q+' 評論'),
+town=(d,m)=>({'feb-4':m==='午餐'?'Rouen':'Paris','feb-5':m==='午餐'?'Le Mont-Saint-Michel':'Paris','feb-13':m==='晚餐'?'Paris':'Versailles','feb-14':m==='早餐'?'Paris':'London','feb-19':'CDG Airport Terminal 1'}[d]??city(d)),
+place=(r,d,m)=>[r[0],r[1].split('，')[0].replace('瑪黑區','Le Marais').replace(/\s*\d*\s*[\u3400-\u9fff].*$/,'').trim(),town(d,m)].filter(Boolean).join(' ');
+const food=(r,d,m,k)=>`<article class="r${r[8]?' top':''}">${r[8]?'<span class="pick">首選</span>':''}<div class="hn"><div class="dish">${ic(k)}</div><div><h4>${r[0]}</h4>${r[1]?`<p class="ad">${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${ic('star')}${r[2]}</b><small>${r[3]}</small></div>`:''}</div><p class="k"><b>點</b><span>${r[4]}</span></p><p class="k g"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]?`<div class="ln">${r[1]==='車上餐車'?'':(r[2]||!OFF.test(r[7])?`<a href="${rev(place(r,d,m))}">${ic('chat')}評論和照片</a>`:'')+`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`;
 $('nav').innerHTML='<a class="p" href="#todo">訂票<small>清單</small></a>'+D.map(d=>`<a class="${leg(d)}" href="#${d.id}">${d.n}<small>${d.w.slice(1,3).replace('期','週')}</small></a>`).join('');
 $('days').innerHTML=D.map(d=>{const n=+d.id.slice(4),t=T[n].split(' ');return `<section class="${leg(d)}" id="${d.id}"><div class="hd"><div class="in"><div class="tx"><span class="num">${d.n}</span><p class="wk">${d.w}</p><h2>${d.t}</h2></div>${pic(d)}</div></div>
 <div class="bd"><div class="in"><p class="lead">${d.s}</p>${d.warn?`<div class="warn">${ic('alert')}<p><b>注意：</b>${d.warn}</p></div>`:''}
