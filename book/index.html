@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>巴黎冰島英國旅行手冊</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="巴黎冰島英國旅行手冊">
+<meta property="og:description" content="2/2 到 2/19，每天的時間、交通、門票和三餐">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--noir:#1f1a1c;--body:#3d3538;--sub:#6b6064;--rouge:#c01b3f;--rose:#f3b9c4;--blush:#fcedef;--desk:#f3dade;--zinc:#4d6476;--zinc2:#a9bac6;--mist:#e9eef1;--camel:#875a2c;--camel2:#d3ab7d;--sand:#f7eee3;--line:#e6d5d8;
+--num:'Jost','Noto Sans TC',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:66px;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.75 'Noto Sans TC','Microsoft JhengHei',sans-serif;color:var(--body);background:var(--desk);counter-reset:pg}
+a{color:inherit;text-underline-offset:4px}ul,ol{list-style:none}h1,h2,h3,h4{color:var(--noir);line-height:1.4;text-wrap:balance}p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--rouge);outline-offset:3px}
+b.hi{color:var(--rouge);font-weight:700}
+.p{--t:var(--rouge);--t2:var(--rose);--tb:var(--blush);--ton:#fff;--fill:var(--rouge)}
+.i{--t:var(--zinc);--t2:var(--zinc2);--tb:var(--mist);--ton:#fff;--fill:var(--zinc)}
+.u{--t:var(--camel);--t2:var(--camel2);--tb:var(--sand);--ton:var(--noir);--fill:var(--camel2)}
+/* 封面 */
+.cover{height:calc(100svh - 54px);min-height:520px;max-height:1000px;background:var(--rose);display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:center}
+.disc{border-radius:50%;background:var(--fill,var(--rouge));color:var(--ton,#fff);display:grid;place-items:center;font-family:'Noto Serif TC',serif;font-weight:500}
+.cover .disc{width:min(62vw,330px);aspect-ratio:1;background:var(--rouge);color:#fff3f0}
+.cover h1{writing-mode:vertical-rl;color:inherit;font:500 clamp(38px,11vw,58px)/1.34 'Noto Serif TC',serif;letter-spacing:.16em;margin-top:.12em}
+.cover h1 span{display:block}
+.cover p{font:500 24px/1.45 'Noto Serif TC',serif;color:var(--noir);text-align:center;padding-bottom:52px}
+/* 索引列 */
+nav{position:sticky;top:0;z-index:20;background:var(--noir);height:54px;display:flex;overflow-x:auto;scrollbar-width:none;padding:0 max(8px,calc(50vw - 640px))}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:1 0 auto;min-width:52px;display:grid;place-items:center;align-content:center;padding:0 9px;text-decoration:none;color:#f6e6e9;font:500 16px/1.2 var(--num);border-bottom:4px solid transparent}
+nav a:hover{background:#3a3134}nav a.on{background:var(--t2);color:var(--noir);border-color:var(--t)}
+/* 書頁 */
+.spread{max-width:1280px;margin:28px auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#fff}
+.pg{padding:60px 56px 84px;position:relative;counter-increment:pg;min-width:0}
+.pg+.pg{border-left:1px solid var(--line)}
+.pg::after{content:counter(pg);position:absolute;bottom:26px;left:56px;font:500 15px/1 var(--num);color:var(--sub)}
+.pg:last-child:not(:first-child)::after{left:auto;right:56px}
+.pg.wide{grid-column:1/-1}.nb{display:inline-block}
+.pg.t1{background:var(--mist)}.pg.t2{background:var(--blush)}.pg.t3{background:var(--sand)}
+.big{font-size:32px;letter-spacing:.24em;text-indent:.24em;text-align:center;font-weight:700;margin-bottom:34px}
+.sec{font-size:23px;font-weight:700;letter-spacing:.06em}
+.ul{border-bottom:4px solid var(--rouge);padding-bottom:5px;margin-bottom:10px}
+.note{color:var(--sub);font-size:15.5px;line-height:1.7}
+.box{border:5px solid var(--noir);border-radius:26px;padding:26px 26px 20px;position:relative;margin-top:44px}
+.box>h3,.dash>h3{position:absolute;top:0;left:24px;transform:translateY(-54%);background:var(--bg,#fff);padding:0 10px;font-size:22px;font-weight:700;letter-spacing:.05em;max-width:calc(100% - 48px)}
+.t1{--bg:var(--mist)}.t2{--bg:var(--blush)}.t3{--bg:var(--sand)}
+.dash{--c:var(--rouge);border:4px dashed var(--c);border-radius:26px;padding:28px 24px 20px;position:relative;margin-top:44px}.dash>h3{color:var(--c)}
+.dash.c1{--c:var(--zinc)}.dash.c2{--c:var(--camel)}.dash.c3{--c:var(--noir)}
+.dots li{position:relative;padding-left:20px}.dots li+li{margin-top:6px}.dots li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:8px;border-radius:50%;background:var(--t,var(--rouge))}
+.nums{counter-reset:n}.nums li{counter-increment:n;position:relative;padding-left:28px}.nums li+li{margin-top:6px}.nums li::before{content:counter(n)'.';position:absolute;left:0;font:700 17px/1.75 var(--num);color:var(--noir)}
+/* 旅行資訊 */
+.info{display:grid;grid-template-columns:minmax(0,1fr) 52%;gap:24px;align-items:center}.info div+div{margin-top:26px}.info p{font-size:18px}
+.dm{width:100%;display:block}
+.fly+.fly{margin-top:44px;padding-top:40px;border-top:2px dashed var(--zinc2)}
+.fh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}.fh.r{grid-template-columns:auto minmax(0,1fr);text-align:right}
+.fh h3{font-size:27px}.fh p{font-weight:700;color:var(--noir);line-height:1.6}.fh small{display:block;font-size:15px;font-weight:400;color:var(--sub);line-height:1.6}
+.fh .hr{font:700 21px/1.5 var(--num);color:var(--rouge)}
+.term{border:4px solid var(--noir);border-radius:20px;width:148px;height:90px;position:relative;display:grid;place-items:center;font:700 46px/1 var(--num);color:var(--noir);padding-top:6px}
+.term span{position:absolute;top:0;transform:translateY(-56%);background:var(--bg,#fff);padding:0 7px;font:700 13.5px/1.4 var(--num);letter-spacing:.03em;white-space:nowrap}
+.arc{width:100%;display:block;margin:4px 0}
+.arc text{font:700 23px var(--num);fill:var(--noir)}
+/* 住宿 */
+.st{display:grid;gap:30px}.st h3{font-size:21px}.st h3 b{font:700 25px/1.2 var(--num);color:var(--t);margin-right:10px;letter-spacing:.03em}.st .d{font-weight:700;color:var(--noir)}.st .two{display:grid;grid-template-columns:minmax(0,1fr) 44%;gap:20px;align-items:center}
+.sk{width:100%;display:block}.sk text{font:700 15px 'Noto Sans TC',sans-serif}
+/* 總攬 */
+.ov{display:grid;gap:28px}.ov>li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:26px}
+.ov .disc{width:112px;height:112px;font:700 28px/1.05 var(--num);text-align:center;align-content:center}.ov .disc small{font:700 15px/1.2 var(--num);letter-spacing:.06em}
+.ov h3{font-size:24px;margin:2px 0 6px}.ov a{display:grid;grid-template-columns:66px minmax(0,1fr);gap:4px;text-decoration:none;font-weight:500;color:var(--noir);padding:5px 0;line-height:1.55}.ov a:hover{color:var(--t)}.ov a b,.ov a i{font:500 17px/1.6 var(--num)}
+/* 交通 */
+.tr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:0 -56px 36px 0}.pg:last-child .tr{margin:0 0 36px -56px}
+.tr i{height:42px;background:linear-gradient(var(--rose) 0 26%,var(--rouge) 26% 74%,var(--rose) 74%);border-radius:10px 4px 4px 10px}.tr i:last-child{border-radius:0}
+.pg:last-child .tr i{border-radius:0}.pg:last-child .tr i:last-child{border-radius:4px 60px 10px 4px}.tr .big{margin:0}
+.tk{display:grid;gap:34px}.tk li{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:24px;align-items:center}.tk li:nth-child(even){grid-template-columns:150px minmax(0,1fr)}.tk li:nth-child(even) svg{order:-1}
+.tk svg{width:100%;display:block}.tk h3{font-size:22px}.tk .w{display:flex;flex-wrap:wrap;gap:0 14px;font-weight:700;color:var(--noir);font-size:16px}.tk .w b{color:var(--rouge)}.tk .w span+b::before{content:"";}
+.busb{display:grid;grid-template-columns:minmax(0,1fr) 46%;gap:18px;align-items:center}.busb svg{width:100%;display:block}.busb text{font:700 19px 'Noto Sans TC',sans-serif}
+/* 車次 */
+.rl{display:grid;gap:18px}.rl li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:start}.rl time{font:700 21px/1.4 var(--num);color:var(--noir)}.rl time a{text-decoration:none}.rl h3{font-size:19px;color:var(--rouge)}.rl li:nth-child(3n+2) h3{color:var(--zinc)}.rl li:nth-child(3n) h3{color:var(--camel)}.rl p{font-weight:500;color:var(--body)}.rl p b{font:700 18px/1.6 var(--num);color:var(--noir)}
+.cut{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;margin:6px -56px 26px}.cut::before,.cut::after{content:"";border-top:6px dashed var(--c,#e58c9f)}
+.cut h2,.cut h3{font-size:28px;font-weight:900;color:var(--ct,var(--rouge));letter-spacing:.08em}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:center}.tri .rd{width:min(100%,128px);margin:0 auto 10px}.tri b{display:block;color:var(--noir);line-height:1.5}.tri a{font:500 15px var(--num)}
+.cost li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);line-height:1.5}.cost b{font:700 18px/1.5 var(--num);color:var(--noir);white-space:nowrap}
+.cost .sum{border:0;border-top:4px solid var(--noir);margin-bottom:26px;font-weight:700;color:var(--noir)}.cost .sum b{font-size:27px;line-height:1.2;color:var(--rouge)}
+/* 清單 */
+.ck{columns:2;column-gap:56px}.ck li{border-bottom:1px solid var(--line);break-inside:avoid}.ck label{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding:12px 0;cursor:pointer}.ck input{appearance:none;width:28px;height:28px;border:3px solid var(--noir);border-radius:50%;margin-top:1px;cursor:pointer;background:#fff}.ck input:checked{background:var(--rouge);border-color:var(--rouge);box-shadow:inset 0 0 0 5px #fff}
+.ck span>b{display:block;color:var(--noir);line-height:1.55}.ck small{font-size:15.5px;line-height:1.65;display:block;color:var(--body)}.ck input:checked+span{opacity:.55}.ck input:checked+span b{text-decoration:line-through}
+.bar{height:10px;background:#fff;border-radius:5px;overflow:hidden;margin:10px 0 14px}.bar i{display:block;height:100%;width:0;background:var(--rouge);transition:width .3s}
+/* 章節 */
+.chap{display:grid;align-content:center;justify-items:center;text-align:center;min-height:560px}.chap .disc{width:250px;height:250px;font-size:52px;letter-spacing:.16em;text-indent:.16em}
+.chap p{margin-top:44px;font:500 22px/1.6 'Noto Serif TC',serif;color:var(--noir)}
+.pg.mp{padding:0;display:grid;grid-template-rows:auto 1fr;background:var(--tb)}.mp h3{padding:40px 56px 18px;font-size:23px}.mp h3 small{display:block;font-size:15.5px;font-weight:400;color:var(--sub)}.mp svg{width:100%;height:100%;display:block;align-self:end}
+.mp .pg0{height:70px}
+.mp text{font:700 13.5px 'Noto Sans TC',sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.mp text tspan{font:700 13px Jost,sans-serif}.mp a{text-decoration:none}.mp a:hover text{text-decoration:underline}
+/* 每日封面 */
+.pic{margin:-60px -56px 30px;background:var(--sky)}.pic svg{display:block;width:100%}
+.day h2{font-size:31px;font-weight:700}.dt{font:700 18px/1.6 var(--num);color:var(--t);margin:4px 0 24px}
+.cov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-bottom:12px}
+.br{position:relative}.br::before{content:"";position:absolute;left:66px;top:6px;bottom:6px;width:3px;background:var(--noir)}
+.br li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:24px;padding:3px 0 15px;line-height:1.45}.br time{font:700 17px/1.45 var(--num);color:var(--noir);text-align:right}.br time small{display:block;font-size:13.5px;font-weight:500;color:var(--sub);line-height:1.1}.br b{color:var(--noir);font-size:17.5px}
+.sb{border-left:7px solid var(--noir);padding-left:20px}.sb h3{font-size:21px;margin-bottom:4px}.sb ul{margin-bottom:20px}.sb li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 10px;line-height:1.6;border-bottom:1px solid var(--line);padding:4px 0}.sb li b{color:var(--t);font-family:var(--num)}.sb p{font-size:16.5px}
+.blk{margin-top:30px}.blk h3{font-size:21px;margin-bottom:8px}
+/* 時間軸 */
+.tl{position:relative;padding-left:32px}.tl::before{content:"";position:absolute;left:7px;top:12px;bottom:0;width:5px;background:var(--noir)}
+.tl>li{position:relative;padding-bottom:6px}
+.tl .s::before{content:"";position:absolute;left:-32px;top:7px;width:19px;height:19px;border-radius:50%;background:#fff;border:5px solid var(--fill)}.tl .s.fix::before{background:var(--fill)}
+.tl .s{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;align-items:start}
+.tl time{font:700 23px/1.4 var(--num);color:var(--noir);display:block}.tl time small{font-size:16px;font-weight:500;margin-right:4px}.tl time em{font:700 14px/1.5 'Noto Sans TC',sans-serif;border:2px solid var(--t);color:var(--t);border-radius:12px;padding:0 9px;margin-left:10px;vertical-align:3px;white-space:nowrap}
+.tl h4{font-size:21px;font-weight:700}.tl .fix h4{color:var(--t)}.tl .ln{display:block;font:500 15px/1.5 var(--num);color:var(--sub)}.tl .s p{margin-top:3px}
+.rd{display:grid;place-items:center;border-radius:50%;background:var(--tb);aspect-ratio:1;width:64px;flex:none;overflow:hidden}.rd .ic{width:62%;height:62%}
+.go{display:flex;gap:9px;align-items:center;color:var(--sub);font-size:15.5px;line-height:1.5;padding:7px 0 15px!important}.go .ic{width:22px;height:22px}
+.tl .end{padding:6px 0 0;font-size:15.5px;color:var(--sub);line-height:1.6}
+/* 吃 */
+.ml{font-size:22px;border-bottom:4px solid var(--t);padding-bottom:4px;margin:0 0 20px}.ml+*{margin-top:0}.fd+.ml{margin-top:44px}
+.fd{display:grid;gap:34px 44px;grid-template-columns:repeat(3,minmax(0,1fr))}.fd>li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 18px;align-content:start;align-items:center}.fd .rd{width:92px}.fd .bd{grid-column:1/3}
+.fd h4{font-size:19.5px;overflow-wrap:anywhere}.fd h4 em{font:700 14px/1.6 'Noto Sans TC',sans-serif;background:var(--rouge);color:#fff;border-radius:12px;padding:1px 10px;margin-right:8px;white-space:nowrap;vertical-align:2px}
+.fd .sc{font-size:14.5px;line-height:1.4;color:var(--sub)}.fd .sc b{font:700 23px/1.3 var(--num);color:var(--t);white-space:nowrap;margin-right:4px}
+.fd .ad{font-size:15px;line-height:1.5;color:var(--sub)}
+.fd .re{margin:12px 0 6px;line-height:1.6;color:var(--rouge);font-weight:700}.fd .re small{font-weight:500;font-size:14.5px;color:var(--sub)}.fd .re span{display:inline}.fd .re i{font-style:normal;font-size:14.5px;color:var(--noir);display:block}
+.fd .gx{font-size:16px;line-height:1.65}.fd .gx b{color:var(--noir)}
+.fd .lk{display:flex;gap:18px;margin-top:4px}.fd .lk a{display:inline-flex;gap:7px;align-items:center;min-height:44px;font-weight:700;color:var(--noir)}.fd .lk .ic{width:20px;height:20px}
+/* 小故事 */
+.sto{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;align-items:center}.sto .rd{width:92px;--t:var(--c)}.sto.rv{grid-template-columns:minmax(0,1fr) 92px}.sto.rv .rd{order:2}.sto b{display:block;color:var(--c);font:700 16px/1.5 var(--num)}
+.dash h3 small{font-size:15px;font-weight:500}
+.bye{display:grid;justify-items:center;text-align:center;gap:26px;padding:64px 0 20px}.bye .disc{width:210px;height:210px;font-size:44px;letter-spacing:.16em;text-indent:.16em}
+.src{columns:2;column-gap:28px;font-size:15px;line-height:1.55;margin-top:14px}.src li{break-inside:avoid;padding:5px 0}summary{cursor:pointer;font-weight:700;color:var(--noir);padding:12px 0;min-height:44px}
+/* 圖示與插畫 */
+.ic{width:24px;height:24px;flex:none;display:block}
+.ic .m{fill:var(--t,var(--rouge))}.ic .l{fill:var(--t2,var(--rose))}.ic .d{fill:#fff}.ic .y{fill:#e0a94f}
+.ic .ls,.ic .ds,.ic .ys{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.ic .ls{stroke:var(--t2,var(--rose))}.ic .ds{stroke:#fff;stroke-width:1.8}.ic .ys{stroke:#e0a94f}
+.pic .a{fill:var(--a)}.pic .b{fill:var(--b)}.pic .c{fill:var(--k)}.pic .y{fill:var(--y)}.pic .w{fill:#fff}
+.pic [class^=l]{fill:none;stroke-linecap:round;stroke-width:3}.pic .lb{stroke:var(--b)}.pic .lc{stroke:var(--k)}.pic .lw{stroke:#fff}.pic .la{stroke:var(--a)}
+.p{--sky:#f9d3da;--orb:#fdf0f1;--h1:#c01b3f;--h2:#e98fa2;--a:#f3b9c4;--b:#d9798d;--k:#1f1a1c;--y:#f0c987}
+.i{--sky:#c6d3dc;--orb:#eef3f5;--h1:#4d6476;--h2:#8ea4b3;--a:#b7c7d2;--b:#7f97a8;--k:#26242a;--y:#f3b9c4}
+.u{--sky:#ecd9c2;--orb:#fbf5ec;--h1:#1f1a1c;--h2:#c99d6b;--a:#dfc19c;--b:#b98a57;--k:#c01b3f;--y:#f3b9c4}
+@media(max-width:899px){
+.spread{display:block;background:none;margin:0 0 12px}.pg{padding:44px 22px 70px;background:#fff}.pg+.pg{border:0;margin-top:12px}
+.pg::after,.pg:last-child:not(:first-child)::after{left:0;right:0;text-align:center;bottom:26px}
+.big{font-size:28px;margin-bottom:28px}.info{grid-template-columns:1fr}.info .dm{max-width:320px;margin:auto}
+.tr{margin-right:-22px}.pg:last-child .tr{margin-left:-22px}.cut{margin-inline:-22px;gap:14px}.pic{margin:-44px -22px 26px}.mp h3{padding:36px 22px 14px}
+.pg.mp{padding:0 0 60px}.chap{min-height:470px}.chap .disc{width:210px;height:210px;font-size:44px}
+.day h2{font-size:27px}.box,.dash{padding-inline:18px;border-radius:22px}.box>h3,.dash>h3{left:16px;max-width:calc(100% - 32px);font-size:20px}
+.src,.ck{columns:1}.fd{grid-template-columns:1fr;gap:30px}}
+@media(max-width:520px){
+.cov{grid-template-columns:1fr;gap:28px}.st .two{grid-template-columns:1fr}.st .sk{max-width:300px}
+.tk li,.tk li:nth-child(even){grid-template-columns:minmax(0,1fr) 98px;gap:16px}.tk li:nth-child(even){grid-template-columns:98px minmax(0,1fr)}
+.busb{grid-template-columns:1fr}.busb svg{max-width:300px;margin:auto}
+.ov>li{grid-template-columns:78px minmax(0,1fr);gap:16px}.ov .disc{width:78px;height:78px;font-size:21px}.ov .disc small{font-size:12.5px}.ov a{grid-template-columns:58px minmax(0,1fr)}
+.fd>li{grid-template-columns:78px minmax(0,1fr);gap:0 16px}.fd .rd{width:78px}.tl{padding-left:29px}.tl .s::before{left:-29px}.rd{width:54px}
+.sto,.sto.rv{grid-template-columns:70px minmax(0,1fr);gap:14px}.sto.rv{grid-template-columns:minmax(0,1fr) 70px}.sto .rd{width:70px}
+.term{width:134px;height:80px;font-size:40px}.big{letter-spacing:.18em;text-indent:.18em}.tr{gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="cover" id="top"><div class="disc"><h1><span>巴黎</span><span>冰島</span><span>倫敦</span></h1></div><p>冬<br>2027</p></header>
+<nav id="nav" aria-label="頁面索引"></nav>
+<template id="feeSrc"><p style="margin-bottom:8px">每人，非歐盟成人價。</p><ul class="cost">
+<li><span>羅浮宮</span><b>€32</b></li><li><span>聖禮拜堂（有網站稱 2027 年為 €23）</span><b>€22</b></li><li><span>加尼葉歌劇院</span><b>€25</b></li>
+<li><span>奧賽週四晚間票（各站寫 €10 或 €12）</span><b>€12</b></li><li><span>凡爾賽宮全區票</span><b>€27</b></li><li><span>聖米歇爾山修道院</span><b>€13</b></li>
+<li><span>雷恩到聖米歇爾山巴士來回，起價</span><b>€25</b></li><li><span>魯昂大鐘樓</span><b>€7.85</b></li><li><span>Navigo 週票（2/1 到 2/7）</span><b>€33.40</b></li>
+<li class="sum"><span>法國合計約</span><b>€197</b></li>
+<li><span>英國 ETA</span><b>£20</b></li><li><span>倫敦塔</span><b>£38</b></li><li><span>西敏寺</span><b>£32</b></li><li><span>倫敦交通，5 天都用到 1 到 3 區上限</span><b>£52.50</b></li><li><span>劍橋來回火車，提早訂</span><b>£30.40</b></li><li><span>國王學院禮拜堂（提早訂 £15.75 起）</span><b>£17</b></li>
+<li class="sum"><span>英國合計約</span><b>£189.90</b></li></ul>
+<p class="note">未含：巴黎到雷恩火車（12/25 查到來回每人 €68 起）、魯昂火車（12/25 查到來回 €24）、遊船（約 €15 到 €20）、Eurostar（12/25 查到來回 £130.50）、2/12 之後的巴黎車票、寄行李、住宿、自理的餐費。雪橇犬自費 €300。博物館通行證要連續天數使用，這份行程不划算。</p>
+</template><template id="missSrc"><section class="dash c3"><h3>還缺這些資料</h3>
+<p>補上這幾項，才能把時間寫準：</p>
+<ul class="dots" style="margin:8px 0 12px">
+<li>冰島團說明會資料：最後搭 FI543 還是 FI545、集合時間、2/12 幾點離開飯店</li><li>Eurostar 訂了沒，實際搭哪一班</li><li>巴黎住宿的入住時間，2/2 早上能不能先放行李</li></ul>
+<p>沒標「固定班次」的時間都是我的建議。餐廳評分是 2026 年各網站的快照，會變動。冬季營業日和價格請訂位時再確認。</p>
+</section></template>
+<main id="book"></main>
+<footer class="spread" style="grid-template-columns:1fr"><article class="pg"><h2 class="big">資料來源</h2><p>餐廳卡上的評分多數來自 Tripadvisor。「網路推薦點」是整理網路評論、美食網站和旅遊文章常提到的菜，附上原文方便點餐。有些文章是幾年前的，菜單可能換過。標「可以點」的，是沒查到有人特別推薦。營業時間是 Tripadvisor 登記的，去之前再確認一次。</p><details><summary>展開全部來源</summary><ul class="src" id="src"></ul></details></article></footer>
+<script>{
+const TA='https://www.tripadvisor.com/Restaurant_Review-';
+const todo=[
+['t0','2/5 巴黎到雷恩火車','去程 06:45 OUIGO，回程 18:35 TGV INOUI。12/25 查到每人 €19 和 €49 起，越晚越貴。','https://www.sncf-connect.com/en-en/train/timetables/paris/rennes'],
+['t1','2/5 Keolis 巴士','火車訂好後馬上訂 08:45 去、16:45 回。','https://keolis-armor.com/en/r2Y-Going-to-Mont-Saint-Michel.html'],
+['e1','英國 ETA','每人 £20。只在英國政府官網或官方 App 辦。','https://www.gov.uk/eta'],
+['e2','Eurostar 2/14 去、2/18 回','去程 10:02，回程 16:31。12/25 查到標準艙 £56.50 和 £74，越晚越貴。10:32 那班已經買不到。','https://www.eurostar.com/'],
+['t9','問冰島旅行社','2/7 幾點在第 1 航廈哪裡集合，最後搭 FI543 還是 FI545。2/14 離團要不要辦手續。冰洞取消怎麼退費。',''],
+['b1','2/7 寄行李','用 Gare du Nord 站內的寄物處，每天 06:15 到 23:15，最多放 15 天。每件前 24 小時 €9.50，之後每 24 小時 €6。官網說有時會額滿。','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/consignes-conciergerie'],
+['e3','2/18 戴高樂機場旁飯店','選 Roissypôle 區，走路就到 RER 和 CDGVAL。',''],
+['t2','2/3 羅浮宮 16:00','只在官網買。','https://ticket.louvre.fr/en'],
+['t3','2/3 聖禮拜堂 09:00','選第一個時段。','https://www.sainte-chapelle.fr/en/visit/practical-information'],
+['t4','2/3 歌劇院 11:00 左右','官網只開放未來 30 天，2/3 的票約 1/4 上架。現場不賣票，買了不能退換。當天可能因排練不開放，先看日曆。','https://www.operadeparis.fr/en/visits/palais-garnier'],
+['t5','2/4 奧賽 18:30 到 19:00','週四晚間票，整修期間要選時段。','https://www.musee-orsay.fr/en'],
+['t6','2/13 凡爾賽宮 09:00','買 €27 的 Passport，宮殿、花園、特里亞農都能進。','https://en.chateauversailles.fr/plan-your-visit/tickets-and-prices'],
+['t7','2/4 魯昂來回火車','去程 08:40，回程 16:01，12/25 查到各 €12。去程這個價格只剩 3 個位子。','https://www.sncf-connect.com/'],
+['e4','2/16 倫敦塔 09:00、2/15 西敏寺 13:15','期中假人多，先訂時段。','https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/'],
+['e7','2/17 劍橋火車','去程 King\u0027s Cross 09:54，回程 Cambridge 19:13，單程都是 £15.20 起。','https://www.nationalrail.co.uk/'],
+['e6','2/17 國王學院禮拜堂','官網日曆目前只排到 2/7，1 月底先查 2/17 有沒有開再訂。早鳥價每週日晚上截止，最晚 2/14 晚上買。','https://www.kings.cam.ac.uk/opening-times-and-tickets'],
+['e5','Sky Garden 免費票','2/16 的票約 1/25 上架。','https://skygarden.london/'],
+['t8','餐廳訂位','2/2 Le Reflet、Sourire Galande。2/4 Paul-Arthur、Les Antiquaires。2/5 La Ferme Saint-Michel。2/6 La Bossue。2/13 La Riotte。2/14 Blacklock Soho。2/15 Buckingham Arms。2/17 The Cambridge Chop House。',''],
+['t10','聖母院免費預約','約前兩天才開放，也可以不預約直接排隊。','https://resa.notredamedeparis.fr/'],
+['x1','1 月底和出發前一天查罷工','法國交通罷工要提早約 5 天公告，12/25 沒查到 2 月的日期。倫敦地鐵 2/17 到 2/18 多數網站還列著，也有一個說已暫停，以交通局公告為準。','https://tfl.gov.uk/status-updates/strikes']];
+
+const D=[
+{id:'feb-2',n:'2/2',w:'星期二',t:'抵達、瑪黑區、聖母院、拉丁區',s:'前一晚 23:05 從桃園第 2 航廈起飛，直飛 15 小時 40 分。全天不排有時段的門票，走不動就從後面開始刪。',
+tl:[['07:45','BR87 抵達戴高樂機場第 1 航廈','入境加領行李抓 1.5 到 2 小時。第一次登記指紋和臉部會比較久。',1],
+['約 09:30','機場進市區','搭免費的 CDGVAL 到 Aéroport Charles de Gaulle 1 站，在站內買 Navigo 週票，再搭 RER B 到 Gare du Nord，轉 5 號線坐 3 站到 République，走約 5 分鐘到住宿。'],
+['約 10:50','到住宿放行李','這個時間通常還不能入住，先確認能不能放。不能放的話，轉車時就寄在 Gare du Nord 站內，4 到 12 小時每件 €7.50。'],
+['約 11:00','早餐','前兩間從住宿走 8 到 9 分鐘，第三間在往瑪黑區的路上。'],
+['約 12:30','瑪黑區午餐','首選從住宿走約 11 分鐘，開到 15:00。早餐吃得飽，就改成 13:00 後再吃。'],
+['約 13:45','孚日廣場、瑪黑區巷弄','從孚日廣場往西走到市政廳。經過 14 Rue des Rosiers，可以買 Murciano 的起司蛋糕當點心。'],
+['約 15:00','市政廳外觀、聖路易島','過橋就到，從島尾看聖母院背面。'],
+['約 16:00','聖母院入內','週二開到 19:00，最後入場是關門前 30 分鐘。免費。'],
+['約 17:30','聖米歇爾廣場、拉丁區、萬神殿外觀','萬神殿在坡上，累了可以改 2/6 從盧森堡公園走過去。'],
+['約 19:00','拉丁區晚餐','首選和 Maison Cluny 都是 19:00 才開，先訂第一個時段。'],
+['約 20:30','回住宿','Saint-Michel 搭 4 號線直達 Strasbourg–Saint-Denis，走約 9 分鐘。']],
+tr:['巴黎前五晚住 3 區。最近的是 3 號線 Temple 站，走約 2 分鐘；République 站約 5 分鐘，Strasbourg–Saint-Denis 站約 9 分鐘。','RER B 含在 Navigo 週票內，在機場就買好。','市區這一天幾乎都用走的。'],
+tip:['聖母院傍晚去，能看到白天和點燈後兩種樣子。','聖母院沒有付費快速票。有人賣就是假的或轉賣免費票。','晚餐 19:00 一開店就吃，晚上早睡調時差。'],
+bk:'下雨或太累：只留午餐和聖母院，拉丁區改到 2/6。',
+f:{'早餐':[
+['46 & 3rd','46 Rue de Turbigo','4.6','約 290 則','鬆餅佐鹹焦糖|Pancakes、班尼迪克蛋|Œufs bénédicte、酪梨吐司|Avocado toast','現做、份量足，週二 09:00 開','店小，早午餐套餐不便宜',TA+'g187147-d15037745-Reviews-46_3RD_Paris-Paris_Ile_de_France.html',1],
+['Kitchen','74 Rue des Gravilliers','4.3','約 240 則','鬆餅|Pancakes、香蕉蛋糕|Banana bread、酪梨吐司|Avocado toast','出餐快，咖啡評價好，週二 08:00 開','人多，氣氛分數 3.9',TA+'g187147-d3436528-Reviews-Kitchen-Paris_Ile_de_France.html'],
+['Le Peloton Café','17 Rue du Pont Louis-Philippe','4.4','約 220 則','白咖啡|Flat white、番茄山羊起司可頌|Croissant tomate chèvre、火腿蛋起司格子鬆餅|Waffle','咖啡評價最好，店員親切','離住宿較遠，適合先走去瑪黑區再喝',TA+'g187147-d9464720-Reviews-Le_Peloton_Cafe-Paris_Ile_de_France.html']],
+'午餐':[['Le Reflet','11 Rue de Braque','4.8','約 230 則','韭蔥義大利餃佐起司醬|Ravioles de poireaux、羊肉料理|Agneau、每日魚料理|Poisson du jour','週二中午 12:00 到 15:00 有開，服務分數 4.9','評論數不多，先訂位比較穩',TA+'g187147-d19122276-Reviews-Le_Reflet-Paris_Ile_de_France.html',1],
+['Breizh Café','瑪黑區','4.0','1,756 則','火腿起司蛋可麗餅|Galette complète、鹹奶油焦糖可麗餅|Caramel beurre salé、蘋果氣泡酒|Cidre','食材好，酒單選擇多','偏貴，服務不穩',TA+'g187147-d968731-Reviews-Breizh_Cafe_Le_Marais-Paris_Ile_de_France.html'],
+['L\u0027As du Fallafel','瑪黑區','4.2','5,000 多則','炸鷹嘴豆餅口袋餅|Fallafel、炸雞排三明治|Schnitzel、鷹嘴豆泥|Houmous','便宜、快速','人氣高，避開正午',TA+'g187147-d718129-Reviews-L_As_du_Fallafel-Paris_Ile_de_France.html']],
+'晚餐':[['Sourire Galande','27 Rue Galande','4.6','約 1,040 則','起司可樂餅|Croquettes de fromage、牛肋|Beef ribs、朝鮮薊山羊起司千層麵|Lasagnes artichaut chèvre','小盤分享，兩人剛好','店小，要訂位',TA+'g187147-d8029808-Reviews-SOURIRE_GALANDE_tapas_francaises-Paris_Ile_de_France.html',1],
+['La Petite Bouclerie','33 Rue de la Harpe','4.8','Google 約 9,870 則','義式鹹可麗餅|Galette Italienne、Casino 鹹可麗餅|Galette Casino、洋蔥湯|Soupe à l\u0027oignon','價格親民，出餐快','店小且擠，沒查到營業時間，先打電話問','https://www.yelp.com/biz/la-petite-bouclerie-paris'],
+['Maison Cluny','拉丁區，克魯尼博物館旁','4.8','664 則','栗子湯|Soupe de châtaignes、雞肝醬|Foies de volaille、巧克力慕斯|Mousse au chocolat','服務溫暖','有人覺得調味淡、等餐久',TA+'g187147-d24142615-Reviews-Maison_Cluny-Paris_Ile_de_France.html']]}},
+
+{id:'feb-3',n:'2/3',w:'星期三',t:'聖禮拜堂、歌劇院、羅浮宮夜間',s:'羅浮宮週三開到 21:00，所以白天先走戶外，天黑後再進館。',
+tl:[['約 07:50','出門吃早餐','首選從住宿走約 8 分鐘，07:30 開。吃完 08:35 前上車。'],
+['09:00','聖禮拜堂','Strasbourg–Saint-Denis 搭 4 號線，5 站直達 Cité。準時到就好，早到也不能先進。約 1 小時。'],
+['約 11:00','加尼葉歌劇院入內','從 Châtelet 搭 7 號線到 Opéra。看大樓梯和大廳。'],
+['約 12:30','歌劇院附近午餐',''],
+['約 14:00','凡登廣場、杜樂麗花園、協和廣場','從歌劇院一路往南走，趁天亮拍照。'],
+['約 16:00','羅浮宮','從協和廣場走回來，或搭 1 號線到 Palais Royal–Musée du Louvre。抓 3 到 4 小時。'],
+['約 20:00','羅浮宮附近晚餐',''],
+['約 21:30','回住宿','走到 Bourse 站，搭 3 號線直達 Temple。']],
+tr:['4 號線 Strasbourg–Saint-Denis 到 Cité，7 號線 Châtelet 到 Opéra，1 號線 Concorde 到 Palais Royal。','全部含在 Navigo 週票內。'],
+tip:['羅浮宮路線：勝利女神、義大利繪畫、711 室蒙娜麗莎，再到米洛的維納斯。','羅浮宮出館後不能再進，先吃點東西再入場。','聖禮拜堂直接上二樓看彩繪玻璃，早上人較少。','歌劇院觀眾席可能因排練關閉，買票也不保證看得到。'],
+bk:'歌劇院 2/3 不開放：改 2/6 約 14:30 去，再到聖日耳曼。下雨：跳過花園，提早到 15:00 進羅浮宮（訂票時就選好時段）。',
+f:{'早餐':[
+['BO&MIE Saint-Martin','359 Rue Saint-Martin','4.7','約 120 則','巧克力紐約捲|New York roll、香草布丁塔|Flan vanille、巧克力麵包|Pain au chocolat','07:30 開，走到 4 號線約 2 分鐘，直達聖禮拜堂','評論數不多',TA+'g187147-d19450078-Reviews-BO_MIE_Saint_Martin-Paris_Ile_de_France.html',1],
+['La Favorite Turbigo','75 Rue de Turbigo','4.3','約 380 則','鬆餅|Pancakes、蛋料理|Œufs、焦糖布里歐吐司|Brioche perdue','離住宿最近，走約 2 分鐘，服務評價好','08:00 才開，要吃快一點；評價有落差',TA+'g187147-d5954432-Reviews-La_Favorite_Turbigo-Paris_Ile_de_France.html'],
+['Boulangerie du Sentier','47 Rue du Caire','第 1 名','2026 大巴黎奶油可頌賽','得獎奶油可頌|Croissant au beurre、巧克力麵包|Pain au chocolat','今年得獎店，07:00 開','走約 15 分鐘；Tripadvisor 只有 5 則評論','https://www.paristourism.org/best-croissants-paris/']],
+'午餐':[['Bistro Volnay','8 Rue Volney','4.3','546 則','香橙焦糖布丁|Crème caramel、鯛魚薄片|Carpaccio de daurade、干貝|Saint-Jacques','餐點和酒單都受好評','價位偏高',TA+'g187147-d2164367-Reviews-Bistro_Volnay-Paris_Ile_de_France.html',1],
+['Le Mesturet','77 Rue de Richelieu','4.2','1,925 則','紅酒燉牛肉|Bœuf bourguignon、白醬燉小牛|Blanquette de veau、榛果奶油泡芙|Paris-Brest','這一區很划算，份量足','吵，品質時好時壞',TA+'g187147-d719159-Reviews-Le_Mesturet-Paris_Ile_de_France.html'],
+['Le Petit Vendôme','Rue des Capucines','4.1','610 則','火腿奶油三明治|Jambon-beurre、火腿康塔爾起司三明治|Jambon cantal','快速又道地','中午很擠，座位留給點正餐的人',TA+'g187147-d1146488-Reviews-Le_Petit_Vendome-Paris_Ile_de_France.html']],
+'晚餐':[['Bistrot Victoires','勝利廣場旁','4.3','1,845 則','油封鴨|Confit de canard、烤田螺|Escargots、反烤蘋果塔|Tarte Tatin','經典菜色齊全','桌距近，忙時出餐慢',TA+'g187147-d1095940-Reviews-Bistrot_Victoires-Paris_Ile_de_France.html',1],
+['Kodawari Ramen Tsukiji','12 Rue de Richelieu','4.1','約 490 則','沙丁魚拉麵|Sardine、鯛魚白湯拉麵|Paitan','走路就到，開到 23:00','要排隊，有人嫌鹹',TA+'g187147-d17522807-Reviews-Kodawari_Ramen_Tsukiji-Paris_Ile_de_France.html'],
+['Au Pied de Cochon','6 Rue Coquillière','3.6','約 5,000 則','焗烤洋蔥湯|Soupe à l\u0027oignon、烤豬腳|Pied de cochon、韃靼生牛肉|Steak tartare','開到深夜','評分普通，只當備案',TA+'g187147-d695114-Reviews-Au_Pied_de_Cochon-Paris_Ile_de_France.html']]}},
+
+{id:'feb-4',n:'2/4',w:'星期四',t:'魯昂一日，晚上奧賽美術館',s:'奧賽週四開到 21:45。隔天要早起，晚上 20:30 前離館。',
+warn:'魯昂大教堂平日 12:00 到 14:00 休息，大鐘樓冬天 14:00 才開。順序不要對調。',
+tl:[['約 07:20','出門','Temple 搭 3 號線直達 Saint-Lazare，約 15 分鐘。'],
+['約 07:45','車站附近早餐','08:25 前回到車站找月台。'],
+['08:40','Saint-Lazare 出發','直達的 NOMAD RÉSA，09:55 到 Rouen Rive Droite。趕不上的話，下一班 10:11 開，11:44 到，大教堂就要改到 14:00 後。',1],
+['約 10:15','魯昂大教堂','從 Rouen Rive Droite 站步行過去。冬季平日 07:30 到 12:00、14:00 到 18:00，免費，裡面沒暖氣。'],
+['約 11:30','聖馬克盧區、老城木屋','邊走邊拍，走到大鐘街。'],
+['約 12:15','午餐',''],
+['14:00','大鐘樓登頂','€7.85。冬季同時限 19 人，一開門就上去。'],
+['約 15:00','舊市集廣場、聖女貞德教堂','聖女貞德受刑的地點，教堂造型很特別。15:35 前往車站走。'],
+['16:01','搭火車回巴黎','NOMAD RÉSA 直達，17:23 到 Saint-Lazare。沒趕上就搭 16:12，17:48 到，要另外買票。',1],
+['約 18:30','奧賽美術館','12 號線 Saint-Lazare 直達 Solférino。先上頂樓看印象派和大時鐘。'],
+['約 20:30','奧賽附近晚餐','首選走約 5 分鐘，先訂位。'],
+['約 22:00','回住宿','12 號線到 Saint-Lazare，轉 3 號線到 Temple，約 35 分鐘。明天 05:25 要出門，早點睡。']],
+tr:['3 號線 Temple 到 Saint-Lazare 直達，不用轉車。','火車不含在 Navigo 週票內，要另買。','官方施工日曆顯示這條線 2 月只有週末施工，今天不受影響。'],
+tip:['必買：諾曼第蘋果酒、蘋果白蘭地、焦糖。','先看莫內畫過的大教堂正面，晚上到奧賽找同一座教堂的畫。','今晚先買好明天早餐，行李也先收好。'],
+bk:'火車誤點：奧賽最晚 20:00 前到，否則改 2/6 下午。',
+f:{'早餐':[
+['Boulangerie Grand Opéra','13 Rue de Mogador','4.0','約 90 則','杏仁可頌|Croissant aux amandes、巧克力麵包|Pain au chocolat','06:30 開，走到車站 9 分鐘','近幾年的評論很少',TA+'g187147-d5517410-Reviews-Boulangerie_Grand_Opera-Paris_Ile_de_France.html',1],
+['Bread & Co','Gare Saint-Lazare 車站內，面對 12 號月台','','','~咖啡|Café、可頌|Croissant','06:00 開，最不怕趕不上車','沒查到評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-saint-lazare/services-commerces/bread-co'],
+['Lazare','Gare Saint-Lazare 站前','3.9','約 2,020 則','可頌配咖啡|Café croissant、早餐套餐|Petit déjeuner','平日 07:30 開，可以坐下來吃','性價比 3.5，要留意火車時間',TA+'g187147-d4698107-Reviews-Lazare_Paris-Paris_Ile_de_France.html']],
+'午餐':[['Paul-Arthur','23/25 Place de la Pucelle','4.7','106 則','諾曼第海鮮湯|Bouillabaisse normande、墨魚佐培根蛋醬|Tagliatelles de seiche、黑巧克力慕斯|Mousse au chocolat','必比登推介，服務好','中午只有套餐，要訂位',TA+'g187191-d25309730-Reviews-Paul_Arthur_Restaurant-Rouen_Seine_Maritime_Haute_Normandie_Normandy.html',1],
+['Café Hamlet','聖馬克盧庭院內','4.1','約 220 則','手撕牛尾漢堡|Burger queue de bœuf、坦都里雞肉漢堡|Burger tandoori、當日甜點|Pâtisserie du jour','在古蹟庭院裡','口味評價不一',TA+'g187191-d23485100-Reviews-Cafe_Hamlet-Rouen_Seine_Maritime_Haute_Normandie_Normandy.html'],
+['La Couronne','31 Place du Vieux-Marché','9/10','TheFork 餐點分','奶油煎比目魚|Sole meunière、盧昂鴨|Canard à la rouennaise、柑曼怡舒芙蕾|Soufflé Grand Marnier','1345 年老店，氣氛獨特','價高，有人覺得名過其實；週四中午先確認有開','https://www.thefork.com/restaurant/la-couronne-r630775']],
+'晚餐':[['Les Antiquaires','13 Rue du Bac','4.4','2,328 則','洋蔥湯|Soupe à l\u0027oignon、烤田螺|Escargots、煎牛排|Bavette','從奧賽走約 5 分鐘','人多，要訂位',TA+'g187147-d1035274-Reviews-Les_Antiquaires-Paris_Ile_de_France.html',1],
+['奧賽美術館餐廳','美術館內','未查到','','鴨肉料理|Canard、魚料理|Poisson、當季甜點|Dessert','19:00 到 21:30，不用移動','要有門票，電話訂位 01 45 49 47 03','https://www.parisinsidersguide.com/where-to-eat-dorsay.html'],
+['Semilla','54 Rue de Seine','4.3','Tripadvisor','綜合野菇|Champignons、朝鮮薊義大利餃|Ravioles d\u0027artichaut、海鱸魚|Bar','定價套餐划算','近期有服務慢的負評',TA+'g187147-d2710981-Reviews-Semilla-Paris_Ile_de_France.html']]}},
+
+{id:'feb-5',n:'2/5',w:'星期五',t:'聖米歇爾山自由行',s:'冬天只有一種班次走得通，全天圍著兩班巴士排。',
+warn:'16:45 是回雷恩的末班巴士，16:25 前要到站牌。還在島上的話，最晚 15:55 去搭接駁車。車上不賣票。',
+tl:[['約 05:25','出門','走約 9 分鐘到 Strasbourg–Saint-Denis，搭 4 號線直達 Montparnasse。首班 05:30 從起站開，約 05:45 到這站。'],
+['約 06:10','到 Montparnasse 買早餐','店 06:00 才開，買了就去月台，OUIGO 要提早 30 分鐘到、開車前 5 分鐘關門。想更保險，2/4 晚上先買好。'],
+['06:45','巴黎 Montparnasse 搭 OUIGO','08:15 到雷恩，離巴士開車有 30 分鐘。備選是 06:55 的 TGV INOUI，08:25 到，只剩 20 分鐘。',1],
+['08:45','雷恩長途巴士站發車','出站走北口，右轉跟著 Gare Routière 指標。提早 5 分鐘到。',1],
+['10:00','到聖米歇爾山 Le Verger 站','轉免費接駁車 Le Passeur 約 12 分鐘，或步行約 35 分鐘。',1],
+['約 10:30','修道院','09:30 開門，趁人少先上去。約 1.5 小時。'],
+['約 12:00','城牆、大街','走城牆一圈再逛大街。不要自己走進沙灘深處。'],
+['約 13:30','搭接駁車回陸地吃午餐','首選餐廳在陸地側，所以島上先玩完再離開。想在島上吃就選 Crêperie La Cloche，12:00 開門。'],
+['約 15:15','水壩一帶拍全景','從陸地側拍整座山，拍完走去站牌。'],
+['16:45','巴士回雷恩','18:00 到雷恩。',1],
+['18:35','TGV INOUI 回巴黎','20:07 到 Montparnasse。不要訂 18:08 那班，只有 8 分鐘轉車。沒趕上的話，下一班 19:35 開，21:18 到。',1],
+['約 20:20','Montparnasse 晚餐','三間都離車站不遠，最早關的也開到 23:00。'],
+['約 22:00','回住宿','從 Montparnasse 搭 4 號線直達 Strasbourg–Saint-Denis。']],
+tr:['首班地鐵到站的時間是推算的，沒趕上第一班就剩不到 30 分鐘。前一晚先預約 05:30 的計程車最保險。','巴士來回 €25 起，發車前 24 小時內不能改票。','2 月沒有直達火車，別照夏天的攻略走。'],
+tip:['訂 Keolis 巴士會給修道院線上票的折扣碼。','風大又濕，穿防水外套和止滑鞋。','2/5 不是大潮，2 月的大潮在 2/20 到 2/24。','必買：La Mère Poulard 奶油餅乾。買餅乾就好，餐廳評分只有 2.7。'],
+bk:'去程沒趕上 08:45 的巴士：下一班 13:00 才開，14:15 到，只剩 2.5 小時，可以改在雷恩老城玩。TGV 取消或罷工：改報巴黎出發的一日團，來回約 14 小時。',
+f:{'早餐':[
+['Eric Kayser','Gare Montparnasse 1 廳 2 樓，面對 9、10 號月台','','','招牌長棍|Baguette Monge、杏仁可頌|Croissant aux amandes、費南雪|Financier','每天 06:00 開，就在月台旁','只有約 30 分鐘可以買；沒查到這間的評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-montparnasse/services-commerces/eric-kayser',1],
+['Paul','Gare Montparnasse 1 廳地下 1 樓','','','~可頌|Croissant、咖啡|Café','每天 06:00 開','跟月台差了三層樓；沒查到這間的評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-montparnasse/services-commerces/paul'],
+['TGV Le Bistro','車上餐車','','','~早餐組合|P\u0027tit dej','上車後再吃，早餐 €7.10 起','只有 06:55 的 INOUI 有，06:45 的 OUIGO 沒有餐車；沒查到開車後多久開始賣','https://www.sncf-connect.com/en-en/train/train-services/restauration-tgv-inoui']],
+'午餐':[['La Ferme Saint-Michel','La Caserne，接駁車沿線','4.1','約 2,500 則','鹽沼羊|Agneau de pré-salé','觀光局登記 2027 全年每天 11:30 到 20:45','要先訂位，有人覺得偏貴','https://www.ot-montsaintmichel.com/restaurant/la-ferme-saint-michel/',1],
+['Crêperie La Cloche','Grande Rue，島上','4.0','約 570 則','干貝韭蔥鹹可麗餅|Galette aux Saint-Jacques、鹹奶油焦糖可麗餅|Caramel beurre salé','不用離島；觀光局登記 2027 年週二到週六 12:00 到 17:00，套餐 €14 到 20','服務評價不一，Google 只有 3.7 分','https://www.ot-montsaintmichel.com/en/restaurant/creperie-la-cloche/'],
+['La Salicorne','聖米歇爾山陸地側','3.5','約 1,060 則','洋蔥湯|Soupe à l\u0027oignon、鮭魚|Saumon','觀光局登記 2027 年 1/18 起每天有午餐，位子多','午餐只到 14:00，選這間要 12:45 前離島；評分普通','https://www.ot-montsaintmichel.com/en/restaurant/la-salicorne/']],
+'晚餐':[['Crêperie Le Petit Josselin','59 Rue du Montparnasse','4.2','約 560 則','火腿蛋起司蘑菇可麗餅|Galette Josselin','多數網站寫開到 23:00','服務評價不一',TA+'g187147-d3393721-Reviews-Creperie_le_petit_Josselin-Paris_Ile_de_France.html',1],
+['Crêperie de Josselin','67 Rue du Montparnasse','4.1','約 1,940 則','雙層鹹可麗餅|Couple、菠菜培根蛋可麗餅|Maraîchère、鹹奶油焦糖可麗餅|Caramel beurre salé','名氣最大','不收訂位、吵，帶現金',TA+'g187147-d718650-Reviews-La_Creperie_de_Josselin-Paris_Ile_de_France.html'],
+['Le Plomb du Cantal','3 Rue de la Gaîté','3.9','約 2,200 則','拉絲起司薯泥|Aligot、起司煎馬鈴薯|Truffade、奧弗涅香腸|Saucisse','份量大，適合餓了一天','室內很吵',TA+'g187147-d784439-Reviews-Le_Plomb_du_Cantal-Paris_Ile_de_France.html']]}},
+
+{id:'feb-6',n:'2/6',w:'星期六',t:'蒙馬特、聖日耳曼',s:'奧賽已經在週四看完，今天可以慢慢走。巴黎寒假從今天開始，人會變多。',
+tl:[['約 08:20','出門','Temple 搭 3 號線到 Saint-Lazare，轉 12 號線到 Abbesses，約 35 分鐘。'],
+['約 09:00','愛牆、Abbesses 早餐','12 號線 Abbesses 站，一出來就是愛牆。'],
+['約 09:45','聖心堂','走樓梯或搭纜車，纜車可用 Navigo。'],
+['約 10:45','小丘廣場、蒙馬特巷弄','看畫家作畫，往西側小巷走，人比較少。'],
+['約 12:00','蒙馬特午餐',''],
+['約 14:30','聖日耳曼德佩區','12 號線 Abbesses 到 Rue du Bac，往東散步到聖日耳曼德佩教堂。'],
+['約 16:00','盧森堡公園','冬天提早關門，看天氣決定。旁邊就是萬神殿。'],
+['約 18:30','聖日耳曼晚餐',''],
+['約 20:30','回住宿收行李','Saint-Germain-des-Prés 搭 4 號線直達 Strasbourg–Saint-Denis。先確認明天早上怎麼退房。']],
+tr:['去程 3 號線轉 12 號線，回程 4 號線直達。'],
+tip:['聖心堂階梯下常有人要幫你綁手環或請你簽名，直接走開，手不要伸出去。','蒙馬特早上去，天黑前離開。','請畫家畫像要先講好價錢。'],
+bk:'下雨：聖心堂和早午餐照舊，下午改去聖日耳曼的咖啡館和小店。明天飛冰島，今晚把託運行李壓到 20 公斤以內，其他的另外裝一袋。',
+f:{'早餐':[['Le Grenier à Pain','38 Rue des Abbesses','4.5','約 190 則','得獎長棍|Baguette tradition、巧克力麵包|Pain au chocolat、葡萄乾麵包捲|Pain aux raisins','長棍麵包得獎店，週六 07:00 開','熱門時段排隊',TA+'g187147-d8020385-Reviews-Le_Grenier_a_Pain_Abbesses-Paris_Ile_de_France.html',1],
+['Pain Pain','88 Rue des Martyrs','4.4','340 則','可頌|Croissant、得獎長棍|Baguette、洋蔥鹹派|Quiche aux oignons','週六早上 07:30 前就開','座位少，適合外帶',TA+'g187147-d8732441-Reviews-Pain_Pain-Paris_Ile_de_France.html'],
+['Boulangerie Alexine','40 Rue Lepic','4.6','約 260 則','長棍|Baguette、香草鑽石餅乾|Diamant vanille、鹹派|Quiche','三間裡評分最高，週六 06:45 開','只能外帶，從 Abbesses 站走 5 分鐘',TA+'g187147-d2201626-Reviews-Boulangerie_Alexine-Paris_Ile_de_France.html']],
+'午餐':[['La Bossue','蒙馬特','4.7','547 則','吃到飽早午餐|Brunch、胡蘿蔔蛋糕|Carrot cake、瑪德蓮|Madeleines','自製蛋糕，氣氛好','很熱門，先訂位',TA+'g187147-d8799241-Reviews-La_Bossue-Paris_Ile_de_France.html',1],
+['Rozell Café','24 Rue la Vieuville','4.8','554 則','€15.90 套餐，鹹甜可麗餅加飲料|Formule、鹹奶油焦糖可麗餅|Caramel beurre salé','就在 Abbesses 旁','店很小，約 12:10 才開',TA+'g187147-d10498548-Reviews-Rozell_Cafe-Paris_Ile_de_France.html'],
+['Bistro L\u0027Olivier','88 Rue Ordener','4.8','約 2,979 則','蘑菇餃|Ravioles aux champignons、牛排|Bœuf、開心果千層|Mille-feuille pistache','份量足，服務評分 4.9','在山丘北側，稍遠',TA+'g187147-d3159643-Reviews-Bistro_L_Olivier-Paris_Ile_de_France.html']],
+'晚餐':[['L\u0027Oliveto','38 Rue de Buci','4.7','約 1,900 則','松露義大利麵|Pasta al tartufo、麵皮封蓋海鮮扁麵|Linguine ai frutti di mare','換口味的好選擇','近期有上菜慢的評論',TA+'g187147-d15283501-Reviews-L_Oliveto-Paris_Ile_de_France.html',1],
+['Le Relais de l\u0027Entrecôte','20 Rue Saint-Benoît','3.9','2,743 則','牛排薯條配祕製醬|Steak frites、冰淇淋泡芙|Profiteroles、覆盆子蛋白霜冰淇淋|Vacherin','不用選菜，價位約 €21 到 €40','主菜只有一種','https://www.relaisdelentrecote.com/en/addresses'],
+['Didon','8 Rue du Dragon','4.7','約 600 則','香料烤羊肩|Épaule d\u0027agneau、鮮蝦塔可|Tacos、香蕉巧克力甜點|Banoffee','適合慶祝，週六 19:00 開','加酒每人約 €130，空間小',TA+'g187147-d23683593-Reviews-Didon-Paris_Ile_de_France.html']]}},
+
+{id:'feb-7',n:'2/7',w:'星期日，跟團第 2 天',t:'巴黎飛冰島、藍湖溫泉',s:'13:00 從戴高樂機場第 1 航廈起飛，下飛機直接去泡藍湖。泳衣一定要放隨身行李。',
+warn:'冰島來回每人只含一件 20 公斤託運，比長榮的兩件 23 公斤少很多。用不到的東西今天先寄放在巴黎。',
+tl:[['約 07:50','退房出發','走約 5 分鐘到 République，搭 5 號線 3 站到 Gare du Nord。行李多就搭計程車。'],
+['約 08:15','寄放多的行李','Gare du Nord 站內寄物處在地下 1 樓，靠 3 號月台、計程車那一側，每天 06:15 開。'],
+['約 08:30','Gare du Nord 早餐','寄完行李再吃，首選走到車站 4 分鐘。'],
+['約 09:00','RER B 到戴高樂機場','坐到 Aéroport Charles de Gaulle 1 站，再搭免費的 CDGVAL 到第 1 航廈。週票今天還能用。'],
+['約 10:00','第 1 航廈跟團會合','團員搭新航 SQ336，07:30 到同一個航廈。集合時間和地點以說明會資料為準。'],
+['約 10:30','冰島航空報到','起飛前 2.5 小時開櫃。查到的關櫃時間有 45 和 60 分鐘兩種，最晚 12:00 前辦完。'],
+['13:00','FI543 起飛','飛 3 小時 40 分，15:40 到凱夫拉維克機場，冰島慢 1 小時。行程表寫也可能改搭 FI545，2026 年是 13:10 起飛。',1],
+['約 17:00','藍湖溫泉','進場前要脫泳衣淋浴。頭髮先抹潤髮乳再綁高，水裡的矽會讓頭髮變硬。'],
+['晚上','藍湖景觀餐廳晚餐','三道式，含一杯酒水。'],
+['深夜','河口小鎮看極光','飯店光害少，天氣好在門口就能看。']],
+inc:['早餐、午餐自理，晚餐含在團費內。午餐在機場吃飽再上機','住 Hotel Kríunes、Hotel Kvika 或同級'],
+tr:['市區到第 1 航廈抓 1 小時。週日早上班次少，寧可早到。','冰島端都是團體巴士。'],
+tip:['隨身行李放：泳衣、毛帽、手套、厚外套、相機。','寄物處最多放 15 天，可以一次放到 2/18 晚上，每件約 €75.50。中間要換東西，2/14 早上搭 Eurostar 也在這一站。','寄物處額滿時，改去 1 Rue de Compiègne 的 Drop & Go，走 2 分鐘，每天 09:00 到 20:00，大件每天 €5.90。','首飾留在行李箱，不要戴下水。','查到的最新狀況是藍湖 12/17 正常開放，附近上一次噴發在 2025 年 8 月結束。出發前一週再看一次。'],
+bk:'RER B 停駛：改搭計程車，當天 08:30 前就要決定。藍湖臨時關閉：問旅行社會換哪個溫泉、差額怎麼處理。',f:{'早餐':[
+['Maison Bayat','112 Boulevard de Magenta','4.5','約 70 則','芒果紐約捲|New York roll、焦糖蝴蝶酥|Palmier、香草布丁塔|Flan vanille','週日 06:30 開，走到 Gare du Nord 4 分鐘','評論數不多，店面窄',TA+'g187147-d17794889-Reviews-Maison_Bayat-Paris_Ile_de_France.html',1],
+['La Maison Bleue','7 Place Franz Liszt','4.2','約 760 則','起司蛋糕|Cheesecake、提拉米蘇|Tiramisu','氣氛分數 4.6，走到車站 6 分鐘','週日 08:00 才開，評論多半在講正餐',TA+'g187147-d8027293-Reviews-La_Maison_Bleue-Paris_Ile_de_France.html'],
+['Terminus Nord','23 Rue de Dunkerque','3.8','約 2,490 則','~咖啡加麵包|Petit déjeuner','車站正對面，週日 07:30 開，裝潢漂亮','性價比 3.4，10 月有早餐服務差的負評',TA+'g187147-d719935-Reviews-Terminus_Nord-Paris_Ile_de_France.html']]}},
+
+{id:'feb-8',n:'2/8',w:'星期一，跟團第 3 天',t:'金環、黑沙灘',s:'今天車程長，白天約 8 小時，景點順序由導遊看天氣調整。',
+warn:'黑沙灘目前只能在觀景台看，不能走下沙灘，也到不了玄武岩柱。這是冰島官方 SafeTravel 在 2026/12/25 的公告，原因是海岸侵蝕和大浪。2 月可能有變，前一晚再查，現場聽導遊的。',
+tl:[['早上','辛格維爾國家公園','走在歐美板塊的裂谷之間，也是冰島古議會的所在地。'],
+['接著','間歇泉','Strokkur 大約每 5 到 10 分鐘噴一次，站在上風處才不會被淋濕。'],
+['中午前後','黃金瀑布、午餐','步道結冰很滑，先穿好冰爪。'],
+['下午','南岸、黑沙灘','站在觀景台看黑沙、玄武岩柱和海上石柱。如果到時有開放下去，不要背對海浪，紅燈就不能下去。'],
+['晚上','教堂鎮飯店','這裡光害很少，是看極光的好地點。']],
+inc:['早餐飯店自助，午餐西式二道式，晚餐冰島自助式，午晚餐各含一杯酒水','住 Magma Hotel、Foss Núpar、Stracta Apartments 或同級'],
+tr:['全天團體巴士。會暈車的人先吃藥，坐前排。'],
+tip:['冰爪、防水褲放在隨身背包，不要塞行李箱。','今晚把明天冰洞要穿的衣服先拿出來。'],
+bk:'封路時黑沙灘可能取消，2/10 回程還會經過南岸，可以請導遊補。',f:{}},
+
+{id:'feb-9',n:'2/9',w:'星期二，跟團第 4 天',t:'蝙蝠山、冰河湖、藍冰洞',s:'整趟冰島的重頭戲，也是最吃體力和天氣的一天。',
+tl:[['早上','蝙蝠山 Vestrahorn','沙灘有一層薄水又沒風時，才拍得到倒影。鞋子會濕，穿防水靴。'],
+['中午','龍蝦鎮赫本午餐','團餐是小龍蝦二道式，行程表特別提到龍蝦披薩。'],
+['下午','傑古沙龍冰河湖','看浮冰和海豹，不要踩上浮冰。'],
+['接著','超級吉普車、輕量冰川健行、藍冰洞','全程約 3 到 4 小時。教練會看冰洞狀況調整健行距離。'],
+['晚上','冰川山腳飯店','主廚二道式晚餐，飯後看極光。']],
+inc:['早餐飯店自助，午餐小龍蝦二道式，晚餐飯店二道式，午晚餐各含一杯酒水','住 Hotel Jökulsárlón 或同級'],
+tr:['冰洞段換超級吉普車，路很顛。'],
+tip:['穿法：排汗內層兩件、保暖中層、防水外套和防水褲。','一定要穿高筒、硬底的登山鞋，才裝得上冰爪。','帽子要薄，才塞得進安全帽。','手機和相機電池貼身放，低溫很耗電。'],
+bk:'冰洞因天氣或安全取消很常見。出發前問清楚：會改成什麼活動、退多少錢。',f:{}},
+
+{id:'feb-10',n:'2/10',w:'星期三，跟團第 5 天',t:'鑽石沙灘、南岸瀑布',s:'今天不用太早出門，可以好好吃早餐。',
+tl:[['早上','鑽石沙灘','冰塊散在黑沙上，太陽低的時候最透亮。拍照時留意海浪。'],
+['中午','冰河湖自助午餐','團餐。'],
+['下午','斯科加爾瀑布 Skógafoss','可以走到很近，水霧很大。旁邊階梯結冰就不要爬。'],
+['接著','塞里雅蘭瀑布 Seljalandsfoss','瀑布後方步道冬天常因結冰封閉。'],
+['晚上','地熱小鎮飯店','再看一次極光的機會。']],
+inc:['早餐飯店自助，午餐冰河湖自助式，晚餐西式二道式，午晚餐各含一杯酒水','住 The Greenhouse Hotel 或同級'],
+tr:['沿 1 號公路往西走，風大時可能停駛等待。'],
+tip:['相機準備拭鏡布，瀑布旁鏡頭會一直濕。','今晚決定明天要不要自費雪橇犬。'],
+bk:'2/8 沒看到黑沙灘的話，請導遊今天順路補。',f:{}},
+
+{id:'feb-11',n:'2/11',w:'星期四，跟團第 6 天',t:'自選活動、天空之湖、雷克雅維克',s:'早上二選一：跟導遊走私房景點，或自費雪橇犬。',
+tl:[['早上','導遊私房景點，或雪橇犬','雪橇犬每人 €300，4 人成行，約 1.5 小時。雪不夠會改在冰湖或草原跑，不退差價。'],
+['下午','天空之湖 Sky Lagoon','無邊際溫泉加上七步驟儀式。泳衣、淋浴規定和藍湖一樣，毛巾有附。'],
+['傍晚','雷克雅維克市區','彩虹街、哈格陵姆教堂拍照，買伴手禮。'],
+['晚上','惜別晚餐','三道式，含一杯酒水。']],
+inc:['早餐飯店自助，午餐西式二道式，晚餐三道式，午晚餐各含一杯酒水','住 Exeter Hotel 或同級'],
+tr:['市區景點都能用走的。'],
+tip:['雪橇犬要不要去：想要特別體驗就去；已經累了，選導遊私房景點比較划算。','必買：羊毛衣、羊毛手套、海鹽、火山泥面膜。','同一張收據滿 12,000 克朗可以退稅。跟店家要退稅單，明天在凱夫拉維克機場託運前辦好，不能留到巴黎。'],
+bk:'明天約 04:00 就要離開飯店，今晚先收好行李、填好退稅單，早點睡。託運只有 20 公斤，羊毛衣太佔重量就直接穿上飛機。',
+f:{'散步時的小點心':[['Brauð & Co','Frakkastígur 16','未查到','','肉桂捲|Snúður、藍莓肉桂捲|Blueberry snúður、可頌|Croissant','離彩虹街和教堂很近','約 17:00 關門，太晚買不到','https://adventures.is/blog/best-places-eat-reykjavik/',1],
+['Café Loki','哈格陵姆教堂旁','4.4','約 4,200 則','黑麥麵包冰淇淋|Rye bread ice cream、冰島拼盤|Icelandic plate、奶醬薯泥燉魚|Plokkfiskur','教堂拍完就到','尖峰要等 30 分鐘以上',TA+'g189970-d1960952-Reviews-Cafe_Loki-Reykjavik_Capital_Region.html'],
+['Bæjarins Beztu Pylsur','Tryggvagata 1','4.2','5,776 則','羊肉熱狗，配料全加|Eina með öllu','便宜，開到深夜','戶外站著吃',TA+'g189970-d1852122-Reviews-Baejarins_Beztu_Pylsur-Reykjavik_Capital_Region.html']]}},
+
+{id:'feb-12',n:'2/12',w:'星期五，跟團第 7 天',t:'冰島回巴黎、凱旋門、鐵塔',s:'07:30 就起飛，凌晨要出門。凱旋門和鐵塔都只看外觀、不登頂，晚餐後是自己的時間。',
+tl:[['約 04:00','離開雷克雅維克的飯店','到機場約 45 分鐘。確切時間聽領隊的。'],
+['約 05:00','先退稅，再託運','退稅櫃台 04:30 開，在入境大廳、租車櫃台對面。冰島航空 05:00 開櫃，06:30 關櫃。'],
+['07:30','FI542 起飛','飛 3 小時 30 分，12:00 到戴高樂機場。行程表寫也可能改搭 FI544，以說明會資料為準。',1],
+['約 13:00','機場午餐','領完行李再吃，午餐自理。'],
+['約 14:30','導遊帶市區觀光、凱旋門、艾菲爾鐵塔','問導遊在哪裡會下車、停多久。特羅卡德羅廣場是正面拍鐵塔最好的位置。'],
+['晚餐','中式七菜一湯','團餐。'],
+['約 20:30','塞納河遊船','從飯店搭 9 號線 Chaussée d\u0027Antin 直達 Trocadéro，走過橋就是 Bateaux Parisiens 碼頭。約 1 小時，末班時間先在官網確認。'],
+['整點','看鐵塔閃燈','天黑後每個整點閃 5 分鐘。']],
+inc:['早餐很可能改成餐盒，前一晚問領隊。午餐在機場自理，晚餐中式團餐','住歌劇院區四星飯店：M Social、Marriott Opera Ambassador、NH Opéra Faubourg、Pulitzer 或同級'],
+tr:['今天和明天用單程票，每趟 €2.60。'],
+tip:['凌晨 3 點多就要起床。太累就把遊船改到 2/13 晚上，不要硬撐。','2/7 寄放在 Gare du Nord 的那一袋不用特地去領，2/14 早上到站再整理就好。','想登塔：據報塔頂 2/6 起重開，電梯票 €37.70。排在 2/13 晚上比較穩，今天可能誤點。','特羅卡德羅扒手多，拍照時包包放身前。'],
+bk:'班機延誤，或改成較晚的 FI544：市區觀光會壓縮，遊船直接改 2/13 晚上。別先買不能改期的票。',f:{}},
+
+{id:'feb-13',n:'2/13',w:'星期六，跟團第 8 天',t:'凡爾賽宮、拉法葉百貨',s:'今天團體全日自由活動，早餐含在飯店，午晚餐自理。週六加上寒假，一定要搶開門第一個時段。',
+warn:'宮殿 09:00 開，特里亞農 12:00 才開。先宮殿，再午餐，最後特里亞農。',
+tl:[['約 07:45','出發','飯店在歌劇院區，走到 Saint-Lazare 搭 L 線到 Versailles Rive Droite 最順，下車走約 20 分鐘。'],
+['09:00','宮殿、鏡廳','先直走到鏡廳，再回頭看國王寢宮。約 2 小時。'],
+['約 11:00','花園','冬天免費，部分樹叢區關閉，沒有噴泉。'],
+['約 12:00','凡爾賽市區午餐',''],
+['約 13:45','大小特里亞農宮','從宮殿步行約 30 分鐘。瑪麗安東尼展到 3/7。最後入場 16:45。'],
+['約 15:30','回巴黎','Versailles Rive Droite 搭 L 線到 Saint-Lazare，走到百貨最順。'],
+['約 17:00','拉法葉百貨','週六開到 20:30。先上免費屋頂看夕陽後的歌劇院，再看彩繪玻璃圓頂。'],
+['約 19:30','歌劇院夜景、晚餐','']],
+tr:['來回都是一般單程票 €2.60。','2/13 和 2/14 Asnières 附近有軌道施工，L 線也經過那裡，但 L 線的公告還沒出來。前一晚查一次，有停駛就改搭 RER C 到 Versailles Château Rive Gauche，下車走約 10 分鐘。'],
+tip:['語音導覽可用官方免費 App，先下載。','同一店家 3 天內滿 €100 以上可以退稅，結帳時帶護照正本。','退稅品不要帶去英國，寄放在巴黎，2/19 在戴高樂機場蓋章。離境時海關可能要看商品，蓋章期限是購買月之後的第三個月底。','必買：百貨食品館的巧克力、奶油餅乾、茶。'],
+bk:'下雨：花園快速走過，特里亞農照去，或提早回百貨。',
+f:{'早餐':[
+['飯店早餐','','','','含在團費內','不用另外花錢','前一晚先問幾點開始，太晚就請飯店打包','',1],
+['Juliette','1 Rue Ducis，Versailles','4.4','37 則','杏仁可頌|Croissant aux amandes、巧克力瑪芬|Muffin au chocolat、巧克力麵包|Pain au chocolat','週六 07:00 開，就在 Rive Droite 站走去宮殿的路上','評論少，餐點分數只有 3.5',TA+'g187148-d10047550-Reviews-Juliette-Versailles_Yvelines_Ile_de_France.html'],
+['The Stray Bean','6 Rue Royale，Versailles','4.5','約 90 則','手沖咖啡|V60、胡蘿蔔蛋糕|Carrot cake、起司蛋早餐|Egg & cheese','改搭 RER C 時順路，走到宮殿 11 分鐘','週六 08:00 才開，室內約 10 個位子',TA+'g187148-d12834468-Reviews-The_Stray_Bean-Versailles_Yvelines_Ile_de_France.html']],
+'午餐':[['Le Bar à Crêpes','84 Rue de la Paroisse','5.0','116 則','蕎麥鹹可麗餅|Galette、甜可麗餅|Crêpe','評價最穩定，週六 12:00 到 15:00','客滿時很吵',TA+'g187148-d21304549-Reviews-Le_Bar_A_Crepes-Versailles_Yvelines_Ile_de_France.html',1],
+['La Perle de Saint-Louis','5 bis Rue du Marché Neuf','4.6','449 則','干貝|Saint-Jacques、鮮魚|Poisson','海鮮新鮮','偏貴',TA+'g187148-d2014744-Reviews-La_Perle_de_Saint_Louis-Versailles_Yvelines_Ile_de_France.html'],
+['Monument Café','1 Rue du Maréchal Joffre','4.2','600 多則','週末早午餐吧|Brunch、鑄鐵鍋燉菜|Cocotte、杯裝前菜|Verrines','週六 09:00 到 16:00，時間彈性','餐點中規中矩',TA+'g187148-d3166937-Reviews-Monument_Cafe_Versailles-Versailles_Yvelines_Ile_de_France.html']],
+'晚餐':[['La Riotte','10 Rue de Castellane','4.6','約 340 則','酥皮肉派|Pâté en croûte、奶油煎比目魚|Sole meunière、漂浮島|Île flottante','服務和氣氛都受好評','一定要訂位',TA+'g187147-d32717335-Reviews-La_Riotte-Paris_Ile_de_France.html',1],
+['À Côté','16 Rue La Fayette','4.5','439 則','帶骨牛排，兩人分|Côte de bœuf、開心果烤布蕾|Crème brûlée pistache、鵝肝|Foie gras','就在百貨後面','有人說肉質不穩',TA+'g187147-d8660581-Reviews-or45-A_Cote-Paris_Ile_de_France.html'],
+['Vaudeville','29 Rue Vivienne','3.8','1,584 則','海鮮拼盤|Plateau de fruits de mer、脆煎小牛頭肉|Tête de veau、烤田螺|Escargots','裝飾藝術風大廳很美','餐點評價普通',TA+'g187147-d719464-Reviews-or45-Brasserie_Vaudeville-Paris_Ile_de_France.html']]}},
+
+{id:'feb-14',n:'2/14',w:'星期日，離團去英國',t:'Eurostar 到倫敦、南岸散步',s:'團體今天去機場，你們改去 Gare du Nord 搭火車。英國五天住朋友家，在倫敦西北邊的 Harlesden 附近，進市區約 40 分鐘。',
+warn:'沒有 ETA 不能搭 Eurostar 去英國。每人 £20，只用英國政府官網或官方 App 辦。台灣護照要有身分證字號才適用。',
+tl:[['約 07:15','飯店早餐、離團','團體搭 10:20 的新航，一早就會離開飯店。前一晚先跟領隊辦好離團，問房間可以待到幾點。'],
+['約 08:00','到 Gare du Nord 寄放行李','退稅品和用不到的冰島裝備留在巴黎。站內寄物處 06:15 開，2/18 晚上 23:15 前都能領。2/14 才寄的話每件約 €33.50。'],
+['約 08:30','Eurostar 報到','抓 75 到 90 分鐘，09:32 關閘門，英國入境也在這裡辦。可能會問住哪裡，先把朋友的姓名、地址、電話存進手機。'],
+['10:02','Eurostar 發車','車程 2 小時 28 分，倫敦慢 1 小時，11:30 到 St Pancras。想睡晚一點可以改 12:02，13:35 到，票價一樣。',1],
+['約 12:00','King\u0027s Cross 午餐','後兩間走 2 分鐘，Dishoom 走約 10 到 14 分鐘。會帶著行李，進門先問放哪裡。'],
+['約 13:30','到朋友家放行李','走 15 分鐘到 Euston，搭 Lioness 線到 Harlesden，再轉公車。全程約 50 分鐘。'],
+['約 16:15','大笨鐘、西敏橋、南岸','Harlesden 搭 Bakerloo 線到 Embankment，沿河走 10 分鐘到大笨鐘。日落約 17:15。'],
+['約 18:30','Soho 晚餐','今天是情人節，先訂位。'],
+['約 20:30','回朋友家','Piccadilly Circus 搭 Bakerloo 線直達 Harlesden，再轉公車，約 40 分鐘。']],
+tr:['朋友家附近有兩個站，都是搭公車 5 到 7 分鐘：Harlesden 站有 Bakerloo 地鐵和 Lioness 電車，North Acton 站有 Central 地鐵。','今天 Jubilee 線 Waterloo 到 Stanmore 全天停駛，手機導航叫你搭 Jubilee 就換別條。','地鐵進出站都要感應，公車只刷上車。每人固定用同一張卡，才算得到每日上限 £10.50。'],
+tip:['伴手禮帶巧克力或餅乾給朋友。起司、奶油、火腿和肉製品不能從歐盟帶進英國。','英國是三孔方頭插座，要另外帶轉接頭。','Eurostar 標準艙可帶兩件大行李加一件小包，每件最長 85 公分。'],
+bk:'Eurostar 誤點：今天放完行李只吃晚餐，大笨鐘和南岸改到 2/15 晚餐前。',
+f:{'早餐':[
+['飯店早餐','','','','吃飽再離團','不用帶著行李找店','先問週日幾點開始','',1],
+['Bara de Thierry Breton','Gare du Nord 車站內，面對 12 號月台','','','~布列塔尼風三明治|Sandwich breton','週日 06:00 開，報到前買','沒查到評分；含肉、起司的要在下車前吃完','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/bara-thierry-breton'],
+['Exki','Gare du Nord 的 Eurostar 候車室內','','','~咖啡|Café、蔬菜輕食|Salade','過完安檢和入境再吃，週日 07:00 開','只有 Eurostar 乘客進得去；沒查到評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/exki']],
+'午餐':[['Dishoom King\u0027s Cross','King\u0027s Cross 站北側','4.5','約 4,640 則','黑扁豆咖哩|House Black Daal、奶油番茄雞咖哩|Chicken Ruby、炸秋葵|Okra Fries','評價很穩，離車站近','尖峰要排 45 分鐘以上',TA+'g186338-d7212464-Reviews-or30-Dishoom_King_s_Cross-London_England.html',1],
+['Honest Burgers King\u0027s Cross','251 Pentonville Road','4.4','約 1,030 則','迷迭香鹽薯條|Rosemary chips、招牌培根起司漢堡|Tribute、壓扁肉排漢堡|Californian Smash','車站走 2 分鐘，店面隨性，服務親切','有人嫌薯條太鹹',TA+'g186338-d6487769-Reviews-Honest_Burgers_King_s_Cross-London_England.html'],
+['German Gymnasium','1 King\u0027s Boulevard','4.1','約 3,580 則','炸小牛排|Schnitzel、德國白香腸|Weisswurst、匈牙利燉牛肉|Goulash','老體育館改建，空間大，份量足','性價比只有 3.7，忙時上菜慢',TA+'g186338-d8803043-Reviews-German_Gymnasium_Restaurant-London_England.html']],
+'晚餐':[['Blacklock Soho','24 Great Windmill Street','4.5','約 2,000 則','三種烤肉拼盤，兩人分|All In、焗烤花椰菜，要另外點|Cauliflower cheese','週日限定的英國傳統','一定要訂位，先問烤肉供應到幾點',TA+'g186338-d7707197-Reviews-Blacklock_Soho-London_England.html',1],
+['Randall & Aubin','14–16 Brewer Street','4.5','約 2,100 則','龍蝦|Lobster、生蠔|Oysters、海鮮拼盤|Fruits de mer','週日開到 22:30，氣氛熱鬧，適合情人節','偏貴、很吵，沒訂位常要久等',TA+'g186338-d1019304-Reviews-Randall_Aubin-London_England.html'],
+['The Palomar','34 Rupert Street','4.4','約 1,660 則','葉門烤麵包|Kubaneh、烤章魚|Octopus、松露玉米糊|Polenta','中東分享菜，餐點分數 4.6','性價比 4.0，週日只到 21:00',TA+'g186338-d6678634-Reviews-The_Palomar-London_England.html']]}},
+
+{id:'feb-15',n:'2/15',w:'星期一，倫敦',t:'衛兵交接、西敏寺、音樂劇',s:'這週是英國學校期中假，熱門景點都要先訂時段。',
+tl:[['約 08:00','從朋友家出門','公車到 North Acton，搭 Central 線到 Oxford Circus，轉 Victoria 線到 Pimlico。約 50 分鐘。'],
+['約 08:50','英式早餐','Regency Café 和 Gianni\u0027s 在 Pimlico 站下車。Timmy Green 早一站，在 Victoria 站下車。'],
+['約 10:15','白金漢宮佔位','衛兵交接通常週一、三、五 11:00。2 月日期還沒公布，出發前查官方時間表。'],
+['約 11:45','聖詹姆士公園','從白金漢宮往西敏寺方向慢慢走。'],
+['約 12:15','午餐','吃完走到西敏寺，三間都是 7 到 13 分鐘。'],
+['約 13:15','西敏寺入內','£32。平日 09:30 到 15:30 可入場，抓 1.5 到 2 小時。'],
+['約 15:30','特拉法加廣場、國家美術館','美術館常設展免費。'],
+['約 17:30','柯芬園晚餐',''],
+['約 19:30','西區音樂劇','想看就先訂票。'],
+['約 22:15','回朋友家','Piccadilly Circus 搭 Bakerloo 線直達 Harlesden，再轉公車，約 40 分鐘。']],
+tr:['St James\u0027s Park、Westminster、Charing Cross 三站之間都能走。'],
+tip:['看交接站在維多利亞女王紀念碑旁，視野最好但要早到。','西敏寺週日不開放參觀，不要改到 2/14。'],
+bk:'下大雨時衛兵交接會取消，直接提早進西敏寺。',
+f:{'早餐':[['Regency Café','17–19 Regency Street','4.6','約 1,600 則','全套英式早餐|Full English、高麗菜馬鈴薯餅|Bubble and squeak、黑布丁|Black pudding','老派食堂，價格很親民','週日休息，15:30 關門',TA+'g186338-d1986778-Reviews-or15-Regency_Cafe-London_England.html',1],
+['Gianni\u0027s Sandwich Bar','48 Horseferry Road','4.7','約 210 則','全套英式早餐|Full English','06:00 就開，服務和價格評價都好','評論數少，從 Pimlico 站要走 14 分鐘',TA+'g186338-d4326770-Reviews-Gianni_s_Sandwich_Bar-London_England.html'],
+['Timmy Green','11 Sir Simon Milton Square','4.4','約 1,360 則','法式吐司|French toast、鬆餅|Pancakes、招牌早餐盤|Bondi Breakfast','離白金漢宮 9 分鐘，三間裡最近，氣氛分數 4.6','比前兩間貴，有人不滿加收服務費',TA+'g186338-d11890640-Reviews-Timmy_Green-London_England.html']],
+'午餐':[['Buckingham Arms','62 Petty France','4.7','約 830 則','炸魚薯條|Fish and chips、蘇格蘭蛋|Scotch egg','離白金漢宮 6 分鐘的傳統酒吧，氣氛分數 4.8','人多，先訂位比較穩',TA+'g186338-d2666294-Reviews-Buckingham_Arms-London_England.html',1],
+['The Laughing Halibut','38 Strutton Ground','4.3','約 750 則','炸鱈魚薯條|Cod and chips、炸大比目魚|Halibut','份量大、價格實在，當地人多','店面簡單，氣氛分數 4.0',TA+'g186338-d2307647-Reviews-The_Laughing_Halibut-London_England.html'],
+['Iris & June','1 Howick Place','4.4','Google 約 600 則','烤雞三明治|Roast chicken sandwich、義式烘蛋|Frittata、咖啡|Coffee','每天現做的輕食，衛生評等滿分 5 分，平日 07:30 到 16:30','簡餐咖啡館，不是正式餐廳；到西敏寺約 13 分鐘，三間裡最遠','https://www.irisandjune.com/']],
+'晚餐':[['Flat Iron Covent Garden','柯芬園','4.6','約 4,070 則','招牌牛排|Flat Iron steak、奶油菠菜|Creamed spinach、牛油薯條|Beef dripping chips、離開時送的冰淇淋|Ice cream','平價牛排，送冰淇淋','人多、座位擠',TA+'g186338-d8856616-Reviews-or30-Flat_Iron_Covent_Garden-London_England.html',1],
+['The Oystermen','32 Henrietta Street','4.7','約 1,610 則','生蠔|Oysters、螃蟹|Crab、煙燻鱈魚卵|Smoked cod\u0027s roe','海鮮新鮮，週一晚餐 17:00 開','人多先訂位，有些菜份量少',TA+'g186338-d12518072-Reviews-The_Oystermen_Seafood_Bar_Kitchen-London_England.html'],
+['Da Mario Covent Garden','63 Endell Street','4.6','約 2,000 則','招牌蘑菇火腿水管麵|Rigatoni Da Mario、提拉米蘇|Tiramisu、熔岩巧克力|Chocolate fondant','服務親切，餐點分數 4.7','蔬菜湯評價普通',TA+'g186338-d718583-Reviews-Da_Mario_Covent_Garden-London_England.html']]}},
+
+{id:'feb-16',n:'2/16',w:'星期二，倫敦',t:'倫敦塔、波羅市場、Sky Garden、逛街',s:'白天沿著泰晤士河走，傍晚進市中心買伴手禮。地鐵今天正常，要逛街就趁今天。',
+tl:[['約 07:15','從朋友家出門','公車到 North Acton，搭 Central 線到 Bank，走到 Monument 再搭一站到 Tower Hill。約 55 分鐘。'],
+['約 08:15','早餐','首選 Devine 走到倫敦塔入口約 7 分鐘。08:50 前去排隊入場。'],
+['09:00','倫敦塔','£38。冬天週二到週六 09:00 到 16:30。一開門先去看皇冠珠寶。約 2.5 小時。'],
+['約 11:45','倫敦塔橋','走過橋到南岸，回頭拍倫敦塔。'],
+['約 12:30','波羅市場午餐','週二有開，約 10:00 到 17:00。週一休市。'],
+['約 14:30','千禧橋、聖保羅大教堂外觀','從市場沿河走過去。'],
+['約 16:15','Sky Garden 看日落','免費，要預約時段。平日 10:00 到 18:00，日落約 17:15。'],
+['約 18:00','Liberty 百貨、Regent Street','Bank 站搭 Central 線直達 Oxford Circus。Liberty 週二開到 20:00。'],
+['約 19:30','Soho 晚餐','從 Liberty 走過去約 10 分鐘。'],
+['約 21:15','回朋友家','Oxford Circus 搭 Central 線到 North Acton，再轉公車，約 35 分鐘。']],
+tr:['Tower Hill 出站就是倫敦塔。','買完東西再回朋友家放，不用寄物。'],
+tip:['Sky Garden 的票每週一開放三週後的整週，這週的票約 1/25 上架。','Padella 不收訂位，用 Dojo App 線上排隊，11:45 開放。','有評論說 Wright Brothers 週一到週三 15:00 到 18:00 生蠔一顆 £1，去之前先問。','必買：Fortnum & Mason 茶葉、Liberty 印花小物、Whittard 茶。','英國本島購物沒有觀光客退稅，精品留在巴黎買。'],
+bk:'Sky Garden 沒搶到：可以現場排，但不保證進得去。或直接提早去逛街。',
+f:{'早餐':[['Devine Restaurant Coffee Bar','19 Vine Street','5.0','約 2,130 則','全套英式早餐 £9|Full English、加量版 £12|Full Monty、薯餅|Hash browns','07:00 開，目前是 Tripadvisor 倫敦第一名','座位擠，尖峰要等位',TA+'g186338-d13082910-Reviews-Devine_Restaurant_Coffee_Bar-London_England.html',1],
+['WatchHouse Tower Bridge','37 Shad Thames','4.5','約 200 則','酪梨蛋吐司|Avocado & eggs on toast、荳蔻捲|Cardamom bun、義式濃縮|Espresso','07:00 開，空間漂亮','在塔橋南岸，離倫敦塔 12 分鐘，價格略高',TA+'g186338-d10532763-Reviews-WatchHouse_Tower_Bridge-London_England.html'],
+['Nora Cafe','9 Wentworth Street','4.9','約 530 則','薯餅早餐盤|Breakfast hash、全套英式早餐|Full English','06:30 開，服務和性價比都是 4.8','要在 Liverpool Street 站下車，走到倫敦塔 12 分鐘',TA+'g186338-d19982460-Reviews-Nora_Cafe-London_England.html']],
+'午餐':[['Padella','6 Southwark Street','4.3','約 1,540 則','胡椒起司手工粗麵 £13.50|Pici cacio e pepe、肉醬寬麵|Pappardelle','現做義大利麵，餐點分數 4.6','不收訂位，要線上排隊，15:45 後休息',TA+'g186338-d10165006-Reviews-Padella-London_England.html',1],
+['Kappacasein Dairy','波羅市場攤位','4.5','約 100 則','烤起司三明治|Cheese toastie、融化起司馬鈴薯|Raclette','最常被推薦的攤位之一','每攤營業日不同',TA+'g186338-d8262373-Reviews-Kappacasein_Dairy-London_England.html'],
+['Wright Brothers Borough','11 Stoney Street','4.4','約 1,340 則','生蠔|Oysters、半品脫鮮蝦|Half pint of prawns、整條鰈魚','市場旁坐著吃海鮮，服務細心','性價比 3.9，一般時段偏貴',TA+'g186338-d887068-Reviews-Wright_Brothers_Borough-London_England.html']],
+'晚餐':[['BAO Soho','53 Lexington Street','4.2','約 990 則','經典刈包|Classic Bao、台式炸雞|Fried chicken、好立克冰淇淋刈包|Horlicks ice cream bao','餐點評分 4.4','份量小，偏貴',TA+'g186338-d7999757-Reviews-or30-BAO_Soho-London_England.html',1],
+['Poppies Fish & Chips Soho','55–59 Old Compton Street','3.9','約 850 則','炸鱈魚薯條|Cod and chips、炸黑線鱈|Haddock、太妃糖布丁|Sticky toffee pudding','復古裝潢，魚的評價不錯','偏貴，薯條評價不一',TA+'g186338-d27710737-Reviews-Poppies_Fish_Chips_Soho-London_England.html'],
+['The Clachan','34 Kingly Street','4.4','約 1,480 則','牛肉麥酒派|Steak & ale pie、雞肉蘋果酒派|Chicken & cider pie','就在 Liberty 後面，老酒吧裝潢漂亮','忙時上菜慢，結帳看一下服務費',TA+'g186338-d1044010-Reviews-The_Clachan-London_England.html']]}},
+
+{id:'feb-17',n:'2/17',w:'星期三，倫敦近郊',t:'劍橋一日遊',s:'King\u0027s Cross 直達，快車 49 分鐘。今天中午起地鐵罷工，但去程和回程都不用搭地鐵。',
+warn:'劍橋站不能感應信用卡或 Oyster 進出。King\u0027s Cross 到劍橋這段一定要先買火車票。',
+tl:[['約 08:30','從朋友家出門','公車 5 分鐘到 Harlesden，搭 Lioness 線 21 分鐘到 Euston。出站要感應，這段才算結束。'],
+['約 09:15','外帶早餐，走到 King\u0027s Cross','走路約 15 分鐘，Pinner Cafe 就在路上。想坐下來吃，早半小時出門。'],
+['09:54','King\u0027s Cross 搭 Great Northern 快車','10:43 到劍橋，單程 £15.20 起。沒趕上還有 10:24 和 10:54，都是 49 分鐘。09:35 是慢車，不要搭錯。',1],
+['約 11:00','進市中心','車站外搭 U 線公車，£3，最多 15 分鐘一班。走路約 25 分鐘。'],
+['約 11:30','國王學院禮拜堂','£15.75 到 £17。看扇形拱頂和彩繪玻璃，約 1 小時。'],
+['約 12:45','午餐','餐廳都在 King\u0027s Parade 和 Bene\u0027t Street，走路 5 分鐘內。'],
+['約 14:00','康河撐篙','Mill Lane 碼頭上船，約 45 分鐘。會經過數學橋、國王學院背面、嘆息橋。'],
+['約 15:00','三一學院大門、市集廣場','從河邊往北繞一圈，逛小店。'],
+['約 15:50','菲茨威廉博物館','常設展免費，週三開到 17:00。看莫內、雷諾瓦和埃及館。'],
+['約 17:30','國王學院晚禱','免費，學期中的週三通常有。約 1 小時，提早 15 分鐘到，開始後不能進場。'],
+['19:13','搭快車回 King\u0027s Cross','20:04 到，單程 £15.20 起。想早點走有 18:42，晚一點有 19:42。',1],
+['約 20:15','King\u0027s Cross 晚餐',''],
+['約 21:30','回朋友家','走到 Euston 搭 Lioness 線到 Harlesden，再轉公車。約 50 分鐘，22:00 前離開比較保險。']],
+tr:['Lioness 是地上鐵，不在這次地鐵司機罷工範圍內。交通局公告 2/14 到 2/19 這條線正常，但會比較擠。','從 King\u0027s Cross 主車站上車，不要去旁邊 St Pancras 搭 Thameslink，那條線這週受南邊施工影響。','火車會先停 Cambridge South，不要下車，坐到 Cambridge。','£15.20 是指定班次的預售票，錯過要重買。想彈性就買離峰來回 £32.40，買之前確認 09:54 能不能用。'],
+tip:['撐篙價差很大：船公司 Scudamore\u0027s 官網成人 £41 起，代訂平台上別家的共乘船有 £15 起。先比價再訂。','不要跟 King\u0027s Parade 路邊拉客的人買撐篙票，那是違法的。','河上很冷，戴手套和毛帽。船上多半有毛毯。','Fitzbillies 的 Chelsea bun 很有名，但 Tripadvisor 只有 3.6，外帶一個嚐鮮就夠。'],
+bk:'下大雨：撐篙改成多逛博物館。Lioness 線臨時停駛：在 Euston 搭 18 路公車到 Harlesden 一帶，再轉一班公車，約 1 小時。',
+f:{'早餐':[['Pinner Cafe','44 Chalton Street, London','4.8','約 90 則','招牌早餐盤|Pinner Breakfast、早餐三明治|Breakfast sandwich','就在走去 King\u0027s Cross 的路上，服務和性價比都是 4.9','評論數少',TA+'g186338-d3952740-Reviews-Pinner_Cafe-London_England.html',1],
+['Double Six','66 Eversholt Street, London','4.6','約 180 則','全套英式早餐|Full English、培根三明治|Bacon sandwich、煎蘑菇|Mushrooms','Euston 站走 1 分鐘，上菜快又便宜','傳統小店，氣氛分數 3.9',TA+'g186338-d2509966-Reviews-Double_Six-London_England.html'],
+['Blue River Cafe','44 Northdown Street, London','4.7','約 110 則','全套英式早餐|Full English','07:00 開，服務和性價比都是 4.8','在 King\u0027s Cross 站另一邊，走回車站 5 分鐘',TA+'g186338-d2369427-Reviews-Blue_River_Cafe-London_England.html']],
+'午餐':[['Bread & Meat','Bene\u0027t Street, Cambridge','4.6','餐點分數，約 1,070 則','烤豬肉三明治|Porchetta、肉汁起司薯條|Poutine、費城牛肉起司三明治|Philly cheesesteak','服務和性價比都有 4.7','店很小，尖峰要排隊',TA+'g186225-d7187574-Reviews-Bread_Meat-Cambridge_Cambridgeshire_England.html',1],
+['The Cambridge Chop House','1 King\u0027s Parade, Cambridge','4.3','約 2,300 則','牛排|Steak、太妃糖布丁|Sticky toffee pudding、牛肉麥酒派|Steak & ale pie','正對國王學院，適合坐下來吃','偏貴，忙時上菜慢',TA+'g186225-d1399981-Reviews-The_Cambridge_Chop_House-Cambridge_Cambridgeshire_England.html'],
+['The Eagle','8 Bene\u0027t Street, Cambridge','4.0','約 2,950 則','炸魚薯條|Fish and chips、DNA 啤酒|Eagle\u0027s DNA、太妃糖布丁|Sticky toffee pudding','宣布發現 DNA 的老酒吧，有二戰飛官簽名天花板','餐點只有 3.7，去感受氣氛就好',TA+'g186225-d1629033-Reviews-Eagle-Cambridge_Cambridgeshire_England.html']],
+'晚餐':[['Harry\u0027s King\u0027s Cross','3 King\u0027s Boulevard, London','4.4','約 480 則','松露義大利麵|Truffle tagliolini、龍蝦餃|Lobster ravioli、手工披薩|Pizza','車站旁，週三開到半夜，回來晚也吃得到','評價兩極，忙時上菜慢',TA+'g186338-d33237780-Reviews-Harry_s_King_s_Cross-London_England.html',1],
+['Caravan King\u0027s Cross','1 Granary Square, London','3.9','約 1,890 則','墨西哥辣椒玉米麵包|Jalapeño cornbread、起司玉米粥|Grits、披薩|Pizza','倉庫改建，氣氛分數 4.2','有人嫌貴、上菜慢',TA+'g186338-d3446655-Reviews-Caravan_King_s_Cross-London_England.html'],
+['The Parcel Yard','King\u0027s Cross 站內, London','3.9','約 1,270 則','炸魚薯條|Fish and chips、肉派配薯泥|Pie and mash','下火車就到，不用再走','餐點溫度和速度不穩',TA+'g186338-d2690666-Reviews-The_Parcel_Yard_King_s_Cross-London_England.html']]}},
+
+{id:'feb-18',n:'2/18',w:'星期四，回巴黎',t:'大英博物館、Eurostar 回巴黎',s:'早上直接帶行李出門，寄在 St Pancras 再去玩，不用再跑回朋友家。今晚一定要回到巴黎。',
+warn:'不要留到 2/19 早上才從倫敦出發。長榮 10:20 就關櫃，火車只要誤點就會錯過回台北的班機。',
+tl:[['約 08:30','帶行李離開朋友家','公車到 Harlesden，搭 Lioness 線到 Euston，再轉一班公車到 King\u0027s Cross。約 45 分鐘，不用搭地鐵。'],
+['約 09:20','St Pancras 寄放行李','查到的時間是 07:00 到 23:00，每件 24 小時約 £15。只收現場，不能先訂。'],
+['約 09:35','早餐','前兩間離車站 5 到 6 分鐘，第三間離博物館 5 分鐘。'],
+['約 10:30','大英博物館','從車站走路約 28 分鐘。免費，先訂時段。先看羅塞塔石碑，再看帕德嫩石雕和埃及木乃伊。約 2 小時。'],
+['約 12:30','博物館旁午餐','三間都在 5 分鐘內，12:00 後都有開。'],
+['約 14:00','大英圖書館、九又四分之三月台','都在 St Pancras 旁邊。圖書館珍品展廳免費。趕不及就只拍月台。'],
+['約 14:45','領行李、買車上晚餐','都在車站裡。過安檢前買好，裡面選擇少。'],
+['約 15:00','Eurostar 報到','抓 75 到 90 分鐘，發車前 30 分鐘關閘門。重新進入申根也在這裡辦。'],
+['16:31','Eurostar 發車','19:59 到 Gare du Nord。備選是 17:31，20:59 到。末班 20:01 要 23:29 才到，寄物處和 RER B 都趕不上。',1],
+['約 20:15','領回寄放的行李','Gare du Nord 站內寄物處，開到 23:15。寄物票收好，沒有票要出示證件。'],
+['約 20:45','RER B 到機場飯店','到 Aéroport Charles de Gaulle 1 站，約 35 分鐘，€14.90。']],
+tr:['罷工到中午結束，但 11 月那次影響到傍晚。今天全天都用 Overground、公車和走路。','RER B 平日 22:45 後施工停駛，一定要在那之前上車。','Roissypôle 的 Pullman、Novotel、ibis、ibis Styles、Hilton 都在 RER 站步行範圍內。','Eurostar 官網已公告 2/8 到 3/21 有取消班次，查到的都是布魯塞爾到巴黎，倫敦線不在裡面。'],
+tip:['今晚把退稅品集中在一個袋子，明天蓋完章再放進託運行李。','英國買的茶和餅乾可以帶進法國，肉類和乳製品不行。有肉或起司的晚餐，在車上吃完再下車。'],
+bk:'Eurostar 取消：馬上改訂今晚倫敦飛戴高樂機場的班機。早上起晚了：跳過大英圖書館，不要壓縮報到時間。',
+f:{'早餐':[['Sandwich Street Kitchen','Sinclair House, Hastings Street','4.7','約 210 則','Biscoff 法式吐司|Biscoff French toast、厚鬆餅|Pancakes、香脆班尼迪克蛋|Crispy Benedict','餐點分數 4.9，份量大','人多時要排隊，趕時間就換一間',TA+'g186338-d11915993-Reviews-Sandwich_Street_Kitchen-London_England.html',1],
+['Half Cup','100–102 Judd Street','4.4','約 410 則','炸雞格子鬆餅|Chicken & waffle、薯餅班尼迪克蛋|Hash Benedict、Oreo 法式吐司|Oreo French toast','車站走 5 分鐘，平日 08:00 開','店不大，晚到要等',TA+'g186338-d7355954-Reviews-Half_Cup-London_England.html'],
+['Salt & Pepper','5 Bloomsbury Street','4.5','約 640 則','全套英式早餐|Full English、培根蛋三明治|Bacon & egg sandwich','離大英博物館最近，每天 07:00 開','簡單小店，氣氛分數 4.1',TA+'g186338-d6352741-Reviews-Salt_Pepper-London_England.html']],
+'午餐':[['Bloomsbury Street Kitchen','9–13 Bloomsbury Street','4.8','約 1,250 則','~牛肉薄切佐松露柚子醋|Beef tataki、黃尾鰤魚塔塔|Yellowtail tartare','離大英博物館約 5 分鐘，評價很穩','有人覺得份量小',TA+'g186338-d17763477-Reviews-Bloomsbury_Street_Kitchen-London_England.html',1],
+['Abeno','47 Museum Street','4.4','約 590 則','豬肉花枝蝦大阪燒|Tokyo Mix、培根起司大阪燒|Bacon & Cheese、炸牛肉塊|Beef karaage','家庭經營，評論說很道地','性價比 3.9，先訂位比較穩',TA+'g186338-d1010120-Reviews-Abeno-London_England.html'],
+['Fishoria Fish And Chips','52–54 New Oxford Street','4.7','約 520 則','炸鱈魚薯條|Cod & chips、洋蔥圈|Onion rings','酥脆、份量大，服務親切','尖峰等比較久，品質偶爾不穩',TA+'g186338-d24085383-Reviews-Fishoria_Fish_And_Chips-London_England.html']],
+'車上晚餐':[['M&S Simply Food','St Pancras 車站 The Circle','','','蝦仁美乃滋三明治|Prawn mayonnaise、凱薩雞肉三明治|Chicken Caesar','06:00 開到 23:59','以冷食為主','https://www.marksandspencer.com/stores/st-pancras-rail-circle-simply-food-66',1],
+['Pret A Manger','St Pancras 車站','','','~熱湯|Soup、三明治|Sandwich','有熱湯可以帶上車','查到的營業時間不一致，現場看','https://stpancras-highspeed.com/eat-drink/pret-a-manger/'],
+['Eurostar Café','車上餐車','','','~當季熱食|Hot dish、熱飲|Hot drink','不用提前買，可以線上點餐、刷卡','選擇少，菜單每季換','https://www.eurostar.com/uk-en/travel-info/eurostar-experience/food-on-board/eurostar-cafe']]}},
+
+{id:'feb-19',n:'2/19',w:'星期五',t:'退稅、搭機回台北',s:'11:20 從戴高樂機場第 1 航廈起飛，直飛 13 小時。',
+tl:[['約 07:45','從機場飯店出發','走到 CDGVAL 站，搭免費接駁電車到第 1 航廈。住市區的話要 07:00 前出門搭 RER B。'],
+['約 08:00','先退稅，再託運','跟著 Détaxe 標示到海關旁的 PABLO 機台掃退稅單，通過後才把商品放進託運行李。'],
+['約 08:30','長榮櫃台報到','1 號出境大廳。官網寫 07:30 開櫃，10:20 準時關櫃。'],
+['約 09:30','過安檢後吃早餐','先把手續都辦完再吃。'],
+['11:20','BR88 起飛','',1],
+['2/20 07:20','抵達桃園第 2 航廈','',1]],
+tr:['CDGVAL 每天 04:00 到隔天 01:00，免費。'],
+tip:['經濟艙基本票飛歐洲，每人可託運 2 件，每件 23 公斤。','基本票提早選位要付費，起飛前 48 小時開放線上報到時再選。'],
+bk:'退稅機台出現紅燈：到旁邊的海關櫃台，帶著商品、護照和登機證。',f:{'早餐':[
+['Cojean','戴高樂機場第 1 航廈 5 樓，安檢後','','','~咖啡|Café、輕食|Salade','退稅、託運都辦完再吃，最安心','官網沒寫清楚幾點開；沒查到評分','https://www.parisaeroport.fr/en/passengers/at-the-airport/bars-restaurants/restaurant/cdg?brandId=1719',1],
+['Brioche Dorée','戴高樂機場第 1 航廈，5 樓安檢前、4 樓安檢後','','','~可頌|Croissant、咖啡|Café','安檢前後都有店','官網沒寫清楚幾點開；沒查到評分','https://www.parisaeroport.fr/en/passengers/at-the-airport/bars-restaurants/restaurant/cdg?brandId=37'],
+['機場飯店早餐','','','','訂房時看有沒有含','07:45 出門前吃完','先問平日幾點開始','']]}}
+];
+const city=d=>({'feb-4':'','feb-5':'','feb-11':'Reykjavik','feb-13':'','feb-14':'London','feb-15':'London','feb-16':'London','feb-17':'','feb-18':'London'}[d]??'Paris');
+const $=i=>document.getElementById(i);
+const K={
+plane:'m:M4 15L1.500 7h4L11 13z|l:M12 13L8 6h3.500l7 7z|m:M3 17q0-4 6-4h14q5 0 7 4-1 3-7 3H9q-6 0-6-3z|m:M14 18l-6 9h4.500l8.500-9z|ds:M10.500 16.300h11',
+train:'m:M9 3h14a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4z|d:M9 8h14v7H9z|y:c10.500,20,1.700|y:c21.500,20,1.700|l:M8.500 26L5 30h4l3-4zM23.500 26l3.500 4h-4l-3-4z',
+metro:'m:M4.500 15a11.500 11.500 0 0 1 23 0v8a3 3 0 0 1-3 3h-17a3 3 0 0 1-3-3z|d:M9 15a7 7 0 0 1 14 0v2H9z|y:c10.500,21.500,1.700|y:c21.500,21.500,1.700|l:M2 28h28v2.200H2z',
+bus:'m:M6 5h20a3 3 0 0 1 3 3v16H3V8a3 3 0 0 1 3-3z|d:M6 9h5.500v5H6zM13.250 9h5.500v5h-5.500zM20.500 9H26v5h-5.500z|l:M3 17h26v2.800H3z|m:c9,24.500,3.800|m:c23,24.500,3.800|d:c9,24.500,1.500|d:c23,24.500,1.500',
+boat:'l:M8 11h14l3.500 7h-19z|d:M10.500 13.500h3V16h-3zM15.500 13.500h3V16h-3z|m:M2 18h28l-4.500 7h-19z|ls:M3 29q3-2.500 6.500 0t6.500 0 6.500 0 6.500 0',
+punt:'l:M8 12h6.500v9H8z|m:c11.200,8,3.200|m:M18.500 2.500h2.200L18 28h-2.200z|m:M1 20h30l-4.500 5.500h-21z|ls:M3 29.500q3-2.500 6.500 0t6.500 0 6.500 0 6.500 0',
+door:'l:M6 3h20v27H6z|m:M9.500 6.500h13V30h-13z|y:c19.500,18.500,1.700|m:M3 28h26v2.200H3z',
+home:'l:M22 4h4v8l-4-3.500z|m:M16 3L1.500 16H5v13h22V16h3.500z|d:M13 19h6v10h-6z|y:c17.300,24.500,.9',
+moon:'m:M19 3a13 13 0 1 0 10 18A11.500 11.500 0 0 1 19 3z|y:M25 5l1.200 3 3 1.200-3 1.200L25 13.500l-1.200-3.100-3-1.200 3-1.200z',
+bed:'m:M2 7h3v10h22v-1h3v12h-3v-4H5v4H2z|l:M6.500 11h6a2 2 0 0 1 2 2v3h-8z|l:M16 12h9a2.500 2.500 0 0 1 2.500 2.500V16H16z',
+bag:'l:M11 10V5a2.500 2.500 0 0 1 2.500-2.500h5A2.500 2.500 0 0 1 21 5v5h-2.800V5.300h-4.400V10z|m:M7 9h18a2.500 2.500 0 0 1 2.500 2.500v14A2.500 2.500 0 0 1 25 28H7a2.500 2.500 0 0 1-2.500-2.500v-14A2.500 2.500 0 0 1 7 9z|d:M10 12.500h2.300v12H10zM19.700 12.500H22v12h-2.300z|l:c9.500,29.300,1.700|l:c22.500,29.300,1.700',
+cup:'ls:M10 9q-2-1.800 0-3.500T10 2M16 9q-2-1.800 0-3.500T16 2|l:M23 14h2.500a4.500 4.500 0 0 1 0 9H22v-2.800h3.300a1.700 1.700 0 0 0 0-3.400H23z|m:M4 12h20v8a7 7 0 0 1-7 7h-6a7 7 0 0 1-7-7z|l:M3 28.300h22v2H3z',
+fork:'l:c16.500,16,7.500|d:c16.500,16,4.300|m:M2 4h1.700v7h1.300V4h1.700v7H8V4h1.700v9a3.800 3.800 0 0 1-2.300 3.300V29H4.300V16.300A3.800 3.800 0 0 1 2 13zM25.500 4q5 3 5 14H28v11h-2.500z',
+wine:'m:M8.500 3h15q1.500 13-6 15.300V26H22v3H10v-3h4.500v-7.700Q7 16 8.500 3z|l:M10.700 9h10.600q-.3 6.500-5.300 6.500T10.700 9z',
+church:'l:M2 20l8-5v14H2zM30 20l-8-5v14h8z|m:M14.900 1h2.200v2.500h2.200v2h-2.200V8l6 6v15H8.900V14l6-6V5.500h-2.200v-2h2.200z|y:c16,15.500,2.700|d:M13 29v-4.500a3 3 0 0 1 6 0V29z',
+museum:'m:M16 2.500L30 10v3H2v-3z|l:M5 14.500h4.500V24H5zM13.750 14.500h4.500V24h-4.500zM22.500 14.500H27V24h-4.500z|m:M2 25.500h28v4H2z|d:c16,8.500,1.500',
+tower:'m:M15 1.500h2q1 15 10.500 28h-6.700q-1-6-4.800-6t-4.800 6H4.500Q14 16.500 15 1.500z|d:M10.500 18.500h11v2h-11zM13 11.500h6v1.700h-6z',
+castle:'m:M3 12h4.500v3H11V8h3v3h4V8h3v7h3.500v-3H29v17H3z|l:M15.200 1h1.600v7h-1.600z|y:M16.800 1l6.500 2.300-6.500 2.400z|d:M13 29v-5a3 3 0 0 1 6 0v5zM6.500 18.500h2.300V22H6.500zM23.200 18.500h2.300V22h-2.300z',
+crown:'m:M3 9l7 6 6-10 6 10 7-6-3 15H6z|l:M6 25.500h20v3.300H6z|y:c3,8,2|y:c16,4.500,2.200|y:c29,8,2|d:c16,19,1.900',
+clock:'m:c16,16,14|d:c16,16,10.500|m:M14.900 8.500h2.200v7l5 2.800-1.100 1.900-6.100-3.400z|l:M15 6.500h2v1.300h-2zM15 24.200h2v1.300h-2zM6.500 15h1.300v2H6.500zM24.200 15h1.300v2h-1.300z',
+ben:'m:M9.500 11.500h13V30h-13z|l:M8.500 11l7.500-9.500L23.500 11z|d:c16,17,4.400|m:M15.200 13.800h1.600v3l2.300 1.300-.8 1.300-3.100-1.800z|d:M12.500 24h7v1.600h-7z',
+shop:'l:M9 12V9.500a7 7 0 0 1 14 0V12h-2.800V9.500a4.200 4.200 0 0 0-8.400 0V12z|m:M4.500 11h23l2 18.500h-27z|d:M16 25l-5-4.800a3 3 0 0 1 5-3.400 3 3 0 0 1 5 3.400z',
+tree:'l:M14.300 18h3.400v12h-3.400z|m:c9,16,6.500|m:c23,16,6.500|m:c16,10,8|l:c13,8.500,2.200|l:c21,15,1.800|l:M5 28.500h22v2H5z',
+lamp:'m:M14.800 14h2.400v13.500h4V30H10.800v-2.500h4z|y:M11 6h10l-2 8.500h-6z|m:M9.500 6L16 1.500 22.500 6z|l:M10 17.500h12v2H10z',
+village:'l:M3 14h13v15H3zM18 18h11.500v11H18z|m:M1 14.500L9.500 5l8.500 9.500zM16.500 18.500l7.200-7.500 7.300 7.500z|m:M8.600 14h1.800v15H8.600zM3 20.500h13v1.800H3z|d:M20.500 21h2.700v3h-2.700zM24.800 21h2.700v3h-2.700z',
+palace:'l:M1.500 16h29v13h-29z|m:M10 13h12v16H10zM8.500 13L16 6l7.500 7zM1 13.500h8V17H1zM23 13.500h8V17h-8z|m:M15.300 2.500h1.400V7h-1.400z|y:c16,11,1.600|d:M14 29v-6.500a2 2 0 0 1 4 0V29zM4 20h2.300v5H4zM25.700 20H28v5h-2.300z',
+dome:'l:M14.700 1.500h2.600V8h-2.600z|m:M6.500 17a9.500 10 0 0 1 19 0z|l:M4.500 18h23v3h-23z|m:M6.500 22h19v7.500h-19z|d:M9.500 23.500h2v6h-2zM15 23.500h2v6h-2zM20.500 23.500h2v6h-2z',
+pyramid:'m:M16 4L1.500 28h29z|l:M16 4l14.500 24H16z|ds:M11.200 12h9.600M6.300 20h19.400M16 4v24|m:M1 28h30v2H1z',
+mask:'m:M4 5q12 4.500 24 0v10q0 13-12 14Q4 28 4 15z|d:M7.500 13q3.300-3.500 6.500 0-3.200 2.500-6.500 0zM18 13q3.300-3.500 6.500 0-3.200 2.500-6.500 0z|l:M9.500 18.500q6.500 3 13 0-1 6.500-6.500 6.500t-6.500-6.500z',
+museum2:'m:M3 3h26v22H3z|d:M6 6h20v16H6z|l:M6 22l6-9 5 6 3-3 6 6z|y:c21.500,10.500,2.200|l:M10 26l-3 4.500M22 26l3 4.500',
+paint:'m:M16 3C8 3 2 9 2 16.500S8 29 14.500 29c3 0 2.500-2.500 1.700-4-1-2.500.8-4 3.300-4H24c4 0 6-2.500 6-6C30 8 24 3 16 3z|d:c9,15,2.300|y:c12.500,9,2.300|l:c19.500,8.500,2.300|d:c24.500,13.500,2.300',
+heart:'m:M16 28.500L3.500 16.500a7.200 7.200 0 0 1 12.500-8 7.200 7.200 0 0 1 12.500 8z|ds:M7.500 13q0-3.500 3.500-4',
+cam:'m:M4 9h5l2-4h10l2 4h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2z|d:c16,17.500,6.500|l:c16,17.500,3.800|y:c26,13,1.500',
+mount:'l:c25,7.500,3.700|m:M0 28.500L12 7l6.500 10 3.500-4.500 10 16z|d:M12 7l-4.300 7.700 3.200-1.400 2.300 2.200 2.600-2.600z',
+ice:'m:M5 17.500L11.500 5l6 3.500 4-2.500 6 11.500z|d:M11.500 5l-3 6 3-1 2 2 4-3.500z|l:M3 19.500h26l-7 9.500H11z',
+hot:'ls:M10 14q-3-2.500 0-5.500T10 3M16 14q-3-2.500 0-5.500T16 3M22 14q-3-2.500 0-5.500T22 3|m:M2.500 17.500h27Q29 29 16 29T2.500 17.500z|ds:M8 21.500q2.700-2 5.300 0t5.400 0 5.300 0',
+geyser:'l:M14 25L14.800 5h2.400L18 25z|ls:M16 7q-6-4-9 4M16 7q6-4 9 4M16 12.500q-5-2.500-7 4.500M16 12.500q5-2.500 7 4.500|l:c5.500,15.500,1.500|l:c26.500,15.500,1.500|m:M1.500 29q1-5.500 8-5.500h13q7 0 8 5.500z',
+fall:'m:M1 5h9v20H1zM22 5h9v20h-9z|l:M10.500 6h11v19h-11z|ds:M13.700 9v11M17.300 7v14|l:M3 26.500q3-2.500 6.500 0t6.500 0 6.500 0 6.500 0V30H3z',
+wave:'m:M3 23V12l3-2 3 2v11zM10 23V6l3-2 3 2v17zM17 23V9.500l3-2 3 2V23zM24 23v-7l2.500-1.700L29 16v7z|l:M1 24q3.700-3 7.500 0t7.500 0 7.500 0 7.500 0v6H1z',
+aur:'l:M2 20V9q1.500-3 3 0v11zM10 17V4q1.500-3 3 0v13zM18 19V8q1.500-3 3 0v11zM26 17V4q1.500-3 3 0v13z|y:M6 18V6q1.500-3 3 0v12zM14 18V6q1.500-3 3 0v12zM22 19V6q1.500-3 3 0v13z|m:M0 30l8.500-9 5 5 6.500-7 12 11z',
+gem:'m:M9 4.500h14l7.500 8.500L16 29 1.500 13z|l:M9 4.500l3 8.500h8l3-8.500zM12 13l4 16 4-16z|ds:M2.500 13h27',
+jeep:'m:M4 12h3.500l3-6H22l4.500 6H28a2.500 2.500 0 0 1 2.500 2.500V22h-29v-7.500A2.500 2.500 0 0 1 4 12z|d:M12 8.300h4V12h-5.800zM18 8.300h2.800L23.500 12H18z|l:M1.500 17h29v2h-29z|m:c8.500,23,5|m:c23.500,23,5|d:c8.500,23,2|d:c23.500,23,2',
+paw:'m:M16 15q6 0 8 6.500 1.200 6.500-4 6.500-2 0-4-1-2 1-4 1-5.200 0-4-6.500Q10 15 16 15z|l:c5.500,14.500,3|l:c12,8,3.300|l:c20,8,3.300|l:c26.500,14.500,3',
+bridge:'l:M0 20h32v3H0zM11 10h10v2.300H11z|ls:M1 19Q5 18 6 11M31 19q-4-1-5-8|m:M5.500 9L9 2.500 12.500 9v20h-7zM19.500 9L23 2.500 26.500 9v20h-7z|d:M8 13h2v4H8zM22 13h2v4h-2z',
+sun:'y:M6.500 20a9.500 9.500 0 0 1 19 0z|ys:M16 3v4M4.500 8l2.800 2.800M27.500 8l-2.800 2.800|m:M2 21.500h28v3H2z|l:M6 26.500h20v2.500H6z',
+music:'m:M11.500 6.500L28 3v18.500a4 4 0 1 1-3-3.900V11l-10.500 2.200v11.300a4 4 0 1 1-3-3.900z|l:M14.500 8.800L25 6.500V9l-10.500 2.200z',
+book:'m:M1.500 6q8.500-2.500 13.500 1.500V28q-5-4-13.500-1.500zM30.500 6Q22 3.500 17 7.500V28q5-4 13.500-1.500z|ds:M5 11.500q4-.7 6.500.7M5 16.500q4-.7 6.500.7M27 11.500q-4-.7-6.500.7M27 16.500q-4-.7-6.500.7',
+guard:'l:M4 31q0-9 8-9h8q8 0 8 9z|m:M8.500 13q0-12 7.500-12t7.500 12v3h-15z|d:M10.500 13h11v4.500q-1 5-5.500 5t-5.500-5z|m:c13.700,16.500,1|m:c18.300,16.500,1|y:c16,26,1.100|y:c16,29.300,1.100',
+people:'l:c22.500,10.500,4|l:M20.500 27.500h10.300q0-11-8.300-11-2.500 0-4.200 1.300 2.700 4 2.200 9.700z|m:c11,9.500,5|m:M1.500 28q0-12 9.500-12t9.500 12z',
+pass:'m:M7 2.500h18A2.500 2.500 0 0 1 27.500 5v22a2.500 2.500 0 0 1-2.500 2.500H7A2.500 2.500 0 0 1 4.500 27V5A2.500 2.500 0 0 1 7 2.500z|ds:M22 13a6 6 0 1 1-12 0 6 6 0 1 1 12 0M10 13h12M16 7q-4.500 6 0 12M16 7q4.500 6 0 12|l:M10.500 23h11v2.500h-11z',
+tax:'m:M5.500 2h21v28L23 27.300 19.500 30 16 27.300 12.500 30 9 27.300 5.500 30z|ds:M10 8.500h12M10 13.500h12M10 18.500h6|y:c21.500,20,2.500',
+ticket:'m:M2 7.500h28V13a3 3 0 0 0 0 6v5.500H2V19a3 3 0 0 0 0-6z|ds:M21 9.500v2.500M21 14.700v2.600M21 20v2.500|y:M11 10.500l1.700 3.600 3.900.5-2.900 2.700.8 3.900-3.500-2-3.500 2 .8-3.900-2.900-2.700 3.900-.5z',
+chat:'m:M5 4h22a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H15.500L8 29v-7H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z|d:c10,13,1.900|d:c16,13,1.900|d:c22,13,1.900',
+pin:'m:M16 1.500A10.500 10.500 0 0 1 26.500 12C26.500 19.500 16 30.500 16 30.500S5.500 19.500 5.500 12A10.500 10.500 0 0 1 16 1.500z|d:c16,12,4.300',
+globe:'m:c16,16,14|ds:M2 16h28M16 2q-9 14 0 28M16 2q9 14 0 28',
+star:'m:M16 2.500l4.200 8.700 9.500 1.300-6.900 6.700 1.700 9.500L16 24.200l-8.500 4.500 1.700-9.500-6.900-6.700 9.500-1.300z',
+spark:'m:M13 4l3 8.500 8.500 3-8.500 3L13 27l-3-8.500-8.500-3 8.500-3z|y:M24.500 2l1.600 4.400L30.500 8l-4.400 1.600-1.600 4.400-1.600-4.400L18.500 8l4.400-1.600z|l:M25 20l1.300 3.700L30 25l-3.700 1.300L25 30l-1.300-3.700L20 25l3.700-1.300z',
+alert:'m:M16 2.500q1.500 0 2.400 1.600l11.800 21q1.700 3.400-2 3.900H3.800q-3.700-.5-2-3.900l11.800-21Q14.500 2.500 16 2.500z|d:M14.500 10.500h3l-.5 9h-2z|d:c16,23.500,1.800',
+umb:'m:M2 17a14 14 0 0 1 28 0q-3.500-3-7 0-3.500-3-7 0-3.500-3-7 0-3.500-3-7 0z|ls:M16 17v9a3 3 0 0 1-6 0',
+cro:'m:M1.500 23Q2 7.500 16 6.500 30 7.500 30.500 23q-.3 3-3.500 2Q22 18 16 18T5 25q-3.200 1-3.500-2z|ds:M12 7.500l1.500 10M20 7.500l-1.500 10M4.500 13.500l5 6M27.500 13.500l-5 6',
+bread:'m:M4.500 27.500q-4.500-4.500 1-10L18 5q6-5 9.500-1t-1 9.500L14 26.500q-5.500 5-9.500 1z|ds:M9 16.500l5.500 3M13.500 12l5.500 3M18 7.500l5.500 3',
+egg:'m:c13,17,11.500|m:M22 14.500h9v4.300h-9z|d:M5.500 17q-1-6 5-7 4-1 7.500 2 4 1 3 6-1 5.500-6.500 5-8 2-9-6z|y:c13.300,16.500,3.500',
+pan:'m:M3 28h26v2H3z|l:M5.500 21.500h21a2.700 2.700 0 0 1 0 5.400h-21a2.700 2.700 0 0 1 0-5.400z|m:M5.500 15.500h21a2.700 2.700 0 0 1 0 5.400h-21a2.700 2.700 0 0 1 0-5.400z|l:M5.500 9.500h21a2.700 2.700 0 0 1 0 5.400h-21a2.700 2.700 0 0 1 0-5.400z|m:M8 9.500h16v3q0 1.700-1.800 1.700t-1.800-1.700h-1v5q0 1.700-1.800 1.700t-1.800-1.700v-5h-4v1q0 1.700-1.900 1.700T8 13.500z|y:M12.500 5h7v4.300h-7z',
+sand:'m:M16 3L1.500 19h29z|l:M16 7.500L7.500 17h17z|y:M2 20.500h28v2.300H2z|l:M1 23.500q3.700 3 7.500 0t7.500 0 7.500 0 7.500 0v1.700H1z|m:M2 26h28v3.300H2z',
+burger:'m:M2.500 13.500Q2.500 4 16 4t13.500 9.500z|d:c10.500,9,1.100|d:c16,7.500,1.100|d:c21.500,9,1.100|l:M2 15h28v2q-2.300 3-4.700 0-2.300 3-4.600 0-2.400 3-4.700 0-2.300 3-4.700 0-2.300 3-4.600 0-2.400 3-4.700 0z|y:M3.500 20h25v2.200h-25z|m:M2.500 23.500h27v1q0 4-4 4h-19q-4 0-4-4z',
+crepe:'l:c16,16,14|m:M16 4.500L27.500 16 16 27.500 4.500 16z|d:c16,16,5.500|y:c16,16,3',
+soup:'ls:M10 11q-2.500-2 0-4.500T10 2M16 11q-2.500-2 0-4.500T16 2M22 11q-2.500-2 0-4.500T22 2|l:M2.500 13.500h27v2.500h-27z|m:M3 17h26q-.5 10-8.500 12.500h-9Q3.500 27 3 17z',
+ramen:'ls:M7 15q0-6 4-6t4 6M13 15q0-6 4-6t4 6|m:M21 2l2 .7-3.800 13H17zM26 3l2 1-6.500 12h-2.300z|y:c24.500,13.500,2.700|m:M2.500 16h27q-.5 10.500-9 13.500h-9Q3 26.500 2.500 16z|ds:M7 21h18',
+steak:'m:M3 18.500Q1.500 6 13.500 5q9-1 11.500 5 6 2 5 9-1 8.500-11.500 8.500Q4.500 28 3 18.500z|l:M7.500 17.500q0-7.500 7-8 6-.5 7 4 4.500 1.200 3.500 5-1 4.500-7.500 4.500-9 0-10-5.500z|d:c13.500,16,2.500',
+leg:'l:M9.500 19l3.700 3.700-4.700 4.300q-.3 3-2.700 3t-2.200-2.200Q1.500 27.500 1.500 25.300T4.800 22.700z|m:M13 3.500q9-2 13.500 4T25 21.500q-5 5-11.500 3Q6 21 7 12.500q1-7 6-9z|ds:M18 7.500q5 .8 5 6',
+fish:'m:M1.500 16.500q8-12 20-5l9-5v20l-9-5q-12 7-20-5z|d:c8.500,15.500,1.700|ds:M13.500 11.500q3 5 0 10|l:M12 9.500q3.500-5 7.500-1l1 2.500q-4-2.500-8.500-1.500z',
+chips:'y:M7 6h3.700v11H7zM12.300 3H16v13h-3.700zM17.500 5.500h3.700V16h-3.700zM22.700 8h3.300v8h-3.300z|m:M4 14.500h24l-4.500 15h-15z|d:M5.700 19h20.600l-.8 2.500H6.500z',
+oyster:'m:M16 29Q2 25 2 14 5 3.500 16 3.500T30 14q0 11-14 15z|ds:M16 24V8M13.500 24L8 10.500M18.500 24L24 10.500|d:c16,24,3',
+pasta:'y:M5 15.500Q6 6 16 6t11 9.500z|ds:M9 15q1-5.500 7-5.500t7 5.500M13 15q.5-2 3-2t3 2|m:M2 16.500h28Q29 26 21 29H11Q3 26 2 16.500z',
+pizza:'m:M2.500 8Q16-.5 29.500 8l-2 4Q16 5.500 4.500 12z|y:M5.500 13q10.500-5.500 21 0L16 30.500z|m:c12.500,14.500,2.200|m:c19.500,15.500,2.200|m:c15.500,21.500,1.900',
+cake:'l:M2.500 16L25 6.500q4.500 3 4.500 9.500z|m:M2.500 17h27v11h-27z|d:M2.500 21h27v2.500h-27z|m:c24,5.500,2.700',
+pita:'l:c8.500,12,4|l:c16,9.500,4.700|l:c23.500,12,4|m:M2 14h28q-.5 15-14 15T2 14z|d:M4 16.500h24l-.5 2h-23z',
+cheese:'y:M2 16.500L23 5q6.500 3.500 7 11.500z|m:M2 18h28v10.500H2z|d:c9,23.500,2.300|d:c17.500,22,1.700|d:c24.500,24.500,2.300',
+cloche:'m:c16,6.500,2.300|m:M3 21.500a13 13 0 0 1 26 0z|ds:M8.500 17.500q1.500-4.500 6-5.500|l:M1 23h30v3.500H1z',
+curry:'l:c11,12,5.500|y:M12 15.500q1.500-7 9-6 5 1 5.500 6z|m:M2 16.500h28Q29 26 21 29H11Q3 26 2 16.500z|ds:M7 21h18',
+bao:'m:M2.500 23Q2.500 9 16 6q13.500 3 13.500 17 0 4-13.500 4T2.500 23z|ds:M16 6.500v7M11 9l3 5.500M21 9l-3 5.500|l:M1 28h30v2H1z',
+pie:'m:M3 14Q4.500 5 16 5t13 9z|ds:M11.500 8.500l1.700 3.300M16 7.500v4M20.500 8.500l-1.700 3.300|l:M1 14.500h30V18H1z|m:M3.500 19.500h25l-3 9.500h-19z',
+leaf:'l:M4 16Q2.500 7 9.500 6q5 1 5.500 6 2-8 9-6.500 5 4.500 3.500 10.500z|y:c17,13,3|m:M2 16.500h28Q29 26 21 29H11Q3 26 2 16.500z',
+roll:'m:c16,16,14|ds:M16 16.500a2.300 2.300 0 1 1 2-2.500 5 5 0 1 1-8.500 1 8.300 8.300 0 0 1 14-4 8.500 8.500 0 0 1-2.500 13q-5 2.300-10-.5',
+cone:'l:c16,11,8|m:M7 15h18l-9 15.500z|ds:M11.500 16.500l7 8M20.500 16.500l-7 8|y:c16,3.500,2.300',
+dog:'l:M5.500 14h21a5 5 0 0 1 5 5q0 7-7 7h-17q-7 0-7-7a5 5 0 0 1 5-5z|m:M4 9.500h24a4.500 4.500 0 0 1 0 9H4a4.500 4.500 0 0 1 0-9z|ds:M5 14q2-3 4.400 0t4.400 0 4.400 0 4.400 0 4.400 0'};
+const ic=(k,c)=>`<svg class="ic${c?' '+c:''}" viewBox="0 0 32 32" aria-hidden="true">${K[k].split('|').map(p=>{const i=p.indexOf(':'),a=p.slice(0,i),v=p.slice(i+1);if(v[0]!=='c')return `<path class="${a}" d="${v}"/>`;const q=v.slice(1).split(',');return `<circle class="${a}" cx="${q[0]}" cy="${q[1]}" r="${q[2]}"/>`}).join('')}</svg>`;
+const T={2:'plane train bag cup fork lamp palace church dome wine moon',3:'cup church mask fork tree pyramid wine moon',4:'door cup train church village fork clock church train museum2 wine moon',5:'door cup train bus pin castle lamp fork cam bus train wine moon',6:'door heart dome paint fork lamp tree wine bag',7:'door bag cup train people pass plane hot wine aur',8:'mount geyser fall wave bed',9:'mount fork ice jeep bed',10:'gem fork fall fall bed',11:'paw hot village wine',12:'door tax plane fork tower ramen boat spark',13:'door palace tree fork crown train shop wine',14:'cup bag pass train fork home ben wine moon',15:'door cup guard tree fork church museum wine music moon',16:'door cup castle bridge fork dome sun shop wine moon',17:'door cup train bus church fork punt book museum music train wine moon',18:'door bag cup museum fork book shop pass train bag bed',19:'door tax pass cup plane home'};
+const F={2:['pan pan cro','pasta crepe pita','cheese crepe soup'],
+3:['roll egg cro','cake steak bread','leg ramen soup'],
+4:['cro cup cup','soup burger fish','soup leg leaf'],
+5:['bread cro cup','leg crepe soup','crepe crepe cheese'],
+6:['bread cro bread','egg crepe steak','pasta steak leg'],
+7:['roll cake cup'],
+11:['roll cone dog'],
+13:['cloche cro cup','crepe fish egg','pie steak oyster'],
+14:['cloche sand leaf','curry burger steak','leg fish bread'],
+15:['egg egg pan','chips chips sand','steak oyster pasta'],
+16:['egg cup egg','pasta cheese oyster','bao chips pie'],
+17:['sand egg egg','sand steak chips','pizza cloche chips'],
+18:['egg pan sand','cloche pan chips','sand soup cup'],
+19:['cup cro cloche']};
+const TI={t0:'train',t1:'bus',e1:'pass',e2:'train',t9:'people',h1:'home',b1:'bag',e3:'bed',t2:'pyramid',t3:'church',t4:'mask',t5:'museum2',t6:'palace',t7:'train',e4:'castle',e7:'train',e6:'church',e5:'sun',t8:'fork',t10:'church',x1:'alert'};
+const CI=['pyramid church mask museum2 palace castle bus clock metro','pass castle church metro train church'],QI=['metro ticket train metro train train alert pass','people train home'];
+const MI={'早餐':'cup','午餐':'fork','晚餐':'wine','車上晚餐':'train'};
+K.walk='m:M7.500 2.500q4.500-.5 5 5 .3 4-1.500 7.500l-5.500-.8Q3.500 11 4 7q.4-4 3.500-4.500z|l:M5.300 16.300l5.500.8q.6 4-2.300 4.400-3.300.3-3.200-5.200z|m:M23.500 9.500q3.800.3 4.300 4.500.4 4-1.800 7.300l-5.600.7Q18.500 18 18.900 14q.6-4.700 4.600-4.500z|l:M20.900 24l5.500-.8q.3 5.300-2.800 5.700-3 .2-2.700-4.900z';
+const GO={
+2:['clock 入境、領行李約 2 小時','train 電車＋RER B＋5 號線，約 1 小時 20 分','walk 走路約 8 分','walk 走路約 10 分','walk 走路約 17 分','walk 走路約 20 分','walk 走路約 12 分','walk 走路約 7 分','walk 走路約 10 分','metro 4 號線直達，約 25 分'],
+3:['metro 4 號線直達，約 20 分','metro 7 號線，約 20 分','walk 走路約 4 分','walk 走路約 6 分','walk 走路約 22 分，或 1 號線 2 站','walk 走路約 10 分','metro 3 號線直達，約 20 分'],
+4:['metro 3 號線直達，約 15 分','walk 走路約 5 分','train 火車 1 小時 15 分，再走約 17 分','walk 走路約 5 分','walk 走路約 3 分','walk 走路約 10 分','walk 走路約 5 分','walk 走路約 16 分到車站','train 火車 1 小時 22 分，再搭地鐵約 15 分','walk 走路約 5 分','metro 12 號線轉 3 號線，約 35 分'],
+5:['metro 走路＋4 號線，約 40 分','walk 就在車站裡','train 火車 1 小時 30 分','bus 巴士 1 小時 15 分','bus 接駁車約 12 分，再走上坡約 20 分','walk 走下山約 10 分','bus 接駁車約 12 分','walk 走路約 10 分','clock 16:25 前到站牌','bus 巴士 1 小時 15 分','train 火車 1 小時 32 分，再走約 6 分','metro 4 號線直達，約 35 分'],
+6:['metro 3 號線轉 12 號線，約 35 分','walk 上坡約 10 分，或搭纜車','walk 走路約 4 分','walk 走路約 8 分','metro 12 號線直達，約 30 分','walk 走路約 17 分','walk 走路約 13 分','metro 4 號線直達，約 30 分'],
+7:['metro 5 號線 3 站，約 25 分','walk 走路約 4 分','walk 走路約 4 分','train RER B＋接駁電車，約 50 分','walk 同一個航廈','clock 過安檢，先吃午餐','plane 飛 3 小時 40 分，再坐車約 20 分','walk 就在藍湖裡','bus 團體巴士約 45 分到 1 小時'],
+8:['bus 車程約 50 分','bus 車程約 10 分','bus 車程約 2.5 小時','bus 車程約 1 小時'],
+9:['bus 車程約 15 分','bus 車程約 1 小時','jeep 現場換超級吉普車','bus 車程約 20 分，看住哪間飯店'],
+10:['bus 車程約 5 分','bus 車程約 3 小時','bus 車程約 25 分','bus 車程約 1 小時'],
+11:['bus 車程約 45 分','bus 車程約 15 分','walk 就在市區裡'],
+12:['bus 車程約 45 分','clock 過安檢','plane 飛 3 小時 30 分','bus 團體巴士約 1 小時','bus 團體巴士','metro 9 號線直達，約 30 分','walk 走路約 5 分'],
+13:['train 走路＋L 線，約 1 小時 10 分','walk 就在宮殿後面','walk 走路約 18 分','walk 走路約 40 分','walk 走路約 40 分到車站','train L 線約 40 分，再走約 10 分','walk 走路約 5 分'],
+14:['metro 地鐵約 25 分','walk 同一個車站','clock 過安檢和英國入境','train Eurostar 2 小時 28 分','train 走路＋Lioness 線＋公車，約 50 分','metro 公車＋Bakerloo 線，約 45 分','walk 走路約 30 分','metro Bakerloo 線＋公車，約 40 分'],
+15:['metro 公車＋地鐵，約 50 分','walk 走路約 18 分','walk 走路約 10 分','walk 走路約 8 分','walk 走路約 7 到 13 分','walk 走路約 20 分','walk 走路約 10 分','walk 走路約 5 到 15 分','metro Bakerloo 線＋公車，約 40 分'],
+16:['metro 公車＋地鐵，約 55 分','walk 走路約 7 分','walk 走路約 7 分','walk 走路約 20 分','walk 走路約 12 分','walk 走路約 20 分','metro Central 線直達，約 25 分','walk 走路約 10 分','metro Central 線＋公車，約 35 分'],
+17:['train 公車＋Lioness 線，約 45 分','walk 走路約 15 分','train 快車 49 分','bus U 線公車約 15 分','walk 走路約 3 分','walk 走路約 5 分','walk 走路約 12 分','walk 走路約 15 分','walk 走路約 10 分','walk 走路約 30 分到車站，或搭公車','train 快車 51 分','train 走路＋Lioness 線＋公車，約 50 分'],
+18:['train 公車＋Lioness 線，約 45 分','walk 走路約 6 到 12 分','walk 走路約 20 分','walk 走路約 4 分','walk 走路約 25 分','walk 走路約 5 到 10 分','walk 同一個車站','clock 過安檢和入境','train Eurostar 2 小時 28 分','walk 同一個車站'],
+19:['train 接駁電車約 15 分','walk 同一個航廈','clock 過安檢','walk 走到登機門','plane 飛 13 小時']};
+const LN={
+2:['Aéroport Charles de Gaulle','Gare du Nord','','','Le Marais','Place des Vosges','Hôtel de Ville・Île Saint-Louis','Cathédrale Notre-Dame','Place Saint-Michel・Panthéon','Quartier Latin',''],
+3:['','Sainte-Chapelle','Palais Garnier','','Place Vendôme・Jardin des Tuileries・Place de la Concorde','Musée du Louvre','',''],
+4:['','','Gare Saint-Lazare','Cathédrale Notre-Dame de Rouen','Église Saint-Maclou','','Gros-Horloge','Place du Vieux-Marché・Église Sainte-Jeanne-d\u0027Arc','Gare de Rouen Rive Droite','Musée d\u0027Orsay','',''],
+5:['','','Gare Montparnasse','Gare Routière de Rennes','Mont-Saint-Michel','Abbaye du Mont-Saint-Michel','Remparts・Grande Rue','','Barrage','','Gare de Rennes','',''],
+6:['','Le Mur des Je t\u0027aime','Basilique du Sacré-Cœur','Place du Tertre','Montmartre','Saint-Germain-des-Prés','Jardin du Luxembourg','',''],
+7:['','Gare du Nord・Consignes','','','CDG Terminal 1','','','Bláa lónið・Blue Lagoon','','Aurora・Norðurljós'],
+8:['Þingvellir','Geysir・Strokkur','Gullfoss','Reynisfjara','Kirkjubæjarklaustur'],
+9:['Vestrahorn','Höfn','Jökulsárlón','Blue Ice Cave',''],
+10:['Diamond Beach','Jökulsárlón','Skógafoss','Seljalandsfoss','Hveragerði'],
+11:['','Sky Lagoon','Hallgrímskirkja・Rainbow Street',''],
+12:['','Keflavíkurflugvöllur','','','Arc de Triomphe・Tour Eiffel','','Bateaux Parisiens','Tour Eiffel'],
+13:['Gare Saint-Lazare','Château de Versailles','Jardins de Versailles','Marché Notre-Dame','Grand Trianon・Petit Trianon','','Galeries Lafayette Haussmann','Palais Garnier'],
+14:['','Gare du Nord','','','King\u0027s Cross','','Big Ben・Westminster Bridge・South Bank','Soho',''],
+15:['','','Buckingham Palace','St James\u0027s Park','','Westminster Abbey','Trafalgar Square・National Gallery','Covent Garden','West End',''],
+16:['','','Tower of London','Tower Bridge','Borough Market','Millennium Bridge・St Paul\u0027s Cathedral','Sky Garden','Liberty London','Soho',''],
+17:['','','King\u0027s Cross Station','Cambridge','King\u0027s College Chapel','','Punting on the River Cam','Trinity College・Market Square','Fitzwilliam Museum','Choral Evensong','Cambridge Station','',''],
+18:['','St Pancras International','','British Museum','','British Library・Platform 9¾','','','','Gare du Nord',''],
+19:['','Détaxe・PABLO','CDG Terminal 1','','','']};
+const ST={
+2:[['孚日廣場','Place des Vosges','1612 年落成，是巴黎最早規劃的廣場。大文豪雨果在 6 號住了 16 年，現在是他的紀念館。','lamp'],['聖母院','Notre-Dame de Paris','1163 年動工，蓋了將近 200 年。2019 年失火，修了五年，2024 年 12 月才重新開放。','church']],
+3:[['聖禮拜堂','Sainte-Chapelle','國王路易九世為了收藏耶穌的荊棘冠而建，1248 年完成。彩繪玻璃上有 1,113 個聖經故事場景。','church'],['加尼葉歌劇院','Palais Garnier','1875 年開幕，《歌劇魅影》就是以這裡為舞台。地底下真的有一座蓄水池。','mask'],['羅浮宮','Musée du Louvre','原本是 12 世紀末的城堡，後來變成王宮，1793 年才成為博物館。玻璃金字塔是貝聿銘設計的。','pyramid']],
+4:[['魯昂大教堂','Cathédrale de Rouen','莫內在 1892 到 1894 年間，把同一面牆畫了三十多幅，畫的是不同時間的光。奧賽收藏了其中五幅，晚上可以去找找看。','paint'],['舊市集廣場','Place du Vieux-Marché','1431 年，聖女貞德在這裡受火刑，當時大約 19 歲。','lamp'],['奧賽美術館','Musée d\u0027Orsay','前身是為 1900 年世界博覽會蓋的火車站，所以裡面還有大時鐘。1986 年改成美術館。','clock']],
+5:[['聖米歇爾山','Mont-Saint-Michel','傳說西元 708 年，大天使托夢，要主教在這座小島上蓋教堂。法國大革命後，這裡還當過監獄。','castle']],
+6:[['愛牆','Le Mur des Je t\u0027aime','612 片藍色磁磚上，用各國文字寫了 311 次「我愛你」。找找看中文在哪裡。','heart'],['聖心堂','Sacré-Cœur','1875 年動工，1914 年完工。用的石頭碰到雨水會滲出白色的方解石，所以越淋越白。','dome'],['盧森堡公園','Jardin du Luxembourg','1612 年，法王亨利四世的遺孀瑪麗・德・麥地奇買下這塊地，照著她從小長大的佛羅倫斯宮殿和花園來蓋。','tree']],
+7:[['藍湖溫泉','Bláa lónið','水是旁邊地熱發電廠用過的地熱海水，1976 年電廠啟用後意外積成湖。水裡的矽會反光，所以看起來是牛奶藍。','hot']],
+8:[['辛格維爾','Þingvellir','西元 930 年，冰島人就在這裡開會立法，是世界最早的議會之一。北美和歐亞兩塊板塊每年大約分開 2 公分，這裡就看得到裂谷。','mount'],['間歇泉','Geysir','英文的 geyser（間歇泉）這個字，就是從這裡的地名來的。','geyser'],['黑沙灘','Reynisfjara','黑沙是熔岩碎成的。傳說海裡的石柱是半夜拖船的巨魔，來不及在天亮前躲好，就變成石頭了。','wave']],
+9:[['蝙蝠山','Vestrahorn','「蝙蝠山」其實是旁邊 Brunnhorn 的綽號，它的三個尖峰像蝙蝠俠的標誌。兩座山連在一起，拍照時記得一起入鏡。','mount'],['傑古沙龍冰河湖','Jökulsárlón','冰河後退之後才出現的湖，不到一百歲，卻已經是冰島最深的湖。','ice']],
+10:[['鑽石沙灘','Diamond Beach','冰塊從冰河湖漂進海裡，又被海浪推回岸上，在黑沙上亮得像鑽石。','gem'],['斯科加爾瀑布','Skógafoss','高約 60 公尺。傳說最早在這裡定居的維京人，把一箱金子藏在瀑布後面，到現在都沒人找到。','fall']],
+11:[['哈格陵姆教堂','Hallgrímskirkja','蓋了 41 年，1986 年完工。外牆的線條據說是模仿冰島的玄武岩柱。','church']],
+12:[['凱旋門','Arc de Triomphe','拿破崙 1806 年下令興建，30 年後才蓋好，他沒能活著看到。','museum'],['艾菲爾鐵塔','Tour Eiffel','為 1889 年世界博覽會蓋的，原本說好 20 年後拆掉，因為能架無線電天線才留下來。','tower']],
+13:[['鏡廳','Galerie des Glaces','357 面鏡子對著 17 扇大窗。1919 年結束第一次世界大戰的《凡爾賽條約》就在這裡簽署。','palace'],['拉法葉百貨','Galeries Lafayette','彩繪玻璃圓頂 1912 年完成，離地約 43 公尺。站在正中間往上拍最漂亮。','shop']],
+14:[['大笨鐘','Big Ben','「大笨鐘」其實是裡面那口大鐘的名字，塔本身叫伊莉莎白塔。','ben']],
+15:[['白金漢宮','Buckingham Palace','1837 年維多利亞女王第一個搬進來長住，從此就是英國國王在倫敦的正式住所。屋頂升的是皇家旗，代表國王在家。','guard'],['西敏寺','Westminster Abbey','從 1066 年起，英國國王幾乎都在這裡加冕。牛頓和達爾文也葬在裡面。','crown']],
+16:[['倫敦塔','Tower of London','傳說塔裡的渡鴉要是飛走，王國就會滅亡，所以到現在都養著至少六隻。','castle'],['倫敦塔橋','Tower Bridge','1894 年啟用，橋面到現在還會打開讓大船通過，一年大約 800 次。','bridge']],
+17:[['國王學院禮拜堂','King\u0027s College Chapel','1446 年動工，前後歷經好幾位國王才完成，有世界最大的扇形拱頂。','church'],['數學橋','Mathematical Bridge','整座彎橋都是用直的木頭拼成的。常聽到「牛頓蓋的」，其實蓋橋時他已經過世了。','punt']],
+18:[['羅塞塔石碑','Rosetta Stone','同一段話用三種文字刻在石頭上，學者靠它在 1822 年解開了埃及象形文字。','book']]};
+const PACK=[
+['pass','文件','護照（效期六個月以上）、機票、Eurostar 車票、英國 ETA 核准信、門票、旅平險保單、大頭照 1 張（辦 Navigo 卡）'],
+['tax','錢和卡','能感應的信用卡，每人一張、歐元和英鎊少量現金、提款卡'],
+['cam','電子用品','手機和充電器、行動電源（只能放隨身行李）、歐洲圓頭轉接頭（法國、冰島）、英國三孔方頭轉接頭、歐洲和英國都能用的網卡'],
+['mount','冰島保暖','防水外套、羽絨衣或刷毛衣、發熱衣褲、防水褲、毛帽、手套、圍巾、防水止滑鞋、冰爪（先問領隊有沒有提供）'],
+['hot','泡湯','泳衣，2/7 要放隨身行李、髮圈、潤髮乳、手機防水袋'],
+['bag','每天隨身','水壺、折疊傘、面紙、購物袋、保濕乳液、護唇膏、太陽眼鏡'],
+['heart','藥品','感冒藥、止痛藥、腸胃藥、暈車藥、個人的處方藥'],
+['bed','盥洗和睡眠','牙刷牙膏、保養品、眼罩、耳塞、拖鞋、睡衣']];
+const FLY=[
+['去程','2/1 星期一','台北','桃園機場第 2 航廈','23:05','巴黎','戴高樂機場第 1 航廈','2/2 07:45','長榮航空','BR87','2 件，每件 23 公斤','20:00 前到機場','feb-2'],
+['去冰島','2/7 星期日','巴黎','戴高樂機場第 1 航廈','13:00','冰島','凱夫拉維克機場','15:40','冰島航空','FI543','1 件，20 公斤','10:00 跟團會合','feb-7'],
+['回巴黎','2/12 星期五','冰島','凱夫拉維克機場','07:30','巴黎','戴高樂機場第 1 航廈','12:00','冰島航空','FI542','1 件，20 公斤','05:00 到機場','feb-12'],
+['回家','2/19 星期五','巴黎','戴高樂機場第 1 航廈','11:20','台北','桃園機場第 2 航廈','2/20 07:20','長榮航空','BR88','2 件，每件 23 公斤','08:30 櫃台報到','feb-19']];
+const RAIL=[['2/4','巴黎到魯昂','08:40','09:55','NOMAD','train'],['2/4','魯昂回巴黎','16:01','17:23','NOMAD','train'],['2/5','巴黎到雷恩','06:45','08:15','OUIGO','train'],['2/5','雷恩到聖米歇爾山','08:45','10:00','Keolis 巴士','bus'],['2/5','聖米歇爾山回雷恩','16:45','18:00','Keolis 巴士','bus'],['2/5','雷恩回巴黎','18:35','20:07','TGV INOUI','train'],['2/14','巴黎到倫敦','10:02','11:30','Eurostar','train'],['2/17','倫敦到劍橋','09:54','10:43','Great Northern','train'],['2/17','劍橋回倫敦','19:13','20:04','Great Northern','train'],['2/18','倫敦回巴黎','16:31','19:59','Eurostar','train']];
+const DRK=[['wine','諾曼第蘋果酒','2/4'],['cup','英式紅茶','2/16'],['wave','冰島的冷水，水龍頭打開就能喝','2/7']],
+TIPS=[['umb','巴黎和倫敦約 3 到 9 度，常下小雨，傘和防水鞋都要帶。'],['mount','冰島約零下 2 到 3 度，風很大。約 09:40 才天亮，17:40 就天黑。'],['heart','2/14 是情人節，倫敦的晚餐一定要先訂位。'],['alert','巴黎寒假從 2/6 開始，英國期中假是 2/15 那週，景點人會變多。']];
+// 手冊版專用資料：只重新編排，事實都來自原本的行程資料
+const KEY={2:[0,5,7,8],3:[1,2,4,5],4:[2,3,6,9],5:[2,4,5,10],6:[1,2,5,6],7:[4,6,7,9],8:[0,1,2,3],9:[0,2,3],10:[0,2,3],11:[0,1,2],12:[2,4,6,7],13:[1,4,6,7],14:[3,6,7],15:[2,5,6,8],16:[2,3,6,7],17:[2,4,6,9],18:[3,5,8],19:[1,2,4]};
+const TK={
+2:[['Navigo 週票','€33.40'],['聖母院','免費']],
+3:[['聖禮拜堂','€22'],['加尼葉歌劇院','€25'],['羅浮宮','€32']],
+4:[['魯昂來回火車','€24'],['魯昂大鐘樓','€7.85'],['奧賽晚間票','€12']],
+5:[['雷恩來回火車','€68 起'],['Keolis 巴士來回','€25 起'],['修道院','€13']],
+6:[['Navigo 週票','到 2/7 都能用']],
+7:[['Navigo 週票','今天最後一天'],['FI543 機票','冰島團']],
+8:[['今天跟團','不用自己買票']],9:[['今天跟團','不用自己買票']],10:[['今天跟團','不用自己買票']],
+11:[['雪橇犬','自費 €300']],
+12:[['地鐵單程票','€2.60'],['塞納河遊船','約 €15 到 €20']],
+13:[['凡爾賽宮全區票','€27'],['L 線單程票 2 張','每張 €2.60']],
+14:[['英國 ETA','£20'],['Eurostar 去程','£56.50'],['倫敦地鐵公車','每日最多 £10.50']],
+15:[['西敏寺','£32'],['國家美術館','免費'],['音樂劇','想看再訂']],
+16:[['倫敦塔','£38'],['Sky Garden','免費，要預約']],
+17:[['劍橋來回火車','£30.40'],['國王學院禮拜堂','£17'],['康河撐篙','£15 起']],
+18:[['Eurostar 回程','£74'],['大英博物館','免費，先訂時段'],['RER B 到機場','€14.90']],
+19:[['BR88 機票',''],['護照、退稅單','放隨身包']]};
+const GRP=[['p','1~6','巴黎行',[1,2,3,4,5,6]],['i','7~11','冰島行',[7,8,9,10,11]],['p','12~13','再回巴黎',[12,13]],['u','14~18','倫敦行',[14,15,16,17,18]],['p','19','回家',[19]]];
+const STAY=[
+['p','PARIS','巴黎 3 區','2/2 到 2/7，5 晚',['Temple 站走約 2 分鐘，搭 3 號線。','République 站走約 5 分鐘，搭 5 號線到 Gare du Nord。','Strasbourg–Saint-Denis 站走約 9 分鐘，搭 4 號線。']],
+['i','ICELAND','冰島跟團住宿','2/7 到 2/12，5 晚',['2/7 Hotel Kríunes、Hotel Kvika 或同級','2/8 Magma Hotel、Foss Núpar、Stracta Apartments 或同級','2/9 Hotel Jökulsárlón 或同級','2/10 The Greenhouse Hotel 或同級','2/11 Exeter Hotel 或同級']],
+['p','PARIS','歌劇院區四星飯店','2/12 到 2/14，2 晚',['M Social、Marriott Opera Ambassador、NH Opéra Faubourg、Pulitzer 或同級，跟團安排。']],
+['u','LONDON','朋友家','2/14 到 2/18，4 晚',['倫敦西北邊的 Harlesden 附近，進市區約 40 分鐘。','搭公車 5 到 7 分鐘可到 Harlesden 站和 North Acton 站。']],
+['p','CDG','戴高樂機場旁飯店','2/18 到 2/19，1 晚',['還沒訂。選 Roissypôle 區，走路就到 RER 和 CDGVAL。']]];
+const TRN=[
+['Navigo 週票','機場 RER 站內','2/2 到 2/7','€33.40，週一到週日有效，含機場。實體 Navigo Découverte 卡另付 €5，帶一張小張大頭照。也可存進手機。照這份行程第一週的搭車次數，比單買划算。','navigo'],
+['巴黎單程票','車站','2/12 到 2/14、2/18 到 2/19','地鐵、火車、RER 單程 €2.60，機場單程 €14.90。','tplus'],
+['TGV 和魯昂火車','<a href="https://www.sncf-connect.com/">SNCF Connect</a>','2/4、2/5','越早買越便宜。付款前確認日期是 Thu 04 Feb 和 Fri 05 Feb。','sncf'],
+['Eurostar','<a href="https://www.eurostar.com/">Eurostar 官網</a>','2/14、2/18','一定要有來回，2/18 當晚回到巴黎。','euro'],
+['倫敦地鐵和公車','不用買','2/14 到 2/18','直接感應信用卡，不用買票卡。朋友家在 3 區，1 到 3 區每日上限 £10.50。每人固定用同一張卡。','tap'],
+['劍橋火車','<a href="https://www.nationalrail.co.uk/">National Rail</a>','2/17','要另外買票。劍橋站不能感應信用卡或 Oyster 進出，在 King\u0027s Cross 用感應卡進站，到那邊會出不來。','rail']];
+const RULE=['進站要感應票卡。出站前票都要留著，可能會查票。','1、4、14 號線的車門會自己開，其他線有些要自己按鈕或扳把手。','手扶梯靠右站，左邊讓趕時間的人走。','車上人多時，後背包拿下來提在手上。','有些樓梯只能單向走，看到禁止標誌不要逆向，會罰錢。','地鐵和景點附近扒手多，手機和錢包放前面。'];
+const BUS=['在站牌等車，看到要搭的號碼就招手。','從前門上車，信用卡或手機在黃色感應器刷一次。','車上不收現金。','下車前按鈴，從中門下車，不用再刷卡。'];
+const AIR=['護照隨身攜帶，不要放託運。','行動電源只能放隨身行李。','長榮每人可託運 2 件，每件 23 公斤。','冰島來回每人只能託運 1 件 20 公斤，用不到的先寄放在巴黎車站。','液體每瓶 100 毫升以內才能放隨身行李。','2/7 下飛機直接去泡藍湖，泳衣放隨身行李。'];
+// 位置圖：[名稱, 日期, 經度, 緯度, 標籤方向(r/l/t/b), 是否車站]
+const GEO={
+p:{box:[2.2835,48.8365,2.3785,48.8915],h:430,
+ river:[[2.395,48.8315],[2.378,48.8415],[2.366,48.8475],[2.3585,48.8505],[2.352,48.8545],[2.345,48.8575],[2.337,48.8587],[2.329,48.8612],[2.3195,48.8637],[2.3095,48.8639],[2.3005,48.8636],[2.2935,48.8603],[2.288,48.8555],[2.2815,48.8495],[2.272,48.8405]],
+ isle:[[2.3462,48.8551,15,4.2,-27],[2.3568,48.8517,9,3.8,-24]],
+ road:[[[2.27,48.881],[2.295,48.8738],[2.3212,48.8656],[2.3522,48.8566],[2.3692,48.8532],[2.39,48.848]],[[2.3585,48.892],[2.3555,48.876],[2.3475,48.8575],[2.3415,48.846],[2.334,48.832]],[[2.3245,48.8697],[2.332,48.8712],[2.345,48.8715],[2.355,48.8692],[2.3636,48.8675],[2.3692,48.8532]],[[2.3205,48.8402],[2.329,48.848],[2.3333,48.854],[2.335,48.8585]],[[2.281,48.862],[2.295,48.8738],[2.316,48.8835],[2.337,48.884],[2.36,48.884],[2.38,48.8835]]],
+ pt:[['艾菲爾鐵塔','2/12',2.2945,48.8584,'r'],['凱旋門','2/12',2.295,48.8738,'t'],['協和廣場','2/3',2.3212,48.8656,'t'],['歌劇院','2/3',2.3319,48.8722,'r'],['羅浮宮','2/3',2.3364,48.8609,'r'],['奧賽','2/4',2.3266,48.8598,'l'],['聖禮拜堂','2/3',2.345,48.8554,'t'],['聖母院','2/2',2.3499,48.853,'b'],['孚日廣場','2/2',2.3655,48.8555,'t'],['聖心堂、愛牆','2/6',2.3431,48.8862,'l'],['聖日耳曼','2/6',2.3333,48.854,'l'],['盧森堡公園','2/6',2.3372,48.8462,'r'],['Gare du Nord','',2.3553,48.8809,'r',1],['Montparnasse','',2.3205,48.8402,'l',1],['Saint-Lazare','',2.3253,48.8763,'t',1],['République','',2.3636,48.8675,'r',1]]},
+i:{box:[-23.8,63,-13.4,65.9],h:330,
+ land:[[-22.7,63.82],[-21.7,63.85],[-21.1,63.85],[-20.5,63.6],[-19.9,63.5],[-19,63.39],[-18.2,63.46],[-17.7,63.75],[-16.9,63.8],[-16,64.1],[-15.1,64.25],[-14.6,64.4],[-13.9,64.7],[-13.6,65],[-13.8,65.3],[-14.3,65.7],[-14.8,65.75],[-14.7,66.1],[-15.4,66.2],[-16.1,66.5],[-16.6,66.15],[-17.4,66],[-18,66.15],[-18.15,65.75],[-18.6,66.1],[-19.5,65.8],[-20.3,66.05],[-20.4,65.6],[-21.3,65.5],[-21.5,65.9],[-22.3,66.45],[-23.2,66.3],[-23.8,66.1],[-24.1,65.75],[-24.5,65.5],[-23.3,65.5],[-22.3,65.55],[-21.8,65.4],[-22.3,65.1],[-22.9,65.08],[-24,64.87],[-23.5,64.75],[-22.2,64.6],[-21.9,64.35],[-22.1,64.15],[-21.95,64.05],[-22.7,64.05]],
+ ice:[[-16.9,64.42,46,29,0],[-18.9,64.8,18,14,0],[-20.2,64.75,16,12,0],[-19.1,63.63,13,8,0]],
+ road:[[[-22.6,63.98],[-21.93,64.12],[-21.12,64.26],[-20.2,64.32],[-20.4,63.95],[-19.99,63.62],[-19.51,63.55],[-19.04,63.45],[-18.06,63.79],[-16.9,63.93],[-16.18,64.07],[-15.21,64.27]]],
+ pt:[['藍湖溫泉','2/7',-22.45,63.88,'b'],['雷克雅維克','2/11',-21.93,64.14,[-18,-42,'middle']],['辛格維爾','2/8',-21.12,64.26,[0,-54,'middle']],['間歇泉、黃金瀑布','2/8',-20.2,64.32,[22,-26,'start']],['塞里雅蘭瀑布','2/10',-19.99,63.62,[-24,42,'end']],['斯科加爾瀑布','2/10',-19.51,63.55,[-20,62,'middle']],['黑沙灘','2/8',-19.04,63.42,[14,24,'start']],['教堂鎮','2/8',-18.06,63.79,'b'],['冰河湖、鑽石沙灘','2/9',-16.18,64.07,'b'],['赫本、蝙蝠山','2/9',-15.1,64.27,'t']]},
+u:{box:[-0.1535,51.4925,-0.0625,51.5345],h:370,
+ river:[[-0.156,51.4848],[-0.142,51.485],[-0.13,51.4872],[-0.1238,51.493],[-0.1222,51.501],[-0.1195,51.507],[-0.112,51.5095],[-0.104,51.5102],[-0.0955,51.5092],[-0.088,51.508],[-0.078,51.5063],[-0.07,51.5038],[-0.058,51.502]],isle:[],
+ park:[[-0.134,51.5025,19,7,-14],[-0.1448,51.5037,14,7,10]],
+ road:[[[-0.157,51.5135],[-0.1415,51.5152],[-0.13,51.5165],[-0.118,51.5177],[-0.0984,51.5152],[-0.0886,51.5133],[-0.076,51.5142]],[[-0.1419,51.5152],[-0.139,51.5105],[-0.1281,51.508],[-0.126,51.5005],[-0.133,51.494]],[[-0.155,51.523],[-0.1337,51.5272],[-0.1246,51.5302],[-0.106,51.532],[-0.088,51.5265],[-0.076,51.5142]],[[-0.1246,51.5302],[-0.1205,51.517],[-0.1195,51.507],[-0.113,51.499],[-0.1,51.4945]]],
+ pt:[['白金漢宮','2/15',-0.1419,51.5014,'b'],['西敏寺、大笨鐘','2/15',-0.1262,51.4999,'r'],['特拉法加廣場','2/15',-0.1281,51.508,'r'],['柯芬園','2/15',-0.1228,51.5117,'r'],['Soho、Liberty','2/16',-0.1365,51.5137,'t'],['大英博物館','2/18',-0.1269,51.5194,'r'],['聖保羅大教堂','2/16',-0.0984,51.5138,'t'],['波羅市場','2/16',-0.0909,51.5055,'l'],['Sky Garden','2/16',-0.0836,51.5112,'t'],['倫敦塔、塔橋','2/16',-0.0757,51.5072,'b'],['King\u0027s Cross、St Pancras','',-0.1243,51.5303,'r',1],['Euston','',-0.1337,51.528,'l',1]]}};
+const LANDS={
+i:[[-24.3,65.6],[-22.2,66.4],[-21,65.6],[-20,66.1],[-18,66.2],[-16.2,66.6],[-14.5,66.3],[-13.5,65.1],[-15,64.2],[-18.5,63.3],[-20.5,63.5],[-22.8,63.8],[-21.9,64.4],[-24,64.7],[-22,65.1]],
+u:[[-5.7,50],[-3.5,50.1],[-1,50.6],[1.5,51.1],[1.8,52.7],[.3,53],[-.2,54],[-1.5,55.3],[-2,56],[-2.8,56.4],[-1.8,57.6],[-4,57.8],[-3,58.7],[-5.1,58.7],[-6.2,57.5],[-5.7,56.2],[-4.9,55],[-3.4,54.9],[-3,53.9],[-4.6,53.3],[-4.2,52.5],[-5.3,51.8],[-3,51.4],[-4.6,51.1]],
+p:[[-4.8,48.5],[-1.6,48.6],[-1.9,49.8],[.2,49.7],[1.6,51],[2.5,51.1],[4.2,50],[6,49.5],[8.2,49],[7.6,47.6],[6.1,46.3],[7,45.5],[7.6,43.8],[5,43.2],[3.1,43.1],[3.1,42.4],[-1.8,43.2],[-1.2,45.5],[-2.6,47.2],[-4.8,47.9]],
+z1:[[-9.9,51.4],[-6.3,52.1],[-5.9,53.5],[-5.5,54.6],[-7.3,55.4],[-8.5,54.5],[-10.1,54.2],[-9.2,53.2],[-10.4,52.1]],
+z2:[[2.5,51.1],[4,52],[5,53.5],[8.6,54],[8,57],[10.6,57.8],[10,55],[11,54],[14,54],[16,54.4],[16,42.5],[14,42.5],[12,42],[10.3,43],[8.8,44.4],[7.5,43.8],[7,45.5],[6.1,46.3],[7.6,47.6],[8.2,49],[6,49.5],[4.2,50]],
+z3:[[-9.4,43.2],[-1.8,43.2],[3.1,42.4],[3.1,41],[-8.9,41]],
+z4:[[5,58.8],[4.8,62],[10,64.2],[13.5,67],[16,67],[16,57],[12.6,55.8],[11,59],[8,57.9]]};
+const MOVE=["<b>RER B 機場線</b>：2 月平日 22:45 後有施工停駛，2/20 和 2/21 機場支線全天停駛。2/18 晚上回機場要在 22:45 前上車。", "<b>入境</b>：ETIAS 尚未上路，但 EES 生物辨識登記已實施，入境排隊時間抓寬一點。你們會進申根兩次：2/2 在戴高樂機場，2/18 在倫敦 St Pancras。"];
+const leg=d=>{const n=+d.id.slice(4);return n>6&&n<12?'i':n>13&&n<19?'u':'p'};
+const P=(c,d)=>`<path class="${c}" d="${d}"/>`,C=(c,x,y,r)=>`<circle class="${c}" cx="${x}" cy="${y}" r="${r}"/>`,G=P('c','M0 232h240v30H0z');
+const cloud=(x,y)=>P('w',`M${x} ${y}q2-18 22-16 8-18 28-10 20-8 26 12 18 0 18 14z`),wave=(c,y)=>P(c,`M0 ${y}q20-12 40 0t40 0 40 0 40 0 40 0 40 0v60H0z`);
+const plane=`<g transform="rotate(-14 120 130)">${P('a','M118 122L88 84h16l46 38z')+P('w','M52 118L34 78h19l28 34zM44 128q0-16 28-16h104q30 2 38 16-8 13-38 13H72q-28 0-28-13z')+P('b','M112 134l-40 46h19l58-46z')}<path class="lc" stroke-dasharray="1 10" d="M82 124h88"/></g>`;
+const V={
+2:P('b','M50 232V104h46v34h48v-34h46v128z')+P('c','M45 96h56v10H45zM139 96h56v10h-56zM50 154h140v7H50zM120 38l5 100h-10zM62 232v-24q11-18 22 0v24zM109 232v-18q11-14 22 0v18zM156 232v-24q11-18 22 0v24z')+C('c',120,182,20)+C('y',120,182,13)+P('y','M58 146v-24q6-9 12 0v24zM76 146v-24q6-9 12 0v24zM152 146v-24q6-9 12 0v24zM170 146v-24q6-9 12 0v24z')+G,
+3:P('a','M0 232V142h240v90z')+P('b','M0 142l10-22h52l10 22zM168 142l10-22h52l10 22z')+P('b','M12 156h10v18H12zM32 156h10v18H32zM52 156h10v18H52zM178 156h10v18h-10zM198 156h10v18h-10zM218 156h10v18h-10z')+P('w','M120 84l88 148H32z')+P('a','M120 84l88 148h-88z')+'<path class="lb" d="M91 133h58M61 183h118M120 84v148M91 133l58 99M149 133l-58 99M61 183l30 49M179 183l-30 49"/>'+G,
+4:P('b','M0 232v-60q20-90 120-126 100 36 120 126v60z')+C('c',120,146,78)+C('w',120,146,67)+'<circle cx="120" cy="146" r="56" fill="none" stroke="var(--c)" stroke-width="11" stroke-dasharray="4 25.320"/><path class="lb" style="stroke-width:7" d="M120 146v-38M120 146l28 20"/>'+C('c',120,146,7)+G,
+5:P('b','M14 236q22-54 64-62h84q42 8 64 62z')+P('w','M56 212v-28h24v-18h22v-22h38v20h22v20h24v28z')+P('c','M97 144l7-18h32l7 18zM120 28l9 72h-18zM52 184l16-12 16 12zM76 166l15-12 15 12zM138 164l12-11 14 11zM158 184l14-12 18 12z')+P('w','M110 126v-28h20v28z')+P('y','M66 192h8v11h-8zM90 176h8v11h-8zM112 154h7v12h-7zM125 154h7v12h-7zM146 176h8v11h-8zM170 192h8v11h-8z')+wave('a',232),
+6:P('w','M58 236v-70h124v70zM90 168v-34q0-52 30-68 30 16 30 68v34zM46 186v-22q0-26 16-34 16 8 16 34v22zM162 186v-22q0-26 16-34 16 8 16 34v22z')+P('b','M90 134h60v7H90zM114 66V50h12v16zM58 130v-10h8v10zM174 130v-10h8v10zM74 232v-26q10-15 20 0v26zM109 232v-28q11-16 22 0v28zM146 232v-26q10-15 20 0v26z')+P('a','M134 80q16 18 16 54v34h-12v-34q0-34-4-54z')+P('c','M20 262l26-32h148l26 32z'),
+7:plane+wave('y',206)+wave('a',226)+'<path class="lw" opacity=".7" d="M50 198q-10-12 0-22t0-20M196 196q-10-12 0-22t0-20"/>',
+8:[56,82,108,134,162,186,170,192,150,122,92,66,44].map((h,i)=>P(i%3==1?'b':i%3?'a':'c',`M${-10+i*20} 262v${-h}l10-6 10 6v${h}z`)).join('')+wave('w',236),
+9:P('c','M0 218l34-66 16 22 26-66 20 34 26-66 30 68 18-28 28 46 16-14 26 70z')+P('w','M76 108l-12 30 10-5 9 9 7-13zM122 76l-16 36 13-6 9 11 9-12 5 2zM170 116l-10 15 10-1 7 9 5-7z')+P('b','M0 208h240v54H0z')+P('w','M24 236l14-32 28-9 16 20 10 21zM134 242l20-42 34 5 24 37z')+P('a','M66 195l16 20 10 21H66zM188 205l24 37h-28z'),
+10:P('c','M0 262V116q40-22 92-14h56q52-10 92 12v148z')+P('a','M0 116q40-22 92-14v9Q42 104 0 128zM148 102q52-10 92 12v12q-46-22-92-14z')+P('w','M92 100h56v150H92z')+P('a','M102 100h5v130h-5zM119 100h4v140h-4zM134 100h5v124h-5z')+'<ellipse class="w" cx="120" cy="250" rx="86" ry="18"/>'+P('y','M16 244l14-18 16 12-9 16zM194 246l10-20 18 8-6 18z'),
+11:'<g opacity=".75">'+P('y','M-10 96q60-54 120-22t140-34v24q-70 2-130 28T-10 124z')+'</g>'+[-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6].map(k=>P(k>0?'a':'w',`M${115+k*13} 236v${-[182,164,138,112,90,74,60][k<0?-k:k]}l5-8 6 8v${[182,164,138,112,90,74,60][k<0?-k:k]}z`)).join('')+P('c','M113 236v-34q7-12 15 0v34z')+P('w','M0 234h240v28H0z'),
+12:P('w','M42 232V94h156v138h-43v-56q0-35-35-35t-35 35v56z')+P('b','M36 84h168v12H36zM42 120h156v6H42z')+P('a','M50 70h140v14H50zM52 142h22v38H52zM166 142h22v38h-22zM184 126h14v106h-14z')+P('y','M60 101h10v12H60zM84 101h10v12H84zM115 101h10v12h-10zM146 101h10v12h-10zM170 101h10v12h-10z')+G,
+13:P('w','M0 236v-78h240v78zM72 236V138h96v98z')+P('b','M0 158l8-20h56l8 20zM168 158l8-20h56l8 20zM66 138l12-26h84l12 26z')+P('b','M10 176h12v30H10zM32 176h12v30H32zM54 176h12v30H54zM84 158h13v30H84zM143 158h13v30h-13zM174 176h12v30h-12zM196 176h12v30h-12zM218 176h12v30h-12zM108 236v-52q12-18 24 0v52z')+C('y',120,126,9)+P('c','M0 236h240v26H0zM10 240l14-42 14 42zM46 242l10-30 10 30zM174 242l10-30 10 30zM202 240l14-42 14 42z'),
+14:P('b','M0 236v-52h8v-14l5-8 5 8v14h28v-14l5-8 5 8v14h38v52zM146 236v-52h38v-14l5-8 5 8v14h28v-14l5-8 5 8v14h8v52z')+P('w','M92 236V104h56v132z')+P('a','M136 104h12v132h-12z')+P('c','M86 104l10-26h48l10 26zM102 78l18-46 18 46zM92 156h56v5H92z')+C('c',120,130,21)+C('w',120,130,15.5)+'<path class="lc" d="M120 130v-10M120 130l7 5"/>'+P('y','M14 196h9v22h-9zM36 196h9v22h-9zM60 196h9v22h-9zM170 196h9v22h-9zM194 196h9v22h-9zM216 196h9v22h-9z')+G,
+15:P('b','M62 262V96l58-40 58 40v166z')+P('w','M56 98l64-46 64 46-6 8-58-42-58 42z')+P('c','M88 134q-6-66 32-66t32 66z')+'<path fill="#e4d7c3" d="M98 130h44v18q-6 18-22 18t-22-18z"/>'+C('c',111,140,2.6)+C('c',129,140,2.6)+'<path class="lc" style="stroke-width:2.500" d="M114 152q6 5 12 0"/>'+P('a','M74 262v-66q0-24 28-26h36q28 2 28 26v66z')+P('w','M74 222h92v11H74z')+P('c','M104 168h32v9h-32z')+C('y',120,188,4)+C('y',120,204,4)+P('y','M112 220h16v15h-16z'),
+16:'<path class="lb" style="stroke-width:5" d="M0 158q36 28 58-44M240 158q-36 28-58-44"/>'+P('b','M84 122h72v11H84zM84 142h72v6H84zM0 198h240v12H0z')+P('w','M50 240V108h38v132zM152 240V108h38v132z')+P('a','M78 108h10v132H78zM180 108h10v132h-10z')+P('c','M45 108l24-50 24 50zM147 108l24-50 24 50zM60 150v-18q6-9 12 0v18zM162 150v-18q6-9 12 0v18zM58 198v-26q9-14 18 0v26zM160 198v-26q9-14 18 0v26z')+wave('b',240),
+17:P('w','M48 220V114h144v106zM82 114l38-28 38 28zM40 220V92h17v128zM183 220V92h17v128z')+P('b','M40 92l8-26 9 26zM183 92l8-26 9 26zM86 212v-60q34-48 68 0v60z')+'<path class="lw" d="M103 142v70M120 128v84M137 142v70M86 176h68"/>'+wave('a',224)+P('c','M52 240h136l-12 11H64zM150 214h13v28h-13z')+C('c',156,206,7)+'<path class="lc" d="M170 182l-5 72"/>',
+18:P('b','M0 232v-60l30-18 40 14 60-26 110 40v50z')+P('w','M-4 136h118q66 4 104 66 6 17-14 21H-4z')+P('c','M144 150q30 12 46 36h-44q-9 0-9-9v-20q0-8 7-7zM8 154h22v18H8zM42 154h22v18H42zM76 154h22v18H76z')+P('a','M-4 190h214l6 12H-4z')+G+P('w','M0 238h240v3H0z'),
+19:plane+cloud(8,226)+cloud(128,244)+cloud(150,84)};
+const sheet=(c,h)=>`<article class="pg ${c}">${h}</article>`,spread=(...p)=>`<div class="spread">${p.join('')}</div>`;
+const rd=k=>`<span class="rd">${ic(k)}</span>`,hi=t=>t.replace(/([€£]\d[\d.,]*\d|[€£]\d|免費)/g,'<b class="hi">$1</b>');
+const ph=t=>t.split(/(?<=[、，：])/).map(x=>`<span class="nb">${x}</span>`).join('');
+const day=n=>`<a href="#feb-${n.split('/')[1]}">${n}</a>`;
+const tm=t=>t.startsWith('約 ')?`<small>約</small>${t.slice(2)}`:t;
+const inside=(p,g)=>{let c=false;for(let i=0,j=g.length-1;i<g.length;j=i++){const [a,b]=g[i],[x,y]=g[j];if(b>p[1]!==y>p[1]&&p[0]<(x-a)*(p[1]-b)/(y-b)+a)c=!c}return c};
+/* 點點地圖 */
+const dotmap=()=>{let s='';const X=l=>(l+25)*7.6+8,Y=l=>(67.5-l)*13.2+6,col={p:'var(--rouge)',i:'var(--zinc)',u:'var(--camel2)'};
+for(let la=67;la>41.4;la-=.72)for(let lo=-25;lo<16;lo+=1.25){const k=['i','u','p'].find(k=>inside([lo,la],LANDS[k]))||['z1','z2','z3','z4'].find(k=>inside([lo,la],LANDS[k]));if(k)s+=`<circle cx="${X(lo).toFixed(1)}" cy="${Y(la).toFixed(1)}" r="3.7" fill="${col[k]||'#c3bcbf'}"/>`}
+const tag=(lo,la,t,c,dx,dy,an)=>`<text x="${X(lo)+dx}" y="${Y(la)+dy}" text-anchor="${an}" fill="${c}" style="font:700 19px 'Noto Sans TC',sans-serif;paint-order:stroke;stroke:var(--mist);stroke-width:6px;stroke-linejoin:round">${t}</text>`;
+return `<svg class="dm" viewBox="0 0 330 352" role="img" aria-label="歐洲地圖，標出冰島、英國和法國">${s}${tag(-19,63.3,'冰島','#4d6476',0,24,'middle')}${tag(1.8,53.6,'英國','#875a2c',12,0,'start')}${tag(2.4,46.6,'法國','#c01b3f',0,0,'middle')}</svg>`};
+/* 航班 */
+const jet=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(1.5)"><path fill="var(--rouge)" d="M20 0q0 3-5 3H4l-8 12h-5l4-12h-8l-4 5h-4l2.500-8-2.500-8h4l4 5h8l-4-12h5L4-3h11q5 0 5 3z"/></g>`;
+const arc=(a,b)=>`<svg class="arc" viewBox="0 0 440 116" aria-hidden="true"><path d="M74 94Q200 10 366 22" fill="none" stroke="#6b6064" stroke-width="5" stroke-dasharray="6 6"/><circle cx="74" cy="94" r="15" fill="var(--rose)"/><circle cx="366" cy="22" r="15" fill="var(--zinc2)"/>${jet(204,42,-20)}<text x="50" y="102" text-anchor="end">${a}</text><text x="390" y="30">${b}</text></svg>`;
+const term=(c,n)=>n?`<div class="term"><span>${c} TERMINAL</span>${n}</div>`:`<div class="term" style="font-size:30px"><span>${c} AIRPORT</span>${c}</div>`;
+const tno=s=>(s.match(/第 (\d) 航廈/)||[])[1];
+const flight=(go,bk,a,b)=>{const f=(x,t,c,r)=>{const d=`<div><h3>${x[0]}！</h3><p><a href="#${x[12]}">${x[1]}</a><br>${x[8]} ${x[9]}<br><span class="hr">${x[4]} 到 ${x[7]}</span><small>${x[2]}${x[3].replace('機場','')}出發，${x[5]}${x[6].replace('機場','')}抵達</small><small>${x[11]}。託運 ${x[10]}</small></p></div>`,q=term(c,tno(x[3]));return `<div class="fh${r?' r':''}">${r?q+d:d+q}</div>`};return `<div class="fly">${f(go,'',a)}${arc(a,b)}${f(bk,'',b,1)}</div>`};
+/* 住宿示意圖 */
+const sketch=`<svg class="sk" viewBox="0 0 250 226" role="img" aria-label="住宿和三個地鐵站的步行時間示意圖"><g stroke="#b9b1b4" stroke-width="5" stroke-linecap="round"><path d="M20 58h210M20 110h210M20 158h210M76 28v184M120 28v184M176 28v184"/></g><g stroke="#1f1a1c" stroke-width="8" stroke-linecap="round"><path d="M12 204h226M30 22v196M226 22v196"/></g><circle cx="120" cy="110" r="15" fill="var(--rouge)"/><circle cx="120" cy="158" r="11" fill="var(--zinc)"/><circle cx="226" cy="110" r="11" fill="var(--zinc)"/><circle cx="30" cy="58" r="11" fill="var(--zinc)"/><g style="paint-order:stroke;stroke:var(--mist);stroke-width:7px;stroke-linejoin:round"><text x="120" y="87" text-anchor="middle" fill="#c01b3f" style="font-size:20px">住這裡！</text><text x="138" y="182" fill="#4d6476">Temple 2 分</text><text x="246" y="138" text-anchor="end" fill="#4d6476">République 5 分</text><text x="4" y="38" fill="#4d6476">Strasbourg–St-Denis 9 分</text></g></svg>`;
+/* 票卡 */
+const card=(bg,h)=>`<svg viewBox="0 0 150 100" aria-hidden="true"><rect x="2" y="2" width="146" height="96" rx="9" fill="${bg}" stroke="#1f1a1c" stroke-width="2"/>${h}</svg>`,tx=(x,y,s,f,t,a='middle',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font:${w} ${s}px Jost,'Noto Sans TC',sans-serif">${t}</text>`;
+const CARD={
+navigo:card('#e9eef1','<path d="M14 14h122v46q-60 26-122 6z" fill="#4d6476"/><circle cx="116" cy="34" r="12" fill="#f3b9c4"/>'+tx(24,44,23,'#fff','Navigo','start')+tx(24,86,13,'#1f1a1c','SEMAINE 週票','start')),
+tplus:card('#fff','<path d="M3 34h144v30H3z" fill="#f3b9c4"/>'+tx(75,24,14,'#1f1a1c','PARIS')+tx(75,56,20,'#c01b3f','TICKET')+tx(75,84,14,'#1f1a1c','€2.60')),
+sncf:card('#fff','<path d="M3 11q0-8 8-8h128q8 0 8 8v19H3z" fill="#c01b3f"/>'+tx(75,23,15,'#fff','TRAIN')+tx(75,56,17,'#1f1a1c','PARIS')+tx(75,82,14,'#4d6476','Rouen ・ Rennes')),
+euro:card('#1f1a1c','<path d="M22 62q53-36 106 0" fill="none" stroke="#f3b9c4" stroke-width="4" stroke-dasharray="6 5"/><circle cx="22" cy="62" r="6" fill="#f3b9c4"/><circle cx="128" cy="62" r="6" fill="#d3ab7d"/>'+tx(75,30,18,'#fff','EUROSTAR')+tx(75,88,13,'#fff','PARIS – LONDON')),
+tap:card('#d3ab7d','<rect x="16" y="30" width="24" height="18" rx="4" fill="#f7eee3"/><g fill="none" stroke="#1f1a1c" stroke-width="5" stroke-linecap="round"><path d="M96 34q8 13 0 26M107 27q13 20 0 40M118 20q18 27 0 54"/></g>'+tx(16,86,12,'#1f1a1c','CONTACTLESS','start')),
+rail:card('#f7eee3','<path d="M3 72h144v17q0 8-8 8H11q-8 0-8-8z" fill="#875a2c"/>'+tx(75,30,15,'#1f1a1c','KING\u0027S CROSS')+'<path d="M75 36v10m-5-4l5 6 5-6" fill="none" stroke="#c01b3f" stroke-width="3"/>'+tx(75,64,15,'#1f1a1c','CAMBRIDGE')+tx(75,89,13,'#fff','DAY RETURN'))};
+const busSvg=`<svg viewBox="0 0 260 250" role="img" aria-label="倫敦公車：前門上車，中門下車"><rect x="16" y="12" width="222" height="128" rx="14" fill="#c01b3f"/><path d="M16 72h222v8H16z" fill="#f3b9c4"/><g fill="#fff"><rect x="30" y="26" width="42" height="34" rx="4"/><rect x="80" y="26" width="42" height="34" rx="4"/><rect x="130" y="26" width="42" height="34" rx="4"/><rect x="180" y="26" width="46" height="34" rx="4"/><rect x="62" y="90" width="38" height="26" rx="4"/><rect x="154" y="90" width="38" height="26" rx="4"/><rect x="200" y="90" width="28" height="26" rx="4"/></g><g fill="#fff" stroke="#1f1a1c" stroke-width="4"><rect x="26" y="88" width="28" height="50"/><rect x="108" y="88" width="36" height="50"/></g><path d="M126 88v50M40 88v50" stroke="#1f1a1c" stroke-width="3"/><g fill="#1f1a1c"><circle cx="78" cy="142" r="17"/><circle cx="194" cy="142" r="17"/></g><g fill="#f3dade"><circle cx="78" cy="142" r="7"/><circle cx="194" cy="142" r="7"/></g><g fill="none" stroke-width="6" stroke-linejoin="round"><path d="M126 148v32h20m-8-8l9 8-9 8" stroke="#4d6476"/><path d="M40 148v74h106m-8-8l9 8-9 8" stroke="#c01b3f"/></g><text x="158" y="187" fill="#4d6476">中門下車</text><text x="158" y="229" fill="#c01b3f">前門上車</text></svg>`;
+/* 位置圖 */
+const geo=(k,cl)=>{const g=GEO[k],[a,b,c,d]=g.box,kx=Math.cos((b+d)/2*Math.PI/180),W=440,H=g.h,sc=Math.min(W/((c-a)*kx),H/(d-b)),ox=(W-(c-a)*kx*sc)/2,oy=(H-(d-b)*sc)/2,X=l=>ox+(l-a)*kx*sc,Y=l=>oy+(d-l)*sc,
+path=(p,z)=>{const q=p.map(([l,m])=>[X(l),Y(m)]);let s=`M${q[0].map(v=>v.toFixed(1))}`;for(let i=1;i<q.length-1;i++)s+=`Q${q[i].map(v=>v.toFixed(1))} ${((q[i][0]+q[i+1][0])/2).toFixed(1)} ${((q[i][1]+q[i+1][1])/2).toFixed(1)}`;return s+`L${q.at(-1).map(v=>v.toFixed(1))}`+(z?'z':'')},
+el=(a,f)=>(a||[]).map(e=>`<ellipse cx="${X(e[0]).toFixed(1)}" cy="${Y(e[1]).toFixed(1)}" rx="${e[2]}" ry="${e[3]}" transform="rotate(${e[4]} ${X(e[0]).toFixed(1)} ${Y(e[1]).toFixed(1)})" fill="${f}"/>`).join('');
+return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="景點位置示意圖"><rect x="-300" y="-300" width="1100" height="1100" fill="${k==='i'?'#cddae2':'var(--tb)'}"/>
+${g.land?`<path d="${path([...g.land,g.land[0]],1)}" fill="#f8fafb"/>`:''}${el(g.ice,'#dfe8ed')}${el(g.park,'#e6dcc0')}
+${g.road.map((r,i)=>`<path d="${path(r)}" fill="none" stroke="${k==='i'?'#8ea4b3':'#fff'}" stroke-width="${k==='i'?4:8}" stroke-linecap="round"${k==='i'?' stroke-dasharray="7 6"':''}/>`).join('')}
+${g.river?`<path d="${path(g.river)}" fill="none" stroke="#a9bac6" stroke-width="13" stroke-linecap="round"/>`:''}${el(g.isle,'var(--tb)')}
+${g.pt.map(([n,dt,l,m,p,st])=>{const x=X(l),y=Y(m),far=Array.isArray(p),[dx,dy,an]=far?p:{r:[11,5,'start'],l:[-11,5,'end'],t:[0,-12,'middle'],b:[0,22,'middle']}[p],body=`${far?`<path d="M${x.toFixed(1)} ${y.toFixed(1)}l${(dx*.8).toFixed(1)} ${(dy<0?dy+6:dy-13)}" stroke="#a01535" stroke-width="2"/>`:''}<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7" fill="${st?'#4d6476':'#c01b3f'}"/><text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" text-anchor="${an}" fill="${st?'#4d6476':'#a01535'}">${n}${dt?` <tspan>${dt}</tspan>`:''}</text>`;return dt?`<a href="#feb-${dt.split('/')[1]}">${body}</a>`:body}).join('')}</svg>`};
+/* 每日封面圖 */
+const pic=d=>{const n=+d.id.slice(4);return `<div class="pic"><svg viewBox="0 0 720 430" aria-hidden="true"><defs><clipPath id="cp${n}"><circle cx="120" cy="131" r="118"/></clipPath></defs>
+<g fill="#fff"><path opacity=".75" d="M-30 150q-2-26 26-26 10-30 44-24 36-4 40 30 28 0 28 20z"/><path d="M548 118q0-26 28-26 8-36 48-32 38-2 42 34 34-4 36 24z"/></g>
+<path fill="var(--h2)" d="M0 330q110-54 250-18t260 4 210-40v154H0z"/><circle cx="360" cy="204" r="172" fill="#fff"/><circle cx="360" cy="204" r="160" fill="var(--orb)"/>
+<svg x="200" y="33" width="320" height="349.3" viewBox="0 0 240 262"><g clip-path="url(#cp${n})">${V[n]||''}</g></svg>
+<path fill="var(--h1)" d="M0 366q90 34 200 10t200-8 190 10 130-34v86H0z"/></svg></div>`};
+const LAB={food:'這裡吃什麼'};
+const cut=(t,tag='h3')=>`<div class="cut"><${tag}>${t}</${tag}></div>`;
+const OFF=/marksandspencer|stpancras-|eurostar|relaisdelentrecote|garesetconnexions|sncf-connect|parisaeroport/,
+map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q),
+town=(d,m)=>({'feb-4':m==='午餐'?'Rouen':'Paris','feb-5':m==='午餐'?'Le Mont-Saint-Michel':'Paris','feb-13':m==='晚餐'?'Paris':'Versailles','feb-14':m==='早餐'?'Paris':'London','feb-19':'CDG Airport Terminal 1'}[d]??city(d)),
+place=(r,d,m)=>[r[0],r[1].split('，')[0].replace('瑪黑區','Le Marais').replace(/\s*\d*\s*[\u3400-\u9fff].*$/,'').trim(),town(d,m)].filter(Boolean).join(' ');
+const rec=t=>{if(!t.includes('|'))return `<p class="re">${t}</p>`;const own=t[0]==='~';return `<p class="re"><i>${own?'可以點':'網路推薦點'}</i>${t.replace('~','').split('、').map(x=>{const [z,o]=x.split('|');return `<span>${z}${o?` <small translate="no">${o}</small>`:''}</span>`}).join('、')}</p>`};
+const food=(r,d,m,k)=>`<li>${rd(k)}<div class="n"><h4>${r[8]?'<em>首選</em>':''}${r[0]}</h4>${r[1]?`<p class="ad">${r[1]}</p>`:''}${r[2]?`<p class="sc"><b>${r[2]}</b> ${r[3]}</p>`:''}</div><div class="bd">${rec(r[4])}<p class="gx"><b>優：</b>${r[5]}</p><p class="gx"><b>缺：</b>${r[6]}</p>${r[7]?`<p class="lk">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</p>`:''}</div></li>`;
+const story=(x,i)=>`<section class="dash c${i%3}"><h3>${x[0]}</h3><div class="sto${i%2?' rv':''}">${rd(x[3])}<div><b translate="no">${x[1]}</b><p>${x[2]}</p></div></div></section>`;
+const dots=a=>`<ul class="dots">${a.map(x=>`<li>${hi(x)}</li>`).join('')}</ul>`,blk=(t,h)=>`<section class="blk"><h3>${t}</h3>${h}</section>`;
+const dayHtml=d=>{const n=+d.id.slice(4),t=T[n].split(' '),L=leg(d),M=Object.entries(d.f),sa=(ST[n]||[]).map(story),st=sa.join(''),bk=`<section class="dash c3"><h3>備案</h3><p>${d.bk}</p></section>`;
+const meal=([m,a],j)=>`<h4 class="ml">${m}</h4><ul class="fd">${a.map((r,i)=>food(r,d.id,m,F[n][j].split(' ')[i])).join('')}</ul>`;
+const A=pic(d)+`<h2>${ph(`第 ${n} 天：${d.t}`)}</h2><p class="dt">${d.n} ${d.w}</p><div class="cov"><ol class="br">${KEY[n].map(i=>`<li><time>${tm(d.tl[i][0])}</time><b>${ph(d.tl[i][1])}</b></li>`).join('')}</ol><div class="sb"><h3>使用票券</h3><ul>${TK[n].map(x=>`<li>${x[0]}<b>${x[1]}</b></li>`).join('')}</ul><h3>行程簡介</h3><p>${d.s}</p></div></div>${d.warn?`<section class="box"><h3>注意</h3><p>${d.warn}</p></section>`:''}${d.inc?blk('餐食與住宿',dots(d.inc)):''}${blk('交通',dots(d.tr))}${blk('玩法與必買',dots(d.tip))}`;
+const B=`<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<span>${GO[n][i-1].replace(/^\S+ /,'')}</span></li>`:''}<li class="s${x[3]?' fix':''}"><div><time>${tm(x[0])}${x[3]?'<em>固定班次</em>':''}</time><h4>${ph(x[1])}</h4>${LN[n][i]?`<span class="ln" translate="no">${LN[n][i]}</span>`:''}${x[2]?`<p>${hi(x[2])}</p>`:''}</div>${rd(t[i])}</li>`).join('')}${n>7&&n<12?'<li class="end">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</li>':''}</ol>`;
+const long=d.tl.length>6,bye=n===19?'<div class="bye"><div class="disc" style="--fill:var(--rouge);--ton:#fff3f0">回家</div><p>2/20 07:20 抵達桃園，一路平安。</p></div>':'';
+const mv=[3,6,12,13].includes(n),last=n===3?sa.pop():'',s1=spread(sheet('',A+(long?sa.join('')+(mv?'':bk):'')),sheet('',B+(long?(mv?last+bk:''):st+bk+bye)));
+const s2=M.length?spread(sheet('wide',cut(LAB.food)+M.map(meal).join(''))):'';
+return `<section class="day ${L}" id="${d.id}">${s1}${s2}</section>`};
+const chap=(k,n,dt,m)=>`<div class="${k}">${spread(sheet('chap',`<div class="disc" style="${k==='u'?'':'color:#fff3f0'}">${n}</div><p>${dt}</p>`),sheet('mp',`<h3>${n}位置圖<small>${m}</small></h3>${geo(k)}`))}</div>`;
+const NOTE='看景點的相對位置用，不是精準地圖。點景點會跳到那一天。';
+const CH={'feb-2':()=>chap('p','巴黎','2/2 到 2/7，2/12 到 2/14',NOTE+'灰藍色是車站。'),'feb-7':()=>chap('i','冰島','2/7 到 2/12',NOTE+'虛線是大概的路線。'),'feb-14':()=>chap('u','倫敦','2/14 到 2/18',NOTE+'灰藍色是車站。')};
+$('book').innerHTML=
+`<section id="info">${spread(
+sheet('t1',`<h2 class="big">旅行資訊</h2><div class="info"><div><div><h3 class="sec ul">時間</h3><p>2027/2/1 到 2/20，玩 18 天</p></div><div><h3 class="sec ul">地點</h3><p>巴黎 → 冰島 → 巴黎 → 倫敦 → 巴黎</p></div><div><h3 class="sec ul">天氣</h3><p>巴黎、倫敦 3 到 9 度，冰島零下 2 到 3 度</p></div></div>${dotmap()}</div><section class="box"><h3>搭機注意事項</h3><ul class="dots">${AIR.map(x=>`<li>${x}</li>`).join('')}</ul></section><section class="dash c1"><h3>天氣和提醒</h3><ul class="dots" style="--t:var(--zinc)">${TIPS.map(x=>`<li>${x[1]}</li>`).join('')}</ul></section>`),
+sheet('t1',`<h2 class="big">搭機資訊</h2>${flight(FLY[0],FLY[3],'TPE','CDG')}${flight(FLY[1],FLY[2],'CDG','KEF')}<p class="note" style="margin-top:22px">時間都是當地時間。</p>`))}</section>
+<section id="stay">${spread(
+sheet('t1',`<h2 class="big">住宿資訊</h2><div class="st">${STAY.map((s,i)=>{const h=`<div class="${s[0]}"><h3><b>${s[1]}</b>${s[2]}</h3><p class="d">${s[3]}</p><ul class="dots">${s[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`;return i?h:`<div class="two">${h}<div>${sketch}<p class="note">示意圖，方向和距離不是實際比例。</p></div></div>`}).join('')}</div>`),
+sheet('',`<h2 class="big">行程總攬</h2><ul class="ov">${GRP.map(g=>`<li class="${g[0]}"><div class="disc"><small>DAY</small>${g[1]}</div><div><h3>${g[2]}</h3>${g[3].map(n=>n===1?'<a href="#info"><b>2/1</b><span>晚上從桃園出發</span></a>':`<a href="#feb-${n}"><b>2/${n}</b><span>${D.find(d=>d.id==='feb-'+n).t}</span></a>`).join('')}</div></li>`).join('')}</ul>`))}</section>
+<section id="move">${spread(
+sheet('t2',`<div class="tr"><i></i><h2 class="big">交通資訊</h2><i></i></div><ul class="tk">${TRN.map(x=>`<li><div><h3>${x[0]}</h3><p class="w"><span>購買地點｜${x[1]}</span><b>${x[2]}</b></p><p>${x[3]}</p></div>${CARD[x[4]]}</li>`).join('')}</ul>`),
+sheet('t2',`<div class="tr"><i></i><h2 class="big">交通資訊</h2><i></i></div><h3 class="sec">巴黎搭車小提醒</h3><ol class="nums">${RULE.map(x=>`<li>${x}</li>`).join('')}</ol><section class="dash"><h3>倫敦公車怎麼搭</h3><div class="busb"><ol class="nums">${BUS.map(x=>`<li>${x}</li>`).join('')}</ol>${busSvg}</div></section><section class="box"><h3>機場線和入境</h3><ul class="dots">${MOVE.map(x=>`<li>${x}</li>`).join('')}</ul></section>`))}
+${spread(
+sheet('',`<h2 class="big">火車和巴士</h2><p class="note" style="margin-bottom:20px">這是建議搭的班次，訂好以後以車票上的時間為準。</p><ol class="rl">${RAIL.map(r=>`<li><time>${day(r[0])}</time><div><h3>${r[1]}（${r[4]}）</h3><p>出發 <b>${r[2]}</b> → 抵達 <b>${r[3]}</b></p></div></li>`).join('')}</ol><div style="margin-top:44px">${cut('這裡喝什麼')}<ul class="tri p">${DRK.map(x=>`<li>${rd(x[0])}<b>${x[1]}</b>${day(x[2])}</li>`).join('')}</ul></div>`),
+sheet('t3',`<h2 class="big">票券費用</h2><div id="fee"></div>`))}</section>
+<section id="todo">${spread(
+sheet('t2 wide',`<h2 class="big">先訂這些</h2><p><b id="done"></b>。照急迫程度排序，勾選只會記在這台裝置。</p><div class="bar"><i id="fill"></i></div><ul class="ck" id="list"></ul>`))}${spread(sheet('t1 wide',`<div id="pack"></div><h2 class="big">行李打包</h2><p>收好一類就打勾，只會記在這台裝置。</p><ul class="ck" id="plist"></ul><div id="miss"></div>`))}</section>
+${D.map(d=>(CH[d.id]?CH[d.id]():'')+dayHtml(d)).join('')}`;
+$('fee').append($('feeSrc').content);$('miss').append($('missSrc').content);
+let S={};try{S=JSON.parse(localStorage.getItem('trip-todo')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('trip-todo',JSON.stringify(S))}catch(e){}},prog=()=>{const n=todo.filter(t=>S[t[0]]).length;$('done').textContent=`已完成 ${n} 項，共 ${todo.length} 項`;$('fill').style.width=n/todo.length*100+'%'};
+const chk=(id,b,s)=>`<li><label><input type="checkbox" id="${id}" ${S[id]?'checked':''}><span><b>${b}</b><small>${s}</small></span></label></li>`;
+$('list').innerHTML=todo.map(t=>chk(t[0],t[1],hi(t[2])+(t[3]?` <a href="${t[3]}">官網</a>`:''))).join('');$('plist').innerHTML=PACK.map((p,i)=>chk('pk'+i,p[1],p[2])).join('');prog();
+for(const u of ['list','plist'])$(u).addEventListener('change',e=>{S[e.target.id]=e.target.checked;prog();save()});
+$('nav').innerHTML=[['info','資訊'],['stay','住宿'],['move','交通'],['todo','訂票'],['pack','行李']].map(x=>`<a class="p" href="#${x[0]}">${x[1]}</a>`).join('')+D.map(d=>`<a class="${leg(d)}" href="#${d.id}">${d.n}</a>`).join('');
+const links=[...document.querySelectorAll('#nav a')],spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){if(!e.target.id)$('nav').scrollLeft=0;for(const a of links){const on=a.hash==='#'+e.target.id;a.classList.toggle('on',on);if(on){a.setAttribute('aria-current','true');const b=$('nav');b.scrollLeft=a.offsetLeft-b.offsetLeft-b.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')}}},{rootMargin:'-90px 0px -75% 0px'});
+document.querySelectorAll('.cover,#info,#stay,#move,#todo,.day').forEach(x=>spy.observe(x));
+if(location.hash)document.querySelector(location.hash)?.scrollIntoView();
+$('src').innerHTML=[['黑沙灘現況（冰島 SafeTravel 官方）','https://safetravel.is/travel-conditions/blackbeach-safety/'],['小故事：艾菲爾鐵塔（官方）','https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower'],['小故事：鏡廳（凡爾賽宮官方）','https://en.chateauversailles.fr/discover/estate/palace/hall-mirrors'],['小故事：奧賽的前身（官方）','https://www.musee-orsay.fr/en/node/283773'],['小故事：盧森堡公園（法國參議院）','https://jardin.senat.fr/en/history-heritage/history-of-the-garden.html'],['小故事：藍湖的由來（冰島旅遊局）','https://www.visiticeland.com/article/where-does-the-blue-lagoon-water-come-from'],['小故事：蝙蝠山是哪一座','https://guidetoiceland.is/travel-iceland/drive/brunnhorn'],['小故事：西敏寺加冕（官方）','https://www.westminster-abbey.org/about-the-abbey/history/coronations-at-the-abbey/a-history-of-coronations'],['小故事：倫敦塔橋（官方）','https://www.towerbridge.org.uk/stories/why-does-tower-bridge-open'],['小故事：數學橋（女王學院）','https://history.queens.cam.ac.uk/college/mathematical-bridge'],['羅浮宮開放時間與票價（官方）','https://www.louvre.fr/en/visit/hours-admission'],['聖禮拜堂（官方）','https://www.sainte-chapelle.fr/en/visit/practical-information'],['加尼葉歌劇院（官方）','https://www.operadeparis.fr/en/visits/palais-garnier'],['凡爾賽宮開放時間（官方）','https://en.chateauversailles.fr/plan-your-visit/practical-information'],['聖米歇爾山修道院（官方）','https://abbaye-mont-saint-michel.monuments-nationaux.fr/en/visit/practical-information'],['Keolis 冬季巴士時刻（官方手冊）','https://keolis-armor.com/en/r2Y-Going-to-Mont-Saint-Michel.html'],['聖米歇爾山交通與接駁車','https://montsaintmichel.com/getting-there/'],['奧賽開放時間與整修','https://www.parismuseumpass.fr/musees/musee-orsay'],['聖母院開放時間','https://notredamedeparis.fr/en/?date='],['魯昂大教堂（市府）','https://rouen.fr/cathedrale-notre-dame'],['魯昂大鐘樓','https://www.visiter-rouen.fr/monuments-rouen/gros-horloge/'],['諾曼第鐵路施工','https://www.ter.sncf.com/normandie/se-deplacer/info-travaux/panorama_2027'],['Navigo 2027 票價','https://pixidia.com/en/navigo-2027-fares-paris-visitors-metro-ticket/'],['長榮戴高樂機場櫃台（官方）','https://www.evaair.com/en-fr/fly-prepare/at-the-airport/worldwide-airports/?countryCode=CDG'],['長榮票價與行李（官方）','https://www.evaair.com/zh-tw/plan-and-book/fare-family/introducing-fare-family/'],['RER B 施工日期','https://www.bonjour-ratp.fr/actualites/articles/ligne-rerb-dates-et-horaires-des-fermetures-2/'],['鐵塔 2027 票價與塔頂關閉','https://pixidia.com/en/eiffel-tower-2027-new-prices/'],['拉法葉百貨時間（官方）','https://haussmann.galerieslafayette.com/en/our-opening-hours-2/'],['法國退稅','https://parisauthority.com/en/articles/paris-tax-refund-detaxe'],['聖米歇爾山 2 月大潮','https://montsaintmicheltides.com/fr/grandes-marees-2027'],['冰島航空凱夫拉維克報到時間（官方）','https://www.icelandair.com/en-gb/support/airports/keflavik-kef/'],['冰島航空戴高樂報到時間（官方，較舊）','https://www.icelandair.com/support/airports/paris-charles-de-gaulle-cdg/'],['凱夫拉維克機場退稅（官方）','https://www.kefairport.com/currency-exchange-and-tax-refund'],['FI545 班次','https://info.flightmapper.net/flight/Icelandair_FI_545'],['劍橋火車、票價與撐篙','https://www.londontravelgeek.co.uk/articles/cambridge-day-trip/'],['劍橋火車班次與票價（官方）','https://www.nationalrail.co.uk/'],['劍橋撐篙（Scudamore\u0027s 官方）','https://www.scudamores.com/college-backs-punt-tour'],['劍橋 U 線公車（官方）','https://www.whippetbus.co.uk/universal/'],['帶食物進英國的規定（官方）','https://gov.uk/bringing-food-into-great-britain/meat-dairy-fish-animal-products'],['倫敦地鐵罷工公告（官方）','https://tfl.gov.uk/status-updates/strikes'],['11 月罷工時的地上鐵','https://x.com/TfL/status/2124880655234339314'],['St Pancras 寄物','https://londonforcheap.co.uk/visit-london/luggage-storage-london/'],['國王學院開放日曆（官方）','https://www.kings.cam.ac.uk/opening-times-and-tickets'],['國王學院禮拜（官方）','https://www.kings.cam.ac.uk/chapel/attend-chapel-services'],['菲茨威廉博物館（官方）','https://museums.cam.ac.uk/museums/the-fitzwilliam-museum'],['Eurostar 取消班次（官方）','https://www.eurostar.com/uk-en/travel-info/travel-updates/77462'],['Brighton 線施工與 Thameslink','https://www.mynewsdesk.com/uk/gtr/pressreleases/three-months-to-go-brighton-main-line-investment-will-close-railway-between-three-bridges-and-brighton-slash-lewes-for-nine-days-over-february-half-term-3477587'],['Liberty 營業時間（官方）','https://www.libertylondon.com/uk/information-hub'],['英國 ETA（官方）','https://www.gov.uk/eta'],['法國海關退稅規定（官方）','https://www.douane.gouv.fr/demarche/vous-achetez-des-marchandises-en-detaxe'],['倫敦地鐵罷工日期','https://pixidia.com/en/london-tube-strike-dates-2026-2027/'],['歌劇院整修期間開放說明（官方）','https://www.operadeparis.fr/en/news/nouvelle-ere-nouvel-air-project-work-at-the-palais-garnier-confirmed-timetable-and-public-areas-to-remain-open'],['巴黎 2027 年關閉的景點（大巴黎旅遊局）','https://pro.visitparisregion.com/en/travel-trade-leisure-business-promotions/travel-trade-news/paris-tourist-site-closures-to-anticipate-in-2027'],['Eurostar 報到與行李','https://www.europeantourism.org/eurostar-guide/'],['倫敦塔票價（官方）','https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/'],['西敏寺時間與票價','https://londoninsiders.com/guides/visiting-westminster-abbey/'],['衛兵交接時間','https://changing-guard.com/dates-buckingham-palace'],['大英博物館（官方）','https://www.britishmuseum.org/visit'],['Sky Garden 訂票','https://free.tickets/london/sky-garden/'],['波羅市場時間','https://www.londontravelgeek.co.uk/articles/borough-market-guide/'],['倫敦交通票價','https://www.londontravelgeek.co.uk/articles/london-public-transport-costs-and-fares/'],['巴黎魯昂線施工日曆（官方）','https://www.ter.sncf.com/normandie/se-deplacer/info-trafic/calendriers-travaux'],['L 線施工公告（官方）','https://www.transilien.com/fr/calendrier-travaux'],['2/4 魯昂火車（SNCF Connect）','https://www.sncf-connect.com/en-en/train/timetables/paris/rouen'],['Eurostar 班次與票價（官方）','https://www.eurostar.com/uk-en'],['2/5 巴黎雷恩火車（SNCF Connect）','https://www.sncf-connect.com/en-en/train/timetables/paris/rennes'],['聖米歇爾山巴士冬季時刻（官方）','https://keolis-armor.com/en/5ey-Timetables-of-the-lines.html'],['OUIGO Montparnasse 報到（官方）','https://www.ouigo.com/fr-en/stations/paris-montparnasse'],['Gare du Nord 寄物處價格與天數（官方）','https://www.garesetconnexions.sncf/fr/cgu-consignes-cgv-service-consignes-conciergerie-gare-paris-gare-du-nord'],['Drop & Go 寄物店','https://dropandgoparis.com/'],['巴黎地鐵 3 號線首末班','https://www.itineraire-metro.fr/ligne-3.html'],['戴高樂機場旁飯店','https://cdgfacile.com/en/hotels/'],['藍湖開放狀況','https://www.iceland-highlights.com/detailed-travel-guide-to-the-blue-lagoon-amid-volcanic-eruptions/'],['藍湖使用須知（官方）','https://www.bluelagoon.com/spa-etiquette'],['黑沙灘安全','https://www.mountainguides.is/blog/iceland-black-sand-beach-reynisfjara'],['天空之湖','https://www.icelandia.com/inspiration/sky-lagoon-guide'],['冰洞裝備','https://www.glaciertravel.is/icecavetoursiceland'],['冰島 2 月天氣與日照','https://icelandin8days.com/iceland-in-february/'],['ETIAS 進度','https://schengentraveler.com/etias-launch-date/']].map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join('');
+}</script>
+</body>
+</html>
