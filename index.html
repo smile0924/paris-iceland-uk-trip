@@ -21,10 +21,10 @@
 .ic .ls,.ic .ds,.ic .ys{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.ic .ls{stroke:var(--l,#ff9cb4)}.ic .ds{stroke:var(--d,#fff);stroke-width:1.8}.ic .ys{stroke:var(--gold,#ffb42e)}
 html{scroll-padding-top:58px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Huninn,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-weight:400;line-height:1.2;margin:0;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(25px,3.6vw,40px)}h3{font-size:22px}
-h4{font-size:17px;margin:0;line-height:1.4}
+h4{font-size:18px;margin:0;line-height:1.4}
 .num,.sc b,.tot b,.tl time{font-family:Fredoka,"Noto Sans TC","Microsoft JhengHei",sans-serif;font-weight:600}
 p{margin:0;max-width:44em}ul,ol{margin:0;padding:0;list-style:none}
 a{color:var(--ac,#c9154f);text-underline-offset:3px}
@@ -44,7 +44,7 @@ nav{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 14px #4a102
 nav div{display:flex;gap:2px;overflow-x:auto;padding:6px max(4vw,10px);scrollbar-width:none}
 nav div::-webkit-scrollbar{display:none}
 nav a{flex:1 0 50px;color:var(--ink);text-decoration:none;text-align:center;padding:5px 4px;min-height:46px;border-radius:14px;font-weight:700;font-size:15px;line-height:1.25}
-nav a small{display:block;font-weight:400;font-size:13px;color:var(--ac)}
+nav a small{display:block;font-weight:400;font-size:14px;color:var(--ac)}
 nav a:hover{background:var(--tint)}
 nav a.on{background:var(--ac);color:#fff}nav a.on small{color:#fff}
 .two{display:grid;gap:28px clamp(24px,4vw,56px);align-items:start}
@@ -53,7 +53,7 @@ nav a.on{background:var(--ac);color:#fff}nav a.on small{color:#fff}
 .todo li{background:var(--card);border-radius:16px;margin-top:8px}
 .todo label{display:grid;grid-template-columns:24px 42px minmax(0,1fr);gap:12px;align-items:start;padding:13px 16px;cursor:pointer}
 .todo input{width:24px;height:24px;margin:9px 0 0;accent-color:#c9154f}
-.todo small{display:block;font-size:14px;line-height:1.6;color:var(--soft)}
+.todo small{display:block;font-size:16px;line-height:1.6;color:var(--soft)}
 .todo .chip{--tint:#ffe6ed}.todo input:checked~*{opacity:.5}.todo input:checked~span b{text-decoration:line-through}
 .fee{background:#ffbfd0;border-radius:28px;padding:clamp(20px,3vw,34px)}
 .tot{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px 20px;margin:18px 0 10px}
@@ -63,7 +63,7 @@ nav a.on{background:var(--ac);color:#fff}nav a.on small{color:#fff}
 .hd{background:var(--g);color:var(--gi);padding:0 max(5vw,16px)}
 .hd .in{display:grid;grid-template-columns:minmax(0,1fr) clamp(116px,22vw,236px);gap:0 clamp(14px,3vw,40px);align-items:end}
 .hd .tx{padding:clamp(24px,3.6vw,46px) 0;align-self:center}
-.num{font-size:clamp(58px,10vw,116px);line-height:.95;display:block}
+.num{font-size:clamp(58px,10vw,116px);line-height:1.08;display:block}
 .wk{font-weight:500;margin:14px 0 6px}
 .hd svg{display:block;width:100%;aspect-ratio:240/262;margin-top:clamp(18px,2.4vw,30px);border-radius:999px 999px 0 0;background:var(--sky)}
 .hd svg .s{fill:var(--s)}.a{fill:var(--a)}.b{fill:var(--b)}.c{fill:var(--c)}.y{fill:var(--y)}.w{fill:var(--w)}
@@ -78,8 +78,8 @@ nav a.on{background:var(--ac);color:#fff}nav a.on small{color:#fff}
 .chip{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--tint);position:relative;z-index:1;flex:none}.chip .ic{width:27px;height:27px}
 .tl .fix .chip,.route .i,.route .u{--m:#fff;--l:#ffb3c6;--d:var(--ac);--gold:#ffe08f}.tl .fix .chip{background:var(--ac)}
 .tl .fix time{color:var(--ac)}
-.tl .fix h4::after{content:"固定班次";display:inline-block;margin-left:8px;font-size:13px;font-weight:500;background:var(--ac);color:#fff;padding:1px 10px;border-radius:12px;white-space:nowrap}
-.tl p{margin-top:3px;font-size:15.5px}
+.tl .fix h4::after{content:"固定班次";display:inline-block;margin-left:8px;font-size:14px;font-weight:500;background:var(--ac);color:#fff;padding:1px 10px;border-radius:12px;white-space:nowrap}
+.tl p{margin-top:3px;font-size:16.5px}
 .side{background:var(--card);border-radius:26px;padding:clamp(18px,2.4vw,30px);display:grid;gap:22px}
 .side h3{display:flex;gap:10px;align-items:center;font-size:20px;margin-bottom:10px}
 .side li,.q li{position:relative;padding-left:18px;margin-bottom:7px;font-size:15.5px}
@@ -92,13 +92,13 @@ nav a.on{background:var(--ac);color:#fff}nav a.on small{color:#fff}
 .pick{align-self:start;font-size:14px;font-weight:700;background:var(--ac);color:#fff;padding:2px 13px;border-radius:14px;margin:-31px 0 8px}
 .hn{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:0 13px;align-items:center;margin-bottom:5px}
 .dish{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:var(--tint)}.dish .ic{width:42px;height:42px}.r.top .dish{background:#fff;--d:var(--tint)}
-.sc{text-align:right;line-height:1.2;white-space:nowrap}.sc b{font-size:25px;color:var(--ac);display:flex;gap:5px;align-items:center;justify-content:flex-end}.sc .ic{width:18px;height:18px;--m:#ffb42e}.sc small{display:block;font-size:13px;color:var(--soft);white-space:normal;max-width:96px;margin-left:auto}
-.ad{color:var(--soft);font-size:14px;line-height:1.45;margin:2px 0 0}
+.sc{text-align:right;line-height:1.2;white-space:nowrap}.sc b{font-size:25px;color:var(--ac);display:flex;gap:5px;align-items:center;justify-content:flex-end}.sc .ic{width:18px;height:18px;--m:#ffb42e}.sc small{display:block;font-size:14px;color:var(--soft);white-space:normal;max-width:96px;margin-left:auto}
+.ad{color:var(--soft);font-size:15px;line-height:1.45;margin:2px 0 0}
 .rec{background:var(--tint);border-radius:16px;padding:12px 14px;margin:12px 0 5px;font-size:16px;line-height:1.5}.r.top .rec{background:#fff}
 .rec b{display:flex;gap:6px;align-items:center;color:var(--ac);font-size:14px;margin-bottom:4px}.rec b .ic{width:18px;height:18px}
-.rec ul{list-style:none;margin:0;padding:0}.rec li{padding:5px 0;font-weight:500}.rec li+li{border-top:1px solid var(--line)}.rec small{display:inline-block;font-size:14px;font-weight:400;color:var(--soft);overflow-wrap:anywhere}
+.rec ul{list-style:none;margin:0;padding:0}.rec li{padding:5px 0;font-weight:500}.rec li+li{border-top:1px solid var(--line)}.rec small{display:inline-block;font-size:15px;font-weight:400;color:var(--soft);overflow-wrap:anywhere}
 .k{display:grid;grid-template-columns:26px minmax(0,1fr);gap:9px;font-size:15px;line-height:1.6;margin-top:7px}
-.k b{width:26px;height:26px;border-radius:50%;background:var(--ac);color:#fff;font-size:13px;line-height:26px;text-align:center}
+.k b{width:26px;height:26px;border-radius:50%;background:var(--ac);color:#fff;font-size:14px;line-height:26px;text-align:center}
 .k.g b{background:#ffd9e3;color:var(--ink)}.r.top .k.g b{background:#fff}
 .k.x b{background:none;box-shadow:inset 0 0 0 2px var(--line);color:var(--soft)}.r.top .k.x b{box-shadow:inset 0 0 0 2px var(--soft)}
 .ln{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}
@@ -114,6 +114,53 @@ nav a.on{background:var(--ac);color:#fff}nav a.on small{color:#fff}
 .h{display:flex;gap:13px;align-items:center}.h .ic{width:40px;height:40px}
 summary{cursor:pointer;font-size:18px;font-weight:700;min-height:44px;padding:8px 0}
 .src{font-size:14px;columns:2 280px;margin-top:14px}.src li{margin-bottom:6px;break-inside:avoid}
+
+/* 旅程地圖 */
+.mapb{background:#ffe9ef}.sub{margin-top:8px}
+.map{margin-top:18px;border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 8px 28px #4a10271c}
+.map>svg{display:block;width:100%;height:auto}.map .m1{display:none}
+.map a{cursor:pointer;outline-offset:4px}.map a .ring{transition:r .15s}.map a:hover .ring,.map a:focus-visible .ring{fill:#ffe08f}
+.map text{font-family:Huninn,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.mt{fill:#4a1027}.md,.mw,.ms{fill:#fff}.map .md{font-family:Fredoka,"Noto Sans TC",sans-serif;font-weight:600}
+.map [class^=l]{fill:none;stroke-linecap:round;stroke-width:3}.map .ic .l{fill:var(--l)}
+.mside{display:grid;gap:16px;margin-top:18px}
+.mside section{background:#fff;border-radius:24px;padding:20px 22px}
+.mside h3,.story h3{display:flex;gap:10px;align-items:center;margin-bottom:10px}.mside h3 .ic,.story h3 .ic{width:30px;height:30px}
+.eat{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 24px}.eat.one{grid-template-columns:1fr}
+.eat li{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:11px;align-items:center;padding:6px 0;border-bottom:2px dotted var(--line);--tint:#ffe6ed}
+.dg{background:#ffe6ed;color:#b30f45;border-radius:12px;padding:3px 11px;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap;text-align:center}.dg:hover{background:#c9154f;color:#fff}
+.note{display:grid;gap:10px}.note li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:11px;background:#fff6df;border-radius:14px;padding:11px 14px}.note .ic{width:30px;height:30px}
+@media(min-width:900px){.mside{grid-template-columns:1fr 1fr}.mside section:first-child{grid-column:1/3}.eat{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:760px){.map .m2{display:none}.map .m1{display:block}.map{margin-inline:calc(16px - max(5vw,16px));border-width:4px;border-radius:22px}.eat:not(.one){grid-template-columns:1fr}}
+/* 登機資訊 */
+.flist{display:grid;gap:16px;margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.fl{background:#fff;border:2.5px solid var(--ac);border-radius:24px;overflow:hidden}
+.ft{display:flex;gap:14px;align-items:baseline;background:var(--ac);color:#fff;padding:9px 20px}.ft b{font-size:20px}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);gap:12px;align-items:center;padding:16px 20px 12px}.fr .ic{width:40px;height:40px}
+.fl small{display:block;color:var(--ac);font-size:15px}.fr span{display:block;font-size:16px;line-height:1.4}
+.ct{display:block;font-size:26px;line-height:1.25}.tm{font-family:Fredoka,"Noto Sans TC",sans-serif;font-weight:600}.fr .tm{display:block;font-size:clamp(24px,6.4vw,32px);line-height:1.2;margin-top:6px}
+.fs{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:8px 16px;border-top:3px dotted var(--ac);margin:0 20px;padding:12px 0 14px}.fs span{display:block}.fs b{font-size:22px;color:var(--ac);display:block;line-height:1.2}.fs a{grid-column:1/-1;font-weight:700}
+@media(max-width:480px){.fs{grid-template-columns:1fr 1fr}}
+.rh{margin-top:30px}.rail{display:grid;gap:0 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));margin-top:8px}
+.rail li{display:grid;grid-template-columns:62px 28px minmax(0,1fr) auto;gap:11px;align-items:center;padding:10px 0;border-bottom:2px dotted var(--line)}.rail .ic{width:28px;height:28px}.rail small{display:block;font-size:15px;color:var(--soft)}.rail b{line-height:1.35}
+.rail .tm{font-size:20px;white-space:nowrap}.rail .tm i{font:400 15px "Noto Sans TC",sans-serif;margin:0 5px}
+@media(max-width:480px){.rail li{grid-template-columns:58px 26px minmax(0,1fr)}.rail .tm{grid-column:3}}
+/* 行李 */
+.packb{background:#ffdce5}.pack{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));margin:16px 0 18px}
+.pack li{background:#fff;border-radius:18px;--tint:#ffe6ed}.pack label{display:grid;grid-template-columns:26px 42px minmax(0,1fr);gap:12px;padding:14px 16px;cursor:pointer;height:100%}
+.pack input{width:26px;height:26px;margin:8px 0 0;accent-color:#c9154f}.pack b{font-size:18px}.pack small{display:block;font-size:16px;line-height:1.65}.pack input:checked~*{opacity:.5}
+.packb .warn{margin:0;--tint:#fff;--ac:#c9154f}
+/* 每日手冊 */
+.wk{display:flex;flex-wrap:wrap;gap:6px 8px}
+.wk b,.wk span{display:inline-block;border-radius:16px;padding:3px 15px;font-size:17px;line-height:1.5}.wk b{background:var(--gi);color:var(--g);font-family:Fredoka,"Noto Sans TC",sans-serif;letter-spacing:.02em}.wk span{border:2px solid currentColor;padding:1px 13px}
+.tl .go{padding-bottom:16px;display:block;margin-left:88px}.tl .go:not(:last-child)::after{left:21px;top:-6px}
+.tl .go span{display:inline-flex;gap:8px;align-items:center;margin-left:44px;background:var(--tint);color:var(--ink);border-radius:14px;padding:4px 14px 4px 10px;font-size:16px;font-weight:500;line-height:1.45}.go .ic{width:22px;height:22px}
+.tl li:not(.go){padding-bottom:12px}.ln2{display:block;color:var(--ac);font-size:15px;line-height:1.45;overflow-wrap:anywhere}
+.story{margin-top:30px}.story ol{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.story li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:14px;background:var(--card);border-radius:22px;padding:18px}.story .chip{width:58px;height:58px}.story .chip .ic{width:38px;height:38px}
+.story h4{font-size:19px;display:flex;gap:9px;align-items:center}.no{font:600 16px/26px Fredoka,sans-serif;width:26px;height:26px;border-radius:50%;background:var(--ac);color:#fff;text-align:center;flex:none}.story p{margin-top:5px;font-size:16.5px}
+.fr{align-items:stretch}.fr>div{display:flex;flex-direction:column}.fr>.ic{align-self:center}.fr .tm{margin-top:auto;padding-top:6px}.tl .gn{display:block;margin-left:132px;padding:6px 0 0;font-size:15px;color:var(--soft)}.tl .gn::after,.tl li:nth-last-child(2):not(.go):has(+.gn)::after{display:none}
+@media(max-width:700px){.tl .gn{margin-left:103px}.tl .fix h4::after{display:table;margin:3px 0 2px}.tl .go{margin-left:64px}.tl .go:not(:last-child)::after{left:18px}.tl .go span{margin-left:39px}}
 </style>
 </head>
 <body>
@@ -163,6 +210,8 @@ summary{cursor:pointer;font-size:18px;font-weight:700;min-height:44px;padding:8p
 </header>
 <nav aria-label="日期"><div id="nav"></div></nav>
 
+<div class="band mapb" id="map"><div class="in"><h2 class="h" data-i="pin">旅程地圖</h2><p class="sub">跟著路線從巴黎走到冰島，再到倫敦。點圖上的日期，就會跳到那一天。</p><div class="map" id="mapbox"></div><div class="mside" id="mside"></div></div></div>
+<div class="band" id="fly"><div class="in"><h2 class="h" data-i="plane">登機資訊</h2><p class="sub">四趟飛機都在這裡。時間都是當地時間。</p><div class="flist" id="flist"></div><h3 class="rh">火車和巴士</h3><p class="sub">這是建議搭的班次，訂好以後以車票上的時間為準。</p><ul class="rail" id="rail"></ul></div></div>
 <div class="band"><div class="in two">
 <section id="todo"><h2 class="h" data-i="ticket">先訂這些</h2>
 <p style="margin-top:10px"><b id="done"></b>。照急迫程度排序，勾選只會記在這台裝置。</p><div class="bar"><i id="fill"></i></div>
@@ -178,6 +227,8 @@ summary{cursor:pointer;font-size:18px;font-weight:700;min-height:44px;padding:8p
 <p style="margin-top:14px;font-size:15px">未含：巴黎到雷恩火車（12/25 查到來回每人 €68 起）、魯昂火車（12/25 查到來回 €24）、遊船（約 €15 到 €20）、Eurostar（12/25 查到來回 £130.50）、2/12 之後的巴黎車票、寄行李、住宿、自理的餐費。雪橇犬自費 €300。博物館通行證要連續天數使用，這份行程不划算。</p>
 </section></div></div>
 
+
+<div class="band packb" id="pack"><div class="in"><h2 class="h" data-i="bag">行李打包清單</h2><p class="sub">收好一類就打勾，只會記在這台裝置。</p><ul class="pack" id="plist"></ul><div class="warn" id="pwarn"><p><b>行李限制：</b>去冰島來回每人只能託運一件 20 公斤，用不到的先寄放在巴黎車站。液體每瓶 100 毫升以內才能放隨身行李。</p></div></div></div>
 <main id="days"></main>
 
 <div class="band end"><div class="in two">
@@ -355,7 +406,7 @@ f:{'早餐':[['Le Grenier à Pain','38 Rue des Abbesses','4.5','約 190 則','�
 ['Le Relais de l\u0027Entrecôte','20 Rue Saint-Benoît','3.9','2,743 則','牛排薯條配祕製醬|Steak frites、冰淇淋泡芙|Profiteroles、覆盆子蛋白霜冰淇淋|Vacherin','不用選菜，價位約 €21 到 €40','主菜只有一種','https://www.relaisdelentrecote.com/en/addresses'],
 ['Didon','8 Rue du Dragon','4.7','約 600 則','香料烤羊肩|Épaule d\u0027agneau、鮮蝦塔可|Tacos、香蕉巧克力甜點|Banoffee','適合慶祝，週六 19:00 開','加酒每人約 €130，空間小',TA+'g187147-d23683593-Reviews-Didon-Paris_Ile_de_France.html']]}},
 
-{id:'feb-7',n:'2/7',w:'星期日，冰島團 Day 2',t:'巴黎飛冰島、藍湖溫泉',s:'13:00 從戴高樂機場第 1 航廈起飛，下飛機直接去泡藍湖。泳衣一定要放隨身行李。',
+{id:'feb-7',n:'2/7',w:'星期日，跟團第 2 天',t:'巴黎飛冰島、藍湖溫泉',s:'13:00 從戴高樂機場第 1 航廈起飛，下飛機直接去泡藍湖。泳衣一定要放隨身行李。',
 warn:'冰島來回每人只含一件 20 公斤託運，比長榮的兩件 23 公斤少很多。用不到的東西今天先寄放在巴黎。',
 tl:[['約 07:50','退房出發','走約 5 分鐘到 République，搭 5 號線 3 站到 Gare du Nord。行李多就搭計程車。'],
 ['約 08:15','寄放多的行李','Gare du Nord 站內寄物處在地下 1 樓，靠 3 號月台、計程車那一側，每天 06:15 開。'],
@@ -375,7 +426,7 @@ bk:'RER B 停駛：改搭計程車，當天 08:30 前就要決定。藍湖臨時
 ['La Maison Bleue','7 Place Franz Liszt','4.2','約 760 則','起司蛋糕|Cheesecake、提拉米蘇|Tiramisu','氣氛分數 4.6，走到車站 6 分鐘','週日 08:00 才開，評論多半在講正餐',TA+'g187147-d8027293-Reviews-La_Maison_Bleue-Paris_Ile_de_France.html'],
 ['Terminus Nord','23 Rue de Dunkerque','3.8','約 2,490 則','~咖啡加麵包|Petit déjeuner','車站正對面，週日 07:30 開，裝潢漂亮','性價比 3.4，10 月有早餐服務差的負評',TA+'g187147-d719935-Reviews-Terminus_Nord-Paris_Ile_de_France.html']]}},
 
-{id:'feb-8',n:'2/8',w:'星期一，冰島團 Day 3',t:'金環、黑沙灘',s:'今天車程長，白天約 8 小時，景點順序由導遊看天氣調整。',
+{id:'feb-8',n:'2/8',w:'星期一，跟團第 3 天',t:'金環、黑沙灘',s:'今天車程長，白天約 8 小時，景點順序由導遊看天氣調整。',
 warn:'黑沙灘會有突然衝很遠的瘋狗浪。2026 年 2 月的風暴讓沙灘嚴重侵蝕，玄武岩柱那一側有時不能靠近。看燈號，聽導遊的。',
 tl:[['早上','辛格維爾國家公園','走在歐美板塊的裂谷之間，也是冰島古議會的所在地。'],
 ['接著','間歇泉','Strokkur 大約每 5 到 10 分鐘噴一次，站在上風處才不會被淋濕。'],
@@ -387,7 +438,7 @@ tr:['全天團體巴士。會暈車的人先吃藥，坐前排。'],
 tip:['冰爪、防水褲放在隨身背包，不要塞行李箱。','今晚把明天冰洞要穿的衣服先拿出來。'],
 bk:'封路時黑沙灘可能取消，2/10 回程還會經過南岸，可以請導遊補。',f:{}},
 
-{id:'feb-9',n:'2/9',w:'星期二，冰島團 Day 4',t:'蝙蝠山、冰河湖、藍冰洞',s:'整趟冰島的重頭戲，也是最吃體力和天氣的一天。',
+{id:'feb-9',n:'2/9',w:'星期二，跟團第 4 天',t:'蝙蝠山、冰河湖、藍冰洞',s:'整趟冰島的重頭戲，也是最吃體力和天氣的一天。',
 tl:[['早上','蝙蝠山 Vestrahorn','沙灘有一層薄水又沒風時，才拍得到倒影。鞋子會濕，穿防水靴。'],
 ['中午','龍蝦鎮赫本午餐','團餐是小龍蝦二道式，行程表特別提到龍蝦披薩。'],
 ['下午','傑古沙龍冰河湖','看浮冰和海豹，不要踩上浮冰。'],
@@ -398,7 +449,7 @@ tr:['冰洞段換超級吉普車，路很顛。'],
 tip:['穿法：排汗內層兩件、保暖中層、防水外套和防水褲。','一定要穿高筒、硬底的登山鞋，才裝得上冰爪。','帽子要薄，才塞得進安全帽。','手機和相機電池貼身放，低溫很耗電。'],
 bk:'冰洞因天氣或安全取消很常見。出發前問清楚：會改成什麼活動、退多少錢。',f:{}},
 
-{id:'feb-10',n:'2/10',w:'星期三，冰島團 Day 5',t:'鑽石沙灘、南岸瀑布',s:'今天不用太早出門，可以好好吃早餐。',
+{id:'feb-10',n:'2/10',w:'星期三，跟團第 5 天',t:'鑽石沙灘、南岸瀑布',s:'今天不用太早出門，可以好好吃早餐。',
 tl:[['早上','鑽石沙灘','冰塊散在黑沙上，太陽低的時候最透亮。拍照時留意海浪。'],
 ['中午','冰河湖自助午餐','團餐。'],
 ['下午','斯科加爾瀑布 Skógafoss','可以走到很近，水霧很大。旁邊階梯結冰就不要爬。'],
@@ -409,7 +460,7 @@ tr:['沿 1 號公路往西走，風大時可能停駛等待。'],
 tip:['相機準備拭鏡布，瀑布旁鏡頭會一直濕。','今晚決定明天要不要自費雪橇犬。'],
 bk:'2/8 沒看到黑沙灘的話，請導遊今天順路補。',f:{}},
 
-{id:'feb-11',n:'2/11',w:'星期四，冰島團 Day 6',t:'自選活動、天空之湖、雷克雅維克',s:'早上二選一：跟導遊走私房景點，或自費雪橇犬。',
+{id:'feb-11',n:'2/11',w:'星期四，跟團第 6 天',t:'自選活動、天空之湖、雷克雅維克',s:'早上二選一：跟導遊走私房景點，或自費雪橇犬。',
 tl:[['早上','導遊私房景點，或雪橇犬','雪橇犬每人 €300，4 人成行，約 1.5 小時。雪不夠會改在冰湖或草原跑，不退差價。'],
 ['下午','天空之湖 Sky Lagoon','無邊際溫泉加上七步驟儀式。泳衣、淋浴規定和藍湖一樣，毛巾有附。'],
 ['傍晚','雷克雅維克市區','彩虹街、哈格陵姆教堂拍照，買伴手禮。'],
@@ -422,7 +473,7 @@ f:{'散步時的小點心':[['Brauð & Co','Frakkastígur 16','未查到','','�
 ['Café Loki','哈格陵姆教堂旁','4.4','約 4,200 則','黑麥麵包冰淇淋|Rye bread ice cream、冰島拼盤|Icelandic plate、奶醬薯泥燉魚|Plokkfiskur','教堂拍完就到','尖峰要等 30 分鐘以上',TA+'g189970-d1960952-Reviews-Cafe_Loki-Reykjavik_Capital_Region.html'],
 ['Bæjarins Beztu Pylsur','Tryggvagata 1','4.2','5,776 則','羊肉熱狗，配料全加|Eina með öllu','便宜，開到深夜','戶外站著吃',TA+'g189970-d1852122-Reviews-Baejarins_Beztu_Pylsur-Reykjavik_Capital_Region.html']]}},
 
-{id:'feb-12',n:'2/12',w:'星期五，冰島團 Day 7',t:'冰島回巴黎、凱旋門、鐵塔',s:'07:30 就起飛，凌晨要出門。凱旋門和鐵塔都只看外觀、不登頂，晚餐後是自己的時間。',
+{id:'feb-12',n:'2/12',w:'星期五，跟團第 7 天',t:'冰島回巴黎、凱旋門、鐵塔',s:'07:30 就起飛，凌晨要出門。凱旋門和鐵塔都只看外觀、不登頂，晚餐後是自己的時間。',
 tl:[['約 04:00','離開雷克雅維克的飯店','到機場約 45 分鐘。確切時間聽領隊的。'],
 ['約 05:00','先退稅，再託運','退稅櫃台 04:30 開，在入境大廳、租車櫃台對面。冰島航空 05:00 開櫃，06:30 關櫃。'],
 ['07:30','FI542 起飛','飛 3 小時 30 分，12:00 到戴高樂機場。行程表寫也可能改搭 FI544，以說明會資料為準。',1],
@@ -436,7 +487,7 @@ tr:['今天和明天用單程票，每趟 €2.60。'],
 tip:['凌晨 3 點多就要起床。太累就把遊船改到 2/13 晚上，不要硬撐。','2/7 寄放在 Gare du Nord 的那一袋不用特地去領，2/14 早上到站再整理就好。','想登塔：據報塔頂 2/6 起重開，電梯票 €37.70。排在 2/13 晚上比較穩，今天可能誤點。','特羅卡德羅扒手多，拍照時包包放身前。'],
 bk:'班機延誤，或改成較晚的 FI544：市區觀光會壓縮，遊船直接改 2/13 晚上。別先買不能改期的票。',f:{}},
 
-{id:'feb-13',n:'2/13',w:'星期六，冰島團 Day 8 自由活動',t:'凡爾賽宮、拉法葉百貨',s:'今天團體全日自由活動，早餐含在飯店，午晚餐自理。週六加上寒假，一定要搶開門第一個時段。',
+{id:'feb-13',n:'2/13',w:'星期六，跟團第 8 天',t:'凡爾賽宮、拉法葉百貨',s:'今天團體全日自由活動，早餐含在飯店，午晚餐自理。週六加上寒假，一定要搶開門第一個時段。',
 warn:'宮殿 09:00 開，特里亞農 12:00 才開。先宮殿，再午餐，最後特里亞農。',
 tl:[['約 07:45','出發','飯店在歌劇院區，走到 Saint-Lazare 搭 L 線到 Versailles Rive Droite 最順，下車走約 20 分鐘。'],
 ['09:00','宮殿、鏡廳','先直走到鏡廳，再回頭看國王寢宮。約 2 小時。'],
@@ -466,7 +517,7 @@ tl:[['約 07:15','飯店早餐、離團','團體搭 10:20 的新航，一早就�
 ['約 08:00','到 Gare du Nord 寄放行李','退稅品和用不到的冰島裝備留在巴黎。站內寄物處 06:15 開，2/18 晚上 23:15 前都能領。2/14 才寄的話每件約 €33.50。'],
 ['約 08:30','Eurostar 報到','抓 75 到 90 分鐘，09:32 關閘門，英國入境也在這裡辦。可能會問住哪裡，先把朋友的姓名、地址、電話存進手機。'],
 ['10:02','Eurostar 發車','車程 2 小時 28 分，倫敦慢 1 小時，11:30 到 St Pancras。想睡晚一點可以改 12:02，13:35 到，票價一樣。',1],
-['約 12:00','King\u0027s Cross 午餐','後兩間走 2 分鐘，Dishoom 走 8 分鐘。會帶著行李，進門先問放哪裡。'],
+['約 12:00','King\u0027s Cross 午餐','後兩間走 2 分鐘，Dishoom 走約 10 到 14 分鐘。會帶著行李，進門先問放哪裡。'],
 ['約 13:30','到朋友家放行李','走 15 分鐘到 Euston，搭 Lioness 線到 Harlesden，再轉公車。全程約 50 分鐘。'],
 ['約 16:15','大笨鐘、西敏橋、南岸','Harlesden 搭 Bakerloo 線到 Embankment，沿河走 10 分鐘到大笨鐘。日落約 17:15。'],
 ['約 18:30','Soho 晚餐','今天是情人節，先訂位。'],
@@ -511,7 +562,7 @@ f:{'早餐':[['Regency Café','17–19 Regency Street','4.6','約 1,600 則','�
 
 {id:'feb-16',n:'2/16',w:'星期二，倫敦',t:'倫敦塔、波羅市場、Sky Garden、逛街',s:'白天沿著泰晤士河走，傍晚進市中心買伴手禮。地鐵今天正常，要逛街就趁今天。',
 tl:[['約 07:15','從朋友家出門','公車到 North Acton，搭 Central 線到 Bank，走到 Monument 再搭一站到 Tower Hill。約 55 分鐘。'],
-['約 08:15','早餐','首選 Devine 離倫敦塔 4 分鐘。08:50 前去排隊入場。'],
+['約 08:15','早餐','首選 Devine 走到倫敦塔入口約 7 分鐘。08:50 前去排隊入場。'],
 ['09:00','倫敦塔','£38。冬天週二到週六 09:00 到 16:30。一開門先去看皇冠珠寶。約 2.5 小時。'],
 ['約 11:45','倫敦塔橋','走過橋到南岸，回頭拍倫敦塔。'],
 ['約 12:30','波羅市場午餐','週二有開，約 10:00 到 17:00。週一休市。'],
@@ -708,6 +759,160 @@ const F={2:['pan pan cro','pasta crepe pita','cheese crepe soup'],
 const TI={t0:'train',t1:'bus',e1:'pass',e2:'train',t9:'people',h1:'home',b1:'bag',e3:'bed',t2:'pyramid',t3:'church',t4:'mask',t5:'museum2',t6:'palace',t7:'train',e4:'castle',e7:'train',e6:'church',e5:'sun',t8:'fork',t10:'church',x1:'alert'};
 const CI=['pyramid church mask museum2 palace castle bus clock metro','pass castle church metro train church'],QI=['metro ticket train metro train train alert pass','people train home'];
 const MI={'早餐':'cup','午餐':'fork','晚餐':'wine','車上晚餐':'train'};
+K.walk='m:M7.500 2.500q4.500-.5 5 5 .3 4-1.500 7.500l-5.500-.8Q3.500 11 4 7q.4-4 3.500-4.500z|l:M5.300 16.300l5.500.8q.6 4-2.300 4.400-3.300.3-3.200-5.200z|m:M23.500 9.500q3.800.3 4.300 4.500.4 4-1.800 7.300l-5.600.7Q18.500 18 18.900 14q.6-4.700 4.600-4.500z|l:M20.900 24l5.500-.8q.3 5.300-2.800 5.700-3 .2-2.700-4.900z';
+const GO={
+2:['clock 入境、領行李約 2 小時','train 電車＋RER B＋5 號線，約 1 小時 20 分','walk 走路約 8 分','walk 走路約 10 分','walk 走路約 17 分','walk 走路約 20 分','walk 走路約 12 分','walk 走路約 7 分','walk 走路約 10 分','metro 4 號線直達，約 25 分'],
+3:['metro 4 號線直達，約 20 分','metro 7 號線，約 20 分','walk 走路約 4 分','walk 走路約 6 分','walk 走路約 22 分，或 1 號線 2 站','walk 走路約 10 分','metro 3 號線直達，約 20 分'],
+4:['metro 3 號線直達，約 15 分','walk 走路約 5 分','train 火車 1 小時 15 分，再走約 17 分','walk 走路約 5 分','walk 走路約 3 分','walk 走路約 10 分','walk 走路約 5 分','walk 走路約 16 分到車站','train 火車 1 小時 22 分，再搭地鐵約 15 分','walk 走路約 5 分','metro 12 號線轉 3 號線，約 35 分'],
+5:['metro 走路＋4 號線，約 40 分','walk 就在車站裡','train 火車 1 小時 30 分','bus 巴士 1 小時 15 分','bus 接駁車約 12 分，再走上坡約 20 分','walk 走下山約 10 分','bus 接駁車約 12 分','walk 走路約 10 分','clock 16:25 前到站牌','bus 巴士 1 小時 15 分','train 火車 1 小時 32 分，再走約 6 分','metro 4 號線直達，約 35 分'],
+6:['metro 3 號線轉 12 號線，約 35 分','walk 上坡約 10 分，或搭纜車','walk 走路約 4 分','walk 走路約 8 分','metro 12 號線直達，約 30 分','walk 走路約 17 分','walk 走路約 13 分','metro 4 號線直達，約 30 分'],
+7:['metro 5 號線 3 站，約 25 分','walk 走路約 4 分','walk 走路約 4 分','train RER B＋接駁電車，約 50 分','walk 同一個航廈','clock 過安檢，先吃午餐','plane 飛 3 小時 40 分，再坐車約 20 分','walk 就在藍湖裡','bus 團體巴士約 45 分到 1 小時'],
+8:['bus 車程約 50 分','bus 車程約 10 分','bus 車程約 2.5 小時','bus 車程約 1 小時'],
+9:['bus 車程約 15 分','bus 車程約 1 小時','jeep 現場換超級吉普車','bus 車程約 20 分，看住哪間飯店'],
+10:['bus 車程約 5 分','bus 車程約 3 小時','bus 車程約 25 分','bus 車程約 1 小時'],
+11:['bus 車程約 45 分','bus 車程約 15 分','walk 就在市區裡'],
+12:['bus 車程約 45 分','clock 過安檢','plane 飛 3 小時 30 分','bus 團體巴士約 1 小時','bus 團體巴士','metro 9 號線直達，約 30 分','walk 走路約 5 分'],
+13:['train 走路＋L 線，約 1 小時 10 分','walk 就在宮殿後面','walk 走路約 18 分','walk 走路約 40 分','walk 走路約 40 分到車站','train L 線約 40 分，再走約 10 分','walk 走路約 5 分'],
+14:['metro 地鐵約 25 分','walk 同一個車站','clock 過安檢和英國入境','train Eurostar 2 小時 28 分','train 走路＋Lioness 線＋公車，約 50 分','metro 公車＋Bakerloo 線，約 45 分','walk 走路約 30 分','metro Bakerloo 線＋公車，約 40 分'],
+15:['metro 公車＋地鐵，約 50 分','walk 走路約 18 分','walk 走路約 10 分','walk 走路約 8 分','walk 走路約 7 到 13 分','walk 走路約 20 分','walk 走路約 10 分','walk 走路約 5 到 15 分','metro Bakerloo 線＋公車，約 40 分'],
+16:['metro 公車＋地鐵，約 55 分','walk 走路約 7 分','walk 走路約 7 分','walk 走路約 20 分','walk 走路約 12 分','walk 走路約 20 分','metro Central 線直達，約 25 分','walk 走路約 10 分','metro Central 線＋公車，約 35 分'],
+17:['train 公車＋Lioness 線，約 45 分','walk 走路約 15 分','train 快車 49 分','bus U 線公車約 15 分','walk 走路約 3 分','walk 走路約 5 分','walk 走路約 12 分','walk 走路約 15 分','walk 走路約 10 分','walk 走路約 30 分到車站，或搭公車','train 快車 51 分','train 走路＋Lioness 線＋公車，約 50 分'],
+18:['train 公車＋Lioness 線，約 45 分','walk 走路約 6 到 12 分','walk 走路約 20 分','walk 走路約 4 分','walk 走路約 25 分','walk 走路約 5 到 10 分','walk 同一個車站','clock 過安檢和入境','train Eurostar 2 小時 28 分','walk 同一個車站'],
+19:['train 接駁電車約 15 分','walk 同一個航廈','clock 過安檢','walk 走到登機門','plane 飛 13 小時']};
+const LN={
+2:['Aéroport Charles de Gaulle','Gare du Nord','','','Le Marais','Place des Vosges','Hôtel de Ville・Île Saint-Louis','Cathédrale Notre-Dame','Place Saint-Michel・Panthéon','Quartier Latin',''],
+3:['','Sainte-Chapelle','Palais Garnier','','Place Vendôme・Jardin des Tuileries・Place de la Concorde','Musée du Louvre','',''],
+4:['','','Gare Saint-Lazare','Cathédrale Notre-Dame de Rouen','Église Saint-Maclou','','Gros-Horloge','Place du Vieux-Marché・Église Sainte-Jeanne-d’Arc','Gare de Rouen Rive Droite','Musée d’Orsay','',''],
+5:['','','Gare Montparnasse','Gare Routière de Rennes','Mont-Saint-Michel','Abbaye du Mont-Saint-Michel','Remparts・Grande Rue','','Barrage','','Gare de Rennes','',''],
+6:['','Le Mur des Je t’aime','Basilique du Sacré-Cœur','Place du Tertre','Montmartre','Saint-Germain-des-Prés','Jardin du Luxembourg','',''],
+7:['','Gare du Nord・Consignes','','','CDG Terminal 1','','','Bláa lónið・Blue Lagoon','','Aurora・Norðurljós'],
+8:['Þingvellir','Geysir・Strokkur','Gullfoss','Reynisfjara','Kirkjubæjarklaustur'],
+9:['Vestrahorn','Höfn','Jökulsárlón','Blue Ice Cave',''],
+10:['Diamond Beach','Jökulsárlón','Skógafoss','Seljalandsfoss','Hveragerði'],
+11:['','Sky Lagoon','Hallgrímskirkja・Rainbow Street',''],
+12:['','Keflavíkurflugvöllur','','','Arc de Triomphe・Tour Eiffel','','Bateaux Parisiens','Tour Eiffel'],
+13:['Gare Saint-Lazare','Château de Versailles','Jardins de Versailles','Marché Notre-Dame','Grand Trianon・Petit Trianon','','Galeries Lafayette Haussmann','Palais Garnier'],
+14:['','Gare du Nord','','','King’s Cross','','Big Ben・Westminster Bridge・South Bank','Soho',''],
+15:['','','Buckingham Palace','St James’s Park','','Westminster Abbey','Trafalgar Square・National Gallery','Covent Garden','West End',''],
+16:['','','Tower of London','Tower Bridge','Borough Market','Millennium Bridge・St Paul’s Cathedral','Sky Garden','Liberty London','Soho',''],
+17:['','','King’s Cross Station','Cambridge','King’s College Chapel','','Punting on the River Cam','Trinity College・Market Square','Fitzwilliam Museum','Choral Evensong','Cambridge Station','',''],
+18:['','St Pancras International','','British Museum','','British Library・Platform 9¾','','','','Gare du Nord',''],
+19:['','Détaxe・PABLO','CDG Terminal 1','','','']};
+const ST={
+2:[['孚日廣場','Place des Vosges','1612 年落成，是巴黎最老的皇家廣場。大文豪雨果在 6 號住了 16 年。','lamp'],['聖母院','Notre-Dame de Paris','1163 年動工，蓋了將近 200 年。2019 年失火，修了五年，2024 年 12 月才重新開放。','church']],
+3:[['聖禮拜堂','Sainte-Chapelle','國王路易九世為了收藏耶穌的荊棘冠而建，1248 年完成。彩繪玻璃上有 1,113 個聖經故事場景。','church'],['加尼葉歌劇院','Palais Garnier','1875 年開幕，《歌劇魅影》就是以這裡為舞台。地底下真的有一座蓄水池。','mask'],['羅浮宮','Musée du Louvre','原本是 12 世紀末的城堡，後來變成王宮，1793 年才成為博物館。玻璃金字塔是貝聿銘設計的。','pyramid']],
+4:[['魯昂大教堂','Cathédrale de Rouen','莫內在 1892 到 1894 年間，把同一面牆畫了三十多幅，畫的是不同時間的光。晚上去奧賽就能看到其中幾幅。','paint'],['舊市集廣場','Place du Vieux-Marché','1431 年，聖女貞德在這裡受火刑，當時大約 19 歲。','lamp'],['奧賽美術館','Musée d’Orsay','前身是為 1900 年世界博覽會蓋的火車站，所以裡面還有大時鐘。1986 年改成美術館。','clock']],
+5:[['聖米歇爾山','Mont-Saint-Michel','傳說西元 708 年，大天使托夢，要主教在這座小島上蓋教堂。法國大革命後，這裡還當過監獄。','castle']],
+6:[['愛牆','Le Mur des Je t’aime','612 片藍色磁磚上，用各國文字寫了 311 次「我愛你」。找找看中文在哪裡。','heart'],['聖心堂','Sacré-Cœur','1875 年動工，1914 年完工。用的石頭碰到雨水會滲出白色粉末，所以越洗越白。','dome'],['盧森堡公園','Jardin du Luxembourg','1612 年，王后瑪麗・德・麥地奇想念義大利老家，下令蓋了這座花園和宮殿。','tree']],
+7:[['藍湖溫泉','Bláa lónið','水是旁邊地熱發電廠排出來的海水，1970 年代意外積成一座湖。水裡的矽讓它看起來是牛奶藍。','hot']],
+8:[['辛格維爾','Þingvellir','西元 930 年，冰島人就在這裡開會立法，是世界最早的議會之一。兩邊板塊每年大約分開 2 公分。','mount'],['間歇泉','Geysir','英文的 geyser（間歇泉）這個字，就是從這裡的地名來的。','geyser'],['黑沙灘','Reynisfjara','黑沙是熔岩碎成的。傳說海裡的石柱是巨魔，天亮前來不及躲，就變成石頭了。','wave']],
+9:[['蝙蝠山','Vestrahorn','尖尖的山形像蝙蝠張開翅膀，所以有這個綽號。','mount'],['傑古沙龍冰河湖','Jökulsárlón','冰河後退之後才出現的湖，不到一百歲，卻已經是冰島最深的湖。','ice']],
+10:[['鑽石沙灘','Diamond Beach','冰塊從冰河湖漂進海裡，又被海浪推回岸上，在黑沙上亮得像鑽石。','gem'],['斯科加爾瀑布','Skógafoss','高約 60 公尺。傳說第一批來的維京人，把一箱金子藏在瀑布後面。','fall']],
+11:[['哈格陵姆教堂','Hallgrímskirkja','蓋了 41 年，1986 年完工。外牆的線條是模仿冰島的玄武岩柱。','church']],
+12:[['凱旋門','Arc de Triomphe','拿破崙 1806 年下令興建，30 年後才蓋好，他沒能活著看到。','museum'],['艾菲爾鐵塔','Tour Eiffel','為 1889 年世界博覽會蓋的，原本說好 20 年後拆掉，因為能架無線電天線才留下來。','tower']],
+13:[['鏡廳','Galerie des Glaces','357 面鏡子對著 17 扇大窗。1919 年結束第一次世界大戰的《凡爾賽條約》就在這裡簽署。','palace'],['拉法葉百貨','Galeries Lafayette','彩繪玻璃圓頂 1912 年完成，離地約 43 公尺。站在正中間往上拍最漂亮。','shop']],
+14:[['大笨鐘','Big Ben','「大笨鐘」其實是裡面那口大鐘的名字，塔本身叫伊莉莎白塔。','ben']],
+15:[['白金漢宮','Buckingham Palace','1837 年維多利亞女王搬進來後，就是英國國王的正式住所。屋頂升的是皇家旗，代表國王在家。','guard'],['西敏寺','Westminster Abbey','從 1066 年起，英國國王幾乎都在這裡加冕。牛頓和達爾文也葬在裡面。','crown']],
+16:[['倫敦塔','Tower of London','傳說塔裡的渡鴉要是飛走，王國就會滅亡，所以到現在都養著至少六隻。','castle'],['倫敦塔橋','Tower Bridge','1894 年啟用，橋面到現在還會打開讓大船通過，一年大約 800 次。','bridge']],
+17:[['國王學院禮拜堂','King’s College Chapel','1446 年動工，前後歷經好幾位國王才完成，有世界最大的扇形拱頂。','church'],['數學橋','Mathematical Bridge','整座彎橋都是用直的木頭拼成的。常聽到「牛頓蓋的」，其實蓋橋時他已經過世了。','punt']],
+18:[['羅塞塔石碑','Rosetta Stone','同一段話用三種文字刻在石頭上，學者靠它在 1822 年解開了埃及象形文字。','book']]};
+const PACK=[
+['pass','文件','護照（效期六個月以上）、機票、Eurostar 車票、英國 ETA 核准信、門票、旅平險保單、大頭照 1 張（辦 Navigo 卡）'],
+['tax','錢和卡','能感應的信用卡，每人一張、歐元和英鎊少量現金、提款卡'],
+['cam','電子用品','手機和充電器、行動電源（只能放隨身行李）、歐洲圓頭轉接頭（法國、冰島）、英國三孔方頭轉接頭、歐洲和英國都能用的網卡'],
+['mount','冰島保暖','防水外套、羽絨衣或刷毛衣、發熱衣褲、防水褲、毛帽、手套、圍巾、防水止滑鞋、冰爪（先問領隊有沒有提供）'],
+['hot','泡湯','泳衣，2/7 要放隨身行李、髮圈、潤髮乳、手機防水袋'],
+['bag','每天隨身','水壺、折疊傘、面紙、購物袋、保濕乳液、護唇膏、太陽眼鏡'],
+['heart','藥品','感冒藥、止痛藥、腸胃藥、暈車藥、個人的處方藥'],
+['bed','盥洗和睡眠','牙刷牙膏、保養品、眼罩、耳塞、拖鞋、睡衣']];
+const FLY=[
+['去程','2/1 星期一','台北','桃園機場第 2 航廈','23:05','巴黎','戴高樂機場第 1 航廈','2/2 07:45','長榮航空','BR87','2 件，每件 23 公斤','20:00 前到機場','feb-2'],
+['去冰島','2/7 星期日','巴黎','戴高樂機場第 1 航廈','13:00','冰島','凱夫拉維克機場','15:40','冰島航空','FI543','1 件，20 公斤','10:00 跟團會合','feb-7'],
+['回巴黎','2/12 星期五','冰島','凱夫拉維克機場','07:30','巴黎','戴高樂機場第 1 航廈','12:00','冰島航空','FI542','1 件，20 公斤','05:00 到機場','feb-12'],
+['回家','2/19 星期五','巴黎','戴高樂機場第 1 航廈','11:20','台北','桃園機場第 2 航廈','2/20 07:20','長榮航空','BR88','2 件，每件 23 公斤','08:30 櫃台報到','feb-19']];
+const RAIL=[['2/4','巴黎到魯昂','08:40','09:55','NOMAD','train'],['2/4','魯昂回巴黎','16:01','17:23','NOMAD','train'],['2/5','巴黎到雷恩','06:45','08:15','OUIGO','train'],['2/5','雷恩到聖米歇爾山','08:45','10:00','Keolis 巴士','bus'],['2/5','聖米歇爾山回雷恩','16:45','18:00','Keolis 巴士','bus'],['2/5','雷恩回巴黎','18:35','20:07','TGV INOUI','train'],['2/14','巴黎到倫敦','10:02','11:30','Eurostar','train'],['2/17','倫敦到劍橋','09:54','10:43','Great Northern','train'],['2/17','劍橋回倫敦','19:13','20:04','Great Northern','train'],['2/18','倫敦回巴黎','16:31','19:59','Eurostar','train']];
+const EAT=[['crepe','可麗餅','2/2'],['soup','焗烤洋蔥湯','2/3'],['fish','奶油煎比目魚','2/4'],['leg','鹽沼羊','2/5'],['steak','牛排薯條','2/6'],['dog','羊肉熱狗','2/11'],['cone','黑麥麵包冰淇淋','2/11'],['curry','黑扁豆咖哩','2/14'],['egg','全套英式早餐','2/15'],['chips','炸魚薯條','2/15'],['pasta','胡椒起司粗麵','2/16'],['bao','經典刈包','2/16']],
+DRK=[['wine','諾曼第蘋果酒','2/4'],['cup','英式紅茶','2/16'],['wave','冰島的冷水，水龍頭打開就能喝','2/7']],
+TIPS=[['umb','巴黎和倫敦約 3 到 9 度，常下小雨，傘和防水鞋都要帶。'],['mount','冰島約零下 2 到 3 度，風很大。約 09:40 才天亮，17:40 就天黑。'],['heart','2/14 是情人節，倫敦的晚餐一定要先訂位。'],['alert','巴黎寒假從 2/6 開始，英國期中假是 2/15 那週，景點人會變多。']];
+const MP=[[2,'二','瑪黑區|聖母院','crepe'],[3,'三','歌劇院|羅浮宮','soup'],[4,'四','魯昂|奧賽美術館','fish'],[5,'五','聖米歇爾山','leg'],[6,'六','蒙馬特|聖日耳曼','steak'],[7,'日','飛冰島|藍湖溫泉','hot'],[8,'一','金環|黑沙灘','geyser'],[9,'二','冰河湖|藍冰洞','pizza'],[10,'三','鑽石沙灘|大瀑布','fall'],[11,'四','天空之湖','dog'],[12,'五','凱旋門|艾菲爾鐵塔','boat'],[13,'六','凡爾賽宮','cake'],[14,'日','到倫敦|大笨鐘','curry'],[15,'一','衛兵交接|西敏寺','chips'],[16,'二','倫敦塔|波羅市場','bao'],[17,'三','劍橋','sand'],[18,'四','大英博物館','pan'],[19,'五','飛回台北','plane']];
+const at=(x,y,s,h)=>`<g transform="translate(${x} ${y}) scale(${s})">${h}</g>`,pt=(f,d,e='')=>`<path fill="${f}" d="${d}"${e}/>`,ci=(f,x,y,r)=>`<circle fill="${f}" cx="${x}" cy="${y}" r="${r}"/>`;
+const eyes=(x,y,r=1.9)=>ci('#3b1230',-x,y,r)+ci('#3b1230',x,y,r)+ci('#fff',-x+.7,y-.7,r*.35)+ci('#fff',x+.7,y-.7,r*.35);
+const DE={
+pine:c=>pt('#8d4b5b','M-3 0h6v-12h-6z')+pt(c?'#a99bd0':'#6fb08f','M-19-8h38L0-36z')+pt(c?'#bcb0de':'#86c2a2','M-15-24h30L0-50z')+pt(c?'#d2c9ec':'#a0d4b8','M-11-40h22L0-64z')+(c?pt('#fff','M-5-54L0-64l5 10-5-3zM-8-35l-7 11h8zM9-19l10 11h-9z'):''),
+tree:()=>pt('#8d4b5b','M-3 0h6v-24h-6z')+ci('#f58fae',-13,-27,12)+ci('#f58fae',13,-27,12)+ci('#ffabc2',0,-38,17)+ci('#fff',-6,-42,2)+ci('#fff',7,-36,2)+ci('#fff',-14,-28,1.8)+ci('#fff',14,-25,1.8),
+bush:()=>ci('#86c2a2',-10,-8,9)+ci('#86c2a2',10,-8,9)+ci('#a0d4b8',0,-12,11)+ci('#ff7f9f',-6,-12,2.4)+ci('#ff7f9f',5,-16,2.4)+ci('#ffd36b',10,-8,2.4),
+eiffel:()=>`<g transform="translate(-790 -338)" stroke="#8d1c48" stroke-linecap="round" fill="none"><path fill="#a3265a" stroke="none" d="M706 338C752 270 779 170 787 56L790 14 793 56C801 170 828 270 874 338H840Q790 262 740 338Z"/><path stroke="#ffc9d4" stroke-width="3" d="M768 236l44-30M812 236l-44-30M774 198l32-30M806 198l-32-30M779 160l22-28M801 160l-22-28M735 316l30-34M765 316l-16-24M845 316l-30-34M815 316l16-24"/><g fill="#6f1237" stroke="none"><path d="M742 254h96v11h-96zM765 198h50v8h-50zM781 56h18v7h-18z"/></g></g>`,
+ben:()=>pt('#fff1ee','M-25 0v-198h50V0z')+pt('#f5c3cd','M11 0v-198h14V0z')+pt('#8d1c48','M-31-198l10-32h42l10 32zM-15-230L0-296l15 66zM-25-138h50v6h-50zM-25-20h50V0h-50z')+ci('#8d1c48',0,-167,20)+ci('#fff',0,-167,15.5)+'<path stroke="#8d1c48" stroke-width="3" stroke-linecap="round" d="M0-167v-10M0-167l7 5"/>'+pt('#ffd36b','M-14-118h8v28h-8zM2-118h8v28H2zM-14-74h8v28h-8zM2-74h8v28H2z'),
+bus:()=>pt('#c9154f','M-40-48q0-6 6-6h68q6 0 6 6v42h-80z')+pt('#ffe3ea','M-34-46h14v11h-14zM-16-46h14v11H-16zM2-46h14v11H2zM20-46h14v11H20zM-34-24h14v10h-14zM-16-24h14v10H-16zM2-24h14v10H2zM22-26h12v20H22z')+pt('#ffd36b','M-40-32h80v4h-80z')+ci('#4a1027',-22,-5,7)+ci('#4a1027',20,-5,7)+ci('#fff',-22,-5,2.6)+ci('#fff',20,-5,2.6),
+mount:()=>pt('#9a77bd','M-124 0l60-96 26 28 42-92 46 74 22-26 58 112z')+pt('#7f5ca6','M4-160l46 74 22-26 58 112H66L52-54 24-82zM-64-96l26 28 12 68h-34l-14-40z')+pt('#fff','M4-160l-24 52 14-7 11 14 12-12 17 12 3-10zM-64-96l-20 32 11-3 8 9 7-10 9 2zM72-112l-14 17 10-1 6 8 7-9 4 7z'),
+berg:()=>pt('#fff','M-46 0l12-34 26-9 14 18 12-24 22 16 12 33z')+pt('#cfc0ea','M-8-43l14 18-4 25h-18zM18-49l22 16 12 33H34z')+pt('#e6dcf6','M-52 0h112l-14 14h-84z'),
+geyser:()=>pt('#fff','M-7 0q3-40-2-62-14-4-13-14t14-8q2-14 14-10t9 14q11 1 10 11t-15 9q-4 24 1 60z')+ci('#fff',-26,-58,4)+ci('#fff',30,-64,3.5)+pt('#b79ad0','M-34 0q34-13 68 0-34 9-68 0z'),
+house:()=>pt('#fff','M-22 0v-26h44V0z')+pt('#d6336c','M-28-24L0-50l28 26z')+pt('#7f5ca6','M-5 0v-17H5V0z')+pt('#ffd36b','M-17-19h8v8h-8zM9-19h8v8H9z')+pt('#d6336c','M11-50h6v14h-6z'),
+mill:()=>pt('#c9154f','M-20 0l7-56h26l7 56z')+pt('#8d1c48','M-16-54q16-24 32 0z')+pt('#ffd36b','M-6-30h12v12H-6z')+pt('#6f1237','M-5 0v-13H5V0z')+'<g transform="rotate(20 0 -58)" stroke="#6f1237" stroke-width="3">'+[0,90,180,270].map(a=>`<g transform="rotate(${a} 0 -58)"><path d="M0-58v-40"/><path fill="#fff1ee" stroke-width="1.5" d="M2-94h11v28H2z"/></g>`).join('')+'</g>'+ci('#ffd36b',0,-58,4),
+puffin:()=>pt('#ff8a3d','M-12 0h9l-1-7h-5zM3 0h9l-3-7H4z')+pt('#3b1230','M-19-28Q-20-62 0-64 20-62 19-28 16-4 0-4T-19-28z')+pt('#fff','M-13-25Q-14-40 0-40t13 15Q11-7 0-7T-13-25z')+ci('#fff',-7.5,-50,8)+ci('#fff',7.5,-50,8)+pt('#ff6b3d','M-6.500-49h13L0-35z')+pt('#ffd36b','M-6.500-49h13l-1.700 3.600h-9.600z')+eyes(9,-52)+ci('#ffb3c6',-12,-46,2)+ci('#ffb3c6',12,-46,2)+pt('#241020','M-18-38q-11 13-5 27 8-7 8-20zM18-38q11 13 5 27-8-7-8-20z'),
+sheep:()=>pt('#5a2740','M-12-8h5V2h-5zM6-8h5V2H6z')+[[-15,-19,11],[0,-26,13],[14,-21,11],[-6,-13,11],[8,-12,10]].map(([x,y,r])=>ci('#f0b9c9',x,y,r+1.6)).join('')+[[-15,-19,11],[0,-26,13],[14,-21,11],[-6,-13,11],[8,-12,10]].map(([x,y,r])=>ci('#fff',x,y,r)).join('')+'<ellipse cx="22" cy="-24" rx="8.500" ry="10" fill="#5a2740"/><ellipse cx="14" cy="-31" rx="5" ry="2.600" fill="#5a2740" transform="rotate(-24 14 -31)"/>'+ci('#fff',20,-26,2)+ci('#fff',26,-26,2)+ci('#3b1230',20.4,-25.8,1)+ci('#3b1230',26.400,-25.8,1)+ci('#ff9cb4',18,-20,1.8),
+corgi:()=>pt('#e8934c','M-19 0Q-21-28 0-30 21-28 19 0z')+pt('#fff','M-11 0Q-12-22 0-24 12-22 11 0z')+pt('#fff','M-19 0q0-7 8-7t7 7zM5 0q0-7 7-7t7 7z')+pt('#e8934c','M-19-44l-3-26 20 13zM19-44l3-26-20 13z')+pt('#ffb3c6','M-16-50l-2-13 10 7zM16-50l2-13-10 7z')+'<ellipse cx="0" cy="-42" rx="21" ry="18" fill="#e8934c"/>'+pt('#fff','M-3.500-60h7q0 10 7.500 16 5 8-2 13-9 6-18 0-7-5-2-13 7.500-6 7.500-16z')+eyes(10,-44,2.4)+pt('#3b1230','M-4-40h8l-4 5z')+pt('#ff7f9f','M-3-33.500h6v5q-3 4-6 0z')+pt('#c9154f','M-17-27q17 9 34 0v6q-17 9-34 0z')+ci('#ffd36b',0,-19.5,3.4),
+mac:()=>[['#ffb3c6',0,0],['#c9a7e0',0,-22],['#ff7f9f',0,-44]].map(([c,x,y])=>`<g transform="translate(${x} ${y})">${pt(c,'M-19-12q0-11 19-11t19 11zM-19-6h38q0 6-19 6t-19-6z')}${pt('#fff3e4','M-20-12h40v6h-40z')}</g>`).join(''),
+cro:()=>pt('#e59a4f','M-30 0Q-32-24 0-26 32-24 30 0q-3 5-9 0-9-9-21-9T-21 0q-6 5-9 0z')+'<path stroke="#b9682c" stroke-width="2.400" stroke-linecap="round" fill="none" d="M-9-25l3 15M9-25l-3 15M-21-20l6 12M21-20l-6 12"/>',
+boat:()=>pt('#fff','M2-8V-50q22 18 24 42zM-3-10V-42q-16 16-18 32z')+pt('#ffb3c6','M2-20h22l2 12H2z')+pt('#c9154f','M-30-6h60l-9 15h-42z'),
+whale:()=>pt('#a0446f','M-36 0q0-30 34-30 26 0 34 18l9-15q-8-6-6-16 9 1 12 8 5-6 14-4-2 12-13 14Q44 0 22 4h-46q-12 0-12-4z')+pt('#fff','M-35 0h52q-6 4-20 4h-21q-10 0-11-4z')+ci('#fff',-21,-10,2.600)+ci('#3b1230',-21,-10,1.500)+'<path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M-10-34v-9q-1-7-9-7M-10-43q1-7 9-7"/>',
+cloud:()=>'<g opacity=".92">'+pt('#fff','M-38 0q-3-15 13-16 4-17 21-13 9-13 23-5 11 5 9 17 13 1 11 17z')+'</g>',
+balloon:()=>pt('#f4688f','M0-92c26 0 36 18 36 34C36-38 16-24 7-12H-7C-16-24-36-38-36-58c0-16 10-34 36-34z')+pt('#fff3e4','M0-92c9 0 13 18 13 34C13-38 6-24 3-12h-6c-3-12-10-26-10-46 0-16 4-34 13-34z')+pt('#8d4b5b','M-8 0h16v11H-8z')+'<path stroke="#8d4b5b" stroke-width="1.600" d="M-6-12L-7 0M6-12L7 0"/>',
+comp:()=>ci('#c9154f',0,0,37)+ci('#fff8ef',0,0,33)+pt('#ffb3c6','M0-24L7-7 24 0 7 7 0 24-7 7-24 0-7-7z')+pt('#c9154f','M0-24L6 0H0zM0 24L-6 0H0z')+pt('#8d1c48','M0-24L-6 0H0zM0 24L6 0H0z')+ci('#fff',0,0,2.600),
+plane:()=>'<g transform="translate(-118 -128)">'+pt('#a53a62','M118 122L88 84h16l46 38z')+'<path fill="#fff" stroke="#f0b9c9" stroke-width="2.500" d="M52 118L34 78h19l28 34h67q30 2 38 16-8 13-38 13H72q-28 0-28-13 0-7 8-10z"/>'+pt('#d6336c','M112 134l-40 46h19l58-46z')+pt('#d6336c','M52 118L34 78h19l28 34z')+ci('#8d1c48',104,122,3)+ci('#8d1c48',118,122,3)+ci('#8d1c48',132,122,3)+ci('#8d1c48',146,122,3)+'</g>',
+star:()=>pt('#ffc14d','M-66-17h96q30 1 40 17h-136z')+pt('#fff','M-66 0h136q-2 8-14 8H-66z')+pt('#4a1027','M34-12h9q12 2 18 9H34zM-60-12h12v8h-12zM-42-12h12v8h-12zM-24-12h12v8h-12zM-6-12H6v8H-6zM12-12h12v8H12z')+pt('#8d1c48','M-70 10h134v3H-70z'),
+case:()=>'<path fill="none" stroke="#6f1237" stroke-width="4" d="M-9-44v-9q0-4 4-4H5q4 0 4 4v9"/>'+pt('#e0427a','M-24-44h48q5 0 5 5v32q0 5-5 5h-48q-5 0-5-5v-32q0-5 5-5z')+pt('#b81e52','M-17-44h5v42h-5zM12-44h5v42h-5z')+ci('#ffd36b',0,-26,6)+ci('#4a1027',-17,0,4)+ci('#4a1027',17,0,4),
+wv:()=>'<path fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" d="M-24 0q6-7 12 0t12 0 12 0 12 0"/>'};
+const cat=p=>{const n=p.length;let d=`M${p[0]}`;for(let i=0;i<n;i++){const a=p[(i+n-1)%n],b=p[i],c=p[(i+1)%n],e=p[(i+2)%n];d+=`C${[b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6,c[0]-(e[0]-b[0])/6,c[1]-(e[1]-b[1])/6,c[0],c[1]].map(v=>v.toFixed(1))}`}return d+'Z'};
+const blob=(x,y,w,h,k,g)=>{const p=[],nx=Math.max(3,Math.round(w/g)),ny=Math.max(2,Math.round(h/g));let q=k;const r=()=>{q=(q*16807)%2147483647;return (q/2147483647-.5)*g*.34};
+for(let i=1;i<nx;i++)p.push([x+w*i/nx,y+r()]);p.push([x+w-g*.22,y+g*.2]);for(let i=1;i<ny;i++)p.push([x+w+r(),y+h*i/ny]);p.push([x+w-g*.22,y+h-g*.2]);for(let i=nx-1;i>0;i--)p.push([x+w*i/nx,y+h+r()]);p.push([x+g*.22,y+h-g*.2]);for(let i=ny-1;i>0;i--)p.push([x+r(),y+h*i/ny]);p.push([x+g*.22,y+g*.2]);return cat(p)};
+const seg=(a,b,m)=>{if(Math.abs(a[1]-b[1])<m*.7){const d=(b[0]-a[0])/3,w=m*.2;return `M${a}C${a[0]+d},${a[1]+w} ${b[0]-d},${b[1]-w} ${b}`}const o=a[2]||1;return `M${a[0]},${a[1]}C${a[0]+o*m},${a[1]+m*.25} ${b[0]+o*m},${b[1]-m*.25} ${b[0]},${b[1]}`};
+const LEG=i=>i<5?0:i<10?1:i<12?2:i<17?3:4,LC=['p','i','p','u','p'],RC=['#f0628a','#8f4fa8','#f0628a','#cf2f52','#f0628a'];
+const tour=(id,L)=>{const S=L.pts,R=L.r,u=R/52;
+const line=(a,b,c)=>{const mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;return `M${a[0]},${a[1]}Q${c?c[0]:mx},${c?c[1]:my} ${b[0]},${b[1]}`};
+let road='',dash='';for(let i=0;i<17;i++){if(LEG(i)===LEG(i+1)){const d=seg(S[i],S[i+1],L.turn);road+=`<path d="${d}" stroke="#fff" stroke-width="${30*u}"/><path d="${d}" stroke="${RC[LEG(i)]}" stroke-width="${22*u}"/><path d="${d}" stroke="#fff" stroke-width="${2.8*u}" stroke-dasharray="${11*u} ${10*u}"/>`}}
+L.hops.forEach(([a,b,c])=>{dash+=`<path d="${line(a,b,c)}"/>`});
+const stop=(m,i)=>{const [x,y]=S[i],n=m[2].split('|'),f=L.fs,lh=f*1.28,pw=Math.max(...n.map(t=>t.length))*f+f*1.5,ph=n.length*lh+f*.7,py=y+R+4*u,br=L.br;
+return `<a href="#feb-${m[0]}" class="${LC[LEG(i)]}" aria-label="2 月 ${m[0]} 日，${n.join('、')}"><circle class="ring" cx="${x}" cy="${y}" r="${R+7*u}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${R+3*u}" fill="${RC[LEG(i)]}"/><svg x="${x-R}" y="${y-R}" width="${2*R}" height="${2*R}" viewBox="24 44 192 192"><g clip-path="url(#${id})"><circle cx="120" cy="140" r="96" fill="var(--sky)"/><circle cx="120" cy="136" r="74" fill="var(--s)"/>${V[m[0]]}</g></svg>
+<rect x="${x-pw/2}" y="${py}" width="${pw}" height="${ph}" rx="${f*.75}" fill="#fff" stroke="${RC[LEG(i)]}" stroke-width="${1.6*u+.4}"/>${n.map((t,j)=>`<text x="${x}" y="${py+f*1.18+j*lh}" font-size="${f}" text-anchor="middle" class="mt">${t}</text>`).join('')}
+<circle cx="${x-R*.86}" cy="${y-R*.72}" r="${br}" fill="${RC[LEG(i)]}" stroke="#fff" stroke-width="${3*u}"/><text x="${x-R*.86}" y="${y-R*.72+br*.12}" font-size="${br*.78}" text-anchor="middle" class="md">2/${m[0]}</text><text x="${x-R*.86}" y="${y-R*.72+br*.68}" font-size="${br*.5}" text-anchor="middle" class="mw">週${m[1]}</text>
+<circle cx="${x+R*.88}" cy="${y+R*.62}" r="${br*.82}" fill="#fff" stroke="${RC[LEG(i)]}" stroke-width="${2*u}"/><svg x="${x+R*.88-br*.56}" y="${y+R*.62-br*.56}" width="${br*1.12}" height="${br*1.12}" viewBox="0 0 32 32" class="${LC[LEG(i)]}">${ic(m[3]).replace(/^<svg[^>]*>|<\/svg>$/g,'').replace(/^/,'<g class="ic" style="--m:var(--ac)">')}</g></svg></a>`};
+const sign=([x,y,t,s,c])=>{const f=L.sf,w=Math.max(t.length*f,s.length*f*.62)+f*1.5,h=f*2.55;return `<g><path d="M${x-w*.32},${y+h-2}v${f*.9}M${x+w*.32},${y+h-2}v${f*.9}" stroke="#8d4b5b" stroke-width="${f*.28}" stroke-linecap="round"/><rect x="${x-w/2}" y="${y}" width="${w}" height="${h}" rx="${f*.5}" fill="${c}" stroke="#fff" stroke-width="${f*.18}"/><text x="${x}" y="${y+f*1.17}" font-size="${f}" text-anchor="middle" class="ms">${t}</text><text x="${x}" y="${y+f*2.1}" font-size="${f*.74}" text-anchor="middle" class="mw">${s}</text></g>`};
+const flag=([x,y,t,a,b])=>{const f=L.sf*1.02,w=Math.max(a.length*f*.62,f*5.6)+f;return `<g><rect x="${x-w/2}" y="${y}" width="${w}" height="${f*3.7}" rx="${f*.7}" fill="#fff" stroke="#c9154f" stroke-width="${f*.16}"/><rect x="${x-w/2}" y="${y}" width="${w}" height="${f*1.45}" rx="${f*.7}" fill="#c9154f"/><text x="${x}" y="${y+f*1.06}" font-size="${f*.92}" text-anchor="middle" class="md">${t}</text><text x="${x}" y="${y+f*2.38}" font-size="${f*.8}" text-anchor="middle" class="mt">${a}</text><text x="${x}" y="${y+f*3.32}" font-size="${f*.74}" text-anchor="middle" class="mt">${b}</text></g>`};
+return `<svg class="${id}" viewBox="0 0 ${L.w} ${L.h}" role="group" aria-label="旅程地圖，從 2 月 2 日巴黎開始，經過冰島和倫敦，2 月 19 日從巴黎飛回台北"><defs><clipPath id="${id}"><circle cx="120" cy="140" r="96"/></clipPath></defs>
+<rect width="${L.w}" height="${L.h}" fill="#ffd3df"/>${L.wv.map(([x,y])=>at(x,y,u,DE.wv())).join('')}
+${L.land.map(([c,e,...b])=>{const d=blob(...b);return `<path d="${d}" fill="${e}" transform="translate(0 ${9*u})"/><path d="${d}" fill="${c}" stroke="#fff" stroke-width="${6*u}"/>`}).join('')}
+${L.pat.map(([c,x,y,a,b])=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${c}"/>`).join('')}${L.aur?`<g fill="none" stroke-linecap="round" opacity=".55">${L.aur.map(([d,c,w])=>`<path d="${d}" stroke="${c}" stroke-width="${w}"/>`).join('')}</g>`:''}
+${L.back.map(([k,x,y,s,o])=>at(x,y,s*u,DE[k](o))).join('')}
+<g fill="none" stroke-linecap="round">${road}<g stroke="#b81e52" stroke-width="${4*u}" stroke-dasharray="${1*u} ${11*u}">${dash}</g></g>
+${L.front.map(([k,x,y,s,o,r])=>`<g transform="translate(${x} ${y}) rotate(${r||0}) scale(${s*u})">${DE[k](o)}</g>`).join('')}
+${L.sign.map(sign).join('')}${L.flag.map(flag).join('')}${MP.map(stop).join('')}</svg>`};
+const FR='#fff4e2',FE='#f2c49b',IS='#f1e8fa',IE='#c3a6dc',EN='#e9f3dc',EE='#b2cf9d',X=[128,364,600,836,1072];
+const DESK={w:1200,h:1210,r:56,fs:20,br:27,sf:22,turn:120,
+pts:[[X[0],250],[X[1],268],[X[2],244],[X[3],268],[X[4],250],[X[4],530],[X[3],548],[X[2],524],[X[1],548],[X[0],530],[X[0],820],[X[1],836],[640,820],[856,838],[X[4],820,1],[X[4],1066],[836,1080],[X[1],1066]],
+hops:[[[128,70],[128,190],[70,130]],[[X[4],330],[X[4],470],[1160,400]],[[X[0],612],[X[0],760],[40,690]],[[430,836],[580,822],[505,800]],[[770,1080],[432,1070],[600,1130]],[[300,1068],[215,1068],[258,1040]]],
+land:[[FR,FE,24,138,1152,268,7,110],[IS,IE,24,436,1152,254,31,110],[FR,FE,24,728,462,450,11,110],[EN,EE,556,728,620,450,23,110]],
+pat:[['#fbe3c4',250,340,90,22],['#fbe3c4',720,350,110,22],['#fbe3c4',960,190,80,16],['#e4d3f3',250,470,90,18],['#e4d3f3',720,640,100,18],['#d4e8c2',760,930,110,22],['#d4e8c2',1000,1130,100,20],['#fbe3c4',250,930,90,20]],
+aur:[['M300 470q80-34 160-6t170-10 190 0','#8fdcc0',22],['M380 458q100-26 190 2t200-10','#f3a5d6',14]],
+back:[['eiffel',246,256,.4],['tree',498,226,.72],['bush',520,350,.9],['mill',716,240,.72],['tree',950,232,.85],['bush',985,336,.9],['pine',446,346,.7],['pine',914,350,.75],['mac',250,372,.6],['cro',482,362,.75],
+['mount',954,528,.52],['mount',482,530,.6],['geyser',716,528,.72],['house',246,528,.72],['pine',905,634,.62,1],['pine',420,640,.62,1],['pine',1000,664,.6,1],
+['tree',246,800,.8],['bush',246,936,.9],['ben',958,818,.34],['tree',748,812,.74],['pine',990,930,.7],['bush',740,946,.9],['house',952,1062,.8],['pine',905,1140,.72],['pine',1160,960,.6],['tree',720,1030,.7]],
+front:[['plane',150,96,.46,0,12],['cloud',330,84,.9],['cloud',900,96,.8],['balloon',640,112,.62],['plane',1116,398,.42,0,160],['cloud',800,418,.6],['plane',72,686,.42,0,20],['whale',424,716,.6],['star',505,806,.62],['star',600,1100,.62,0,0],['boat',510,985,.85],['wv',505,1030,.8],['puffin',606,672,.62],['puffin',636,676,.5],['sheep',298,672,.7],['bus',750,1068,.72],['corgi',958,950,.76],['berg',470,668,.4],['mac',470,1160,.7],],
+sign:[[452,120,'巴黎自由行','2/2 到 2/6','#d6336c'],[718,396,'冰島團','2/7 到 2/11','#8f4fa8'],[242,702,'跟團回巴黎','2/12 到 2/13','#d6336c'],[748,692,'倫敦和劍橋','2/14 到 2/18','#b81e3e']],
+flag:[[128,14,'START','2/1 台北','23:05 起飛'],[128,1026,'GOAL','2/20 台北','07:20 抵達']],
+wv:[[430,60],[740,60],[1080,70],[250,430],[960,700],[520,1080],[520,770],[620,1196],[1130,1196]]};
+const Y=[190,372,590,772,990,1172,1354,1560],A=[72,200,328];
+const MOB={w:400,h:1680,r:39,fs:16.5,br:19.5,sf:16,turn:62,
+pts:[[A[0],Y[0]],[A[1],Y[0]+10],[A[2],Y[0],1],[A[2],Y[1]],[A[1],Y[1]+8],[A[0],Y[2]],[A[1],Y[2]+10],[A[2],Y[2],1],[A[2],Y[3]],[A[1],Y[3]+8],[A[0],Y[4]],[A[1],Y[4]+8],[A[2],Y[5]],[A[1],Y[5]+8],[A[0],Y[5],-1],[A[0],Y[6]],[A[1],Y[6]+8],[A[2]-60,Y[7]]],
+hops:[[[72,92],[72,146],[40,118]],[[160,410],[80,540],[60,440]],[[160,812],[80,940],[60,850]],[[250,1000],[330,1120],[350,1010]],[[210,1430],[262,1512],[180,1490]],[[225,1562],[130,1562],[176,1540]]],
+land:[[FR,FE,10,118,380,362,7,74],[IS,IE,10,520,380,360,31,74],[FR,FE,10,922,262,164,11,70],[EN,EE,10,1112,380,344,23,74],[FR,FE,150,1500,240,156,5,70]],
+pat:[['#fbe3c4',90,450,50,12],['#e4d3f3',300,560,60,10],['#d4e8c2',300,1310,60,14]],
+aur:[['M30 546q60-26 120-4t110-8 100 0','#8fdcc0',14],['M70 560q70-18 130 2t130-8','#f3a5d6',9]],
+back:[['eiffel',58,446,.42],['tree',112,450,.7],['bush',264,446,.7],['mount',72,834,.5],['pine',26,858,.55,1],['pine',118,860,.55,1],['ben',318,1404,.36],['pine',374,1420,.7],['bush',262,1290,.7],['tree',366,1560,.8]],
+front:[['cloud',210,54,.8],['cloud',330,86,.7],['balloon',368,84,.55],['plane',72,480,.42,0,150],['plane',72,884,.42,0,20],['puffin',100,872,.62],['star',342,1050,.55,0,38],['boat',330,960,.8],['whale',330,508,.55],['corgi',356,1436,.72],['star',200,1484,.5,0,20],['boat',60,1500,.7],['mac',368,1630,.55],['sheep',30,872,.6]],
+sign:[[200,100,'巴黎自由行','2/2 到 2/6','#d6336c'],[200,502,'冰島團','2/7 到 2/11','#8f4fa8'],[136,900,'跟團回巴黎','2/12 到 2/13','#d6336c'],[170,1092,'倫敦和劍橋','2/14 到 2/18','#b81e3e']],
+flag:[[72,14,'START','2/1 台北','23:05 起飛'],[74,1530,'GOAL','2/20 台北','07:20 抵達']],
+wv:[[270,40],[150,70],[330,900],[60,1476],[330,1484],[120,1666],[300,1072]]};
 const $=i=>document.getElementById(i),map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const leg=d=>{const n=+d.id.slice(4);return n>6&&n<12?'i':n>13&&n<19?'u':'p'};
 const P=(c,d)=>`<path class="${c}" d="${d}"/>`,C=(c,x,y,r)=>`<circle class="${c}" cx="${x}" cy="${y}" r="${r}"/>`,G=P('c','M0 232h240v30H0z');
@@ -740,19 +945,28 @@ town=(d,m)=>({'feb-4':m==='午餐'?'Rouen':'Paris','feb-5':m==='午餐'?'Le Mont
 place=(r,d,m)=>[r[0],r[1].split('，')[0].replace('瑪黑區','Le Marais').replace(/\s*\d*\s*[\u3400-\u9fff].*$/,'').trim(),town(d,m)].filter(Boolean).join(' ');
 const rec=t=>{const own=t[0]==='~';if(!t.includes('|'))return `<p class="rec">${t}</p>`;return `<div class="rec"><b>${ic(own?'fork':'heart')}${own?'可以點':'網路推薦點'}</b><ul>${t.replace('~','').split('、').map(x=>{const [z,o]=x.split('|');return `<li>${z}${o?` <small translate="no">${o}</small>`:''}</li>`}).join('')}</ul></div>`};
 const food=(r,d,m,k)=>`<article class="r${r[8]?' top':''}">${r[8]?'<span class="pick">首選</span>':''}<div class="hn"><div class="dish">${ic(k)}</div><div><h4>${r[0]}</h4>${r[1]?`<p class="ad">${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${/^\d/.test(r[2])?ic('star'):''}${r[2]}</b><small>${r[3]}</small></div>`:''}</div>${rec(r[4])}<p class="k g"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`;
-$('nav').innerHTML='<a class="p" href="#todo">訂票<small>清單</small></a>'+D.map(d=>`<a class="${leg(d)}" href="#${d.id}">${d.n}<small>${d.w.slice(1,3).replace('期','週')}</small></a>`).join('');
-$('days').innerHTML=D.map(d=>{const n=+d.id.slice(4),t=T[n].split(' ');return `<section class="${leg(d)}" id="${d.id}"><div class="hd"><div class="in"><div class="tx"><span class="num">${d.n}</span><p class="wk">${d.w}</p><h2>${d.t}</h2></div>${pic(d)}</div></div>
+$('mapbox').innerHTML=tour('m2',DESK)+tour('m1',MOB);
+const chip=k=>`<span class="chip">${ic(k)}</span>`,day=n=>`<a class="dg" href="#feb-${n.split('/')[1]}">${n}</a>`;
+$('mside').innerHTML=`<section><h3>${ic('fork')}必吃美食</h3><ul class="eat">${EAT.map(x=>`<li>${chip(x[0])}<span>${x[1]}</span>${day(x[2])}</li>`).join('')}</ul></section><section><h3>${ic('cup')}必喝飲品</h3><ul class="eat one">${DRK.map(x=>`<li>${chip(x[0])}<span>${x[1]}</span>${day(x[2])}</li>`).join('')}</ul></section><section><h3>${ic('sun')}天氣和提醒</h3><ul class="note">${TIPS.map(x=>`<li>${ic(x[0])}<span>${x[1]}</span></li>`).join('')}</ul></section>`;
+$('flist').innerHTML=FLY.map((f,i)=>`<article class="fl ${i==1||i==2?'i':'p'}"><div class="ft"><b>${f[0]}</b><span>${f[1]}</span></div><div class="fr"><div><small>出發</small><b class="ct">${f[2]}</b><span>${f[3]}</span><b class="tm">${f[4]}</b></div>${ic('plane')}<div><small>抵達</small><b class="ct">${f[5]}</b><span>${f[6]}</span><b class="tm">${f[7]}</b></div></div><div class="fs"><p><small>航班</small><b>${f[9]}</b><span>${f[8]}</span></p><p><small>託運行李</small><span>${f[10]}</span></p><p><small>幾點到</small><span>${f[11]}</span></p><a href="#${f[12]}">看當天行程</a></div></article>`).join('');
+$('rail').innerHTML=RAIL.map(r=>`<li>${day(r[0])}${ic(r[5])}<span><b>${r[1]}</b><small>${r[4]}</small></span><b class="tm">${r[2]}<i>到</i>${r[3]}</b></li>`).join('');
+$('nav').innerHTML='<a class="p" href="#map">地圖<small>總覽</small></a><a class="p" href="#fly">航班<small>車票</small></a><a class="p" href="#todo">訂票<small>清單</small></a><a class="p" href="#pack">行李<small>打包</small></a>'+D.map(d=>`<a class="${leg(d)}" href="#${d.id}">${d.n}<small>${d.w.slice(1,3).replace('期','週')}</small></a>`).join('');
+$('days').innerHTML=D.map(d=>{const n=+d.id.slice(4),t=T[n].split(' ');return `<section class="${leg(d)}" id="${d.id}"><div class="hd"><div class="in"><div class="tx"><p class="wk"><b>DAY ${n}</b><span>${d.w}</span></p><span class="num">${d.n}</span><h2>${d.t}</h2></div>${pic(d)}</div></div>
 <div class="bd"><div class="in"><p class="lead">${d.s}</p>${d.warn?`<div class="warn">${ic('alert')}<p><b>注意：</b>${d.warn}</p></div>`:''}
-<div class="two"><ol class="tl">${d.tl.map((x,i)=>`<li class="${x[3]?'fix':''}"><time>${x[0]}</time><span class="chip">${ic(t[i])}</span><div><h4>${x[1]}</h4>${x[2]?`<p>${x[2]}</p>`:''}</div></li>`).join('')}</ol>
+<div class="two"><ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go"><span>${ic(GO[n][i-1].split(' ')[0])}${GO[n][i-1].replace(/^\S+ /,'')}</span></li>`:''}<li class="${x[3]?'fix':''}"><time>${x[0]}</time><span class="chip">${ic(t[i])}</span><div><h4>${x[1]}</h4>${LN[n][i]?`<small class="ln2" translate="no">${LN[n][i]}</small>`:''}${x[2]?`<p>${x[2]}</p>`:''}</div></li>`).join('')}${n>7&&n<12?'<li class="gn">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</li>':''}</ol>
 <div class="side">${d.inc?box('bed','餐食與住宿',li(d.inc)):''}${box(n>7&&n<12?'bus':'train','交通',li(d.tr))}${box('shop','玩法與必買',li(d.tip))}${box('umb','備案',`<p>${d.bk}</p>`)}</div></div>
+${ST[n]?`<div class="story"><h3>${ic('book')}景點小故事</h3><ol>${ST[n].map((x,i)=>`<li><span class="chip">${ic(x[3])}</span><div><h4><i class="no">${i+1}</i>${x[0]}</h4><small class="ln2" translate="no">${x[1]}</small><p>${x[2]}</p></div></li>`).join('')}</ol></div>`:''}
 ${Object.entries(d.f).map(([m,a],j)=>`<div class="meal"><h3><span class="chip">${ic(MI[m]||'cone')}</span>${m}<small>左右滑，共 ${a.length} 個選擇</small></h3><div class="food">${a.map((r,i)=>food(r,d.id,m,F[n][j].split(' ')[i])).join('')}</div></div>`).join('')}
 </div></div></section>`}).join('');
 let S={};try{S=JSON.parse(localStorage.getItem('trip-todo')||'{}')}catch(e){}
 const prog=()=>{const n=todo.filter(t=>S[t[0]]).length;$('done').textContent=`已完成 ${n} 項，共 ${todo.length} 項`;$('fill').style.width=n/todo.length*100+'%'};
 $('list').innerHTML=todo.map(t=>`<li><label for="${t[0]}"><input type="checkbox" id="${t[0]}" ${S[t[0]]?'checked':''}><span class="chip">${ic(TI[t[0]])}</span><span><b>${t[1]}</b><small>${t[2]}${t[3]?` <a href="${t[3]}">官網</a>`:''}</small></span></label></li>`).join('');prog();
 $('list').addEventListener('change',e=>{S[e.target.id]=e.target.checked;prog();try{localStorage.setItem('trip-todo',JSON.stringify(S))}catch(e){}});
+$('pwarn').insertAdjacentHTML('afterbegin',ic('alert'));
+$('plist').innerHTML=PACK.map((p,i)=>`<li><label for="pk${i}"><input type="checkbox" id="pk${i}" ${S['pk'+i]?'checked':''}>${chip(p[0])}<span><b>${p[1]}</b><small>${p[2]}</small></span></label></li>`).join('');
+$('plist').addEventListener('change',e=>{S[e.target.id]=e.target.checked;try{localStorage.setItem('trip-todo',JSON.stringify(S))}catch(e){}});
 const links=[...document.querySelectorAll('#nav a')],spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){if(e.target.tagName==='HEADER')$('nav').scrollLeft=0;for(const a of links){const on=a.hash==='#'+e.target.id;a.classList.toggle('on',on);if(on){a.setAttribute('aria-current','true');const b=$('nav');b.scrollLeft=a.offsetLeft-b.offsetLeft-b.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')}}},{rootMargin:'-90px 0px -75% 0px'});
-[document.querySelector('header'),document.querySelector('.end'),$('todo'),...document.querySelectorAll('#days>section')].forEach(x=>spy.observe(x));
+[document.querySelector('header'),document.querySelector('.end'),$('map'),$('fly'),$('todo'),$('pack'),...document.querySelectorAll('#days>section')].forEach(x=>spy.observe(x));
 document.querySelectorAll('.cost').forEach((u,i)=>[...u.children].forEach((e,j)=>e.firstElementChild.insertAdjacentHTML('afterbegin',ic(CI[i].split(' ')[j]))));
 document.querySelectorAll('.q').forEach((u,i)=>[...u.children].forEach((e,j)=>{e.className='ik';e.insertAdjacentHTML('afterbegin',`<span class="chip">${ic(QI[i].split(' ')[j])}</span>`)}));
 document.querySelectorAll('[data-i]').forEach(e=>e.insertAdjacentHTML('afterbegin',ic(e.dataset.i)));
