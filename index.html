@@ -94,6 +94,9 @@ nav a.on{background:var(--ac);color:#fff}nav a.on small{color:#fff}
 .dish{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:var(--tint)}.dish .ic{width:42px;height:42px}.r.top .dish{background:#fff;--d:var(--tint)}
 .sc{text-align:right;line-height:1.2;white-space:nowrap}.sc b{font-size:25px;color:var(--ac);display:flex;gap:5px;align-items:center;justify-content:flex-end}.sc .ic{width:18px;height:18px;--m:#ffb42e}.sc small{display:block;font-size:13px;color:var(--soft);white-space:normal;max-width:96px;margin-left:auto}
 .ad{color:var(--soft);font-size:14px;line-height:1.45;margin:2px 0 0}
+.rec{background:var(--tint);border-radius:16px;padding:12px 14px;margin:12px 0 5px;font-size:16px;line-height:1.5}.r.top .rec{background:#fff}
+.rec b{display:flex;gap:6px;align-items:center;color:var(--ac);font-size:14px;margin-bottom:4px}.rec b .ic{width:18px;height:18px}
+.rec ul{list-style:none;margin:0;padding:0}.rec li{padding:5px 0;font-weight:500}.rec li+li{border-top:1px solid var(--line)}.rec small{display:inline-block;font-size:14px;font-weight:400;color:var(--soft);overflow-wrap:anywhere}
 .k{display:grid;grid-template-columns:26px minmax(0,1fr);gap:9px;font-size:15px;line-height:1.6;margin-top:7px}
 .k b{width:26px;height:26px;border-radius:50%;background:var(--ac);color:#fff;font-size:13px;line-height:26px;text-align:center}
 .k.g b{background:#ffd9e3;color:var(--ink)}.r.top .k.g b{background:#fff}
@@ -103,6 +106,7 @@ nav a.on{background:var(--ac);color:#fff}nav a.on small{color:#fff}
 .ln .ic{width:20px;height:20px;--d:var(--tint)}.r.top .ln .ic{--d:#fff}
 .ln a:hover{text-decoration:underline}
 @media(max-width:700px){.meal h3 small{display:inline}
+.hn{grid-template-columns:50px minmax(min-content,1fr) auto;gap:0 10px}.dish{width:50px;height:50px}.dish .ic{width:36px;height:36px}.sc small{max-width:68px}
 .food{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(82%,320px);overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(-1*max(5vw,16px));padding:16px max(5vw,16px) 8px;scroll-padding-left:max(5vw,16px);scrollbar-width:none}
 .food::-webkit-scrollbar{display:none}.r{scroll-snap-align:start}
 .tl li{grid-template-columns:54px 40px minmax(0,1fr);gap:0 10px}.tl .chip{width:40px;height:40px}.tl time{font-size:15px;padding-top:9px}.tl li:not(:last-child)::after{left:82px}}
@@ -195,7 +199,7 @@ summary{cursor:pointer;font-size:18px;font-weight:700;min-height:44px;padding:8p
 <p style="margin-top:14px">沒標「固定班次」的時間都是我的建議。餐廳評分是 2026 年各網站的快照，會變動。冬季營業日和價格請訂位時再確認。</p>
 </section></div></div>
 
-<div class="band"><div class="in"><h2 class="h" data-i="book">資料來源</h2><p style="margin:14px 0 6px">餐廳卡上的評分多數來自 Tripadvisor。「評論和照片」會用瀏覽器開 Google，不用下載 App，分數會跟卡片上的不同。營業時間是 Tripadvisor 登記的，去之前再確認一次。</p><details><summary>展開全部來源</summary><ul class="src" id="src"></ul></details></div></div>
+<div class="band"><div class="in"><h2 class="h" data-i="book">資料來源</h2><p style="margin:14px 0 6px">餐廳卡上的評分多數來自 Tripadvisor。「網路推薦點」是整理網路評論、美食網站和旅遊文章常提到的菜，附上原文方便點餐。有些文章是幾年前的，菜單可能換過。標「可以點」的，是沒查到有人特別推薦。營業時間是 Tripadvisor 登記的，去之前再確認一次。</p><details><summary>展開全部來源</summary><ul class="src" id="src"></ul></details></div></div>
 
 <script>{
 const TA='https://www.tripadvisor.com/Restaurant_Review-';
@@ -238,15 +242,15 @@ tr:['巴黎前五晚住 3 區。最近的是 3 號線 Temple 站，走約 2 分�
 tip:['聖母院傍晚去，能看到白天和點燈後兩種樣子。','聖母院沒有付費快速票。有人賣就是假的或轉賣免費票。','晚餐 19:00 一開店就吃，晚上早睡調時差。'],
 bk:'下雨或太累：只留午餐和聖母院，拉丁區改到 2/6。',
 f:{'早餐':[
-['46 & 3rd','46 Rue de Turbigo','4.6','約 290 則','酪梨吐司加半熟蛋、鬆餅','現做、份量足，週二 09:00 開','店小，早午餐套餐不便宜',TA+'g187147-d15037745-Reviews-46_3RD_Paris-Paris_Ile_de_France.html',1],
-['Kitchen','74 Rue des Gravilliers','4.3','約 240 則','酪梨吐司加煎蛋、鬆餅、自製蛋糕','出餐快，咖啡評價好，週二 08:00 開','人多，氣氛分數 3.9',TA+'g187147-d3436528-Reviews-Kitchen-Paris_Ile_de_France.html'],
-['Le Peloton Café','17 Rue du Pont Louis-Philippe','4.4','約 220 則','咖啡、可頌、番茄山羊起司可頌','咖啡評價最好，店員親切','離住宿較遠，適合先走去瑪黑區再喝',TA+'g187147-d9464720-Reviews-Le_Peloton_Cafe-Paris_Ile_de_France.html']],
-'午餐':[['Le Reflet','11 Rue de Braque','4.8','約 230 則','每日魚料理、羊肉、韭蔥義大利餃','週二中午 12:00 到 15:00 有開，服務分數 4.9','評論數不多，先訂位比較穩',TA+'g187147-d19122276-Reviews-Le_Reflet-Paris_Ile_de_France.html',1],
-['Breizh Café','瑪黑區','4.0','1,756 則','蕎麥鹹可麗餅配蘋果氣泡酒','食材好，酒單選擇多','偏貴，服務不穩',TA+'g187147-d968731-Reviews-Breizh_Cafe_Le_Marais-Paris_Ile_de_France.html'],
-['L\u0027As du Fallafel','瑪黑區','4.2','5,000 多則','炸鷹嘴豆餅口袋餅','便宜、快速','人氣高，避開正午',TA+'g187147-d718129-Reviews-L_As_du_Fallafel-Paris_Ile_de_France.html']],
-'晚餐':[['Sourire Galande','27 Rue Galande','4.6','約 1,040 則','康堤起司可樂餅、起司拼盤、巧克力慕斯','小盤分享，兩人剛好','店小，要訂位',TA+'g187147-d8029808-Reviews-SOURIRE_GALANDE_tapas_francaises-Paris_Ile_de_France.html',1],
-['La Petite Bouclerie','33 Rue de la Harpe','4.8','Google 約 9,870 則','Italienne 或 Casino 鹹可麗餅、洋蔥湯','價格親民，出餐快','店小且擠，沒查到營業時間，先打電話問','https://www.yelp.com/biz/la-petite-bouclerie-paris'],
-['Maison Cluny','拉丁區，克魯尼博物館旁','4.8','664 則','栗子湯、義大利麵、巧克力慕斯','服務溫暖','有人覺得調味淡、等餐久',TA+'g187147-d24142615-Reviews-Maison_Cluny-Paris_Ile_de_France.html']]}},
+['46 & 3rd','46 Rue de Turbigo','4.6','約 290 則','鬆餅佐鹹焦糖|Pancakes、班尼迪克蛋|Œufs bénédicte、酪梨吐司|Avocado toast','現做、份量足，週二 09:00 開','店小，早午餐套餐不便宜',TA+'g187147-d15037745-Reviews-46_3RD_Paris-Paris_Ile_de_France.html',1],
+['Kitchen','74 Rue des Gravilliers','4.3','約 240 則','鬆餅|Pancakes、香蕉蛋糕|Banana bread、酪梨吐司|Avocado toast','出餐快，咖啡評價好，週二 08:00 開','人多，氣氛分數 3.9',TA+'g187147-d3436528-Reviews-Kitchen-Paris_Ile_de_France.html'],
+['Le Peloton Café','17 Rue du Pont Louis-Philippe','4.4','約 220 則','白咖啡|Flat white、番茄山羊起司可頌|Croissant tomate chèvre、火腿蛋起司格子鬆餅|Waffle','咖啡評價最好，店員親切','離住宿較遠，適合先走去瑪黑區再喝',TA+'g187147-d9464720-Reviews-Le_Peloton_Cafe-Paris_Ile_de_France.html']],
+'午餐':[['Le Reflet','11 Rue de Braque','4.8','約 230 則','韭蔥義大利餃佐起司醬|Ravioles de poireaux、羊肉料理|Agneau、每日魚料理|Poisson du jour','週二中午 12:00 到 15:00 有開，服務分數 4.9','評論數不多，先訂位比較穩',TA+'g187147-d19122276-Reviews-Le_Reflet-Paris_Ile_de_France.html',1],
+['Breizh Café','瑪黑區','4.0','1,756 則','火腿起司蛋可麗餅|Galette complète、鹹奶油焦糖可麗餅|Caramel beurre salé、蘋果氣泡酒|Cidre','食材好，酒單選擇多','偏貴，服務不穩',TA+'g187147-d968731-Reviews-Breizh_Cafe_Le_Marais-Paris_Ile_de_France.html'],
+['L\u0027As du Fallafel','瑪黑區','4.2','5,000 多則','炸鷹嘴豆餅口袋餅|Fallafel、炸雞排三明治|Schnitzel、鷹嘴豆泥|Houmous','便宜、快速','人氣高，避開正午',TA+'g187147-d718129-Reviews-L_As_du_Fallafel-Paris_Ile_de_France.html']],
+'晚餐':[['Sourire Galande','27 Rue Galande','4.6','約 1,040 則','起司可樂餅|Croquettes de fromage、牛肋|Beef ribs、朝鮮薊山羊起司千層麵|Lasagnes artichaut chèvre','小盤分享，兩人剛好','店小，要訂位',TA+'g187147-d8029808-Reviews-SOURIRE_GALANDE_tapas_francaises-Paris_Ile_de_France.html',1],
+['La Petite Bouclerie','33 Rue de la Harpe','4.8','Google 約 9,870 則','義式鹹可麗餅|Galette Italienne、Casino 鹹可麗餅|Galette Casino、洋蔥湯|Soupe à l\u0027oignon','價格親民，出餐快','店小且擠，沒查到營業時間，先打電話問','https://www.yelp.com/biz/la-petite-bouclerie-paris'],
+['Maison Cluny','拉丁區，克魯尼博物館旁','4.8','664 則','栗子湯|Soupe de châtaignes、雞肝醬|Foies de volaille、巧克力慕斯|Mousse au chocolat','服務溫暖','有人覺得調味淡、等餐久',TA+'g187147-d24142615-Reviews-Maison_Cluny-Paris_Ile_de_France.html']]}},
 
 {id:'feb-3',n:'2/3',w:'星期三',t:'聖禮拜堂、歌劇院、羅浮宮夜間',s:'羅浮宮週三開到 21:00，所以白天先走戶外，天黑後再進館。',
 tl:[['約 07:50','出門吃早餐','首選從住宿走約 8 分鐘，07:30 開。吃完 08:35 前上車。'],
@@ -261,15 +265,15 @@ tr:['4 號線 Strasbourg–Saint-Denis 到 Cité，7 號線 Châtelet 到 Opéra
 tip:['羅浮宮路線：勝利女神、義大利繪畫、711 室蒙娜麗莎，再到米洛的維納斯。','羅浮宮出館後不能再進，先吃點東西再入場。','聖禮拜堂直接上二樓看彩繪玻璃，早上人較少。','歌劇院觀眾席可能因排練關閉，買票也不保證看得到。'],
 bk:'歌劇院 2/3 不開放：改 2/6 約 14:30 去，再到聖日耳曼。下雨：跳過花園，提早到 15:00 進羅浮宮（訂票時就選好時段）。',
 f:{'早餐':[
-['BO&MIE Saint-Martin','359 Rue Saint-Martin','4.7','約 120 則','可頌、卡布奇諾，麵包種類很多','07:30 開，走到 4 號線約 2 分鐘，直達聖禮拜堂','評論數不多',TA+'g187147-d19450078-Reviews-BO_MIE_Saint_Martin-Paris_Ile_de_France.html',1],
-['La Favorite Turbigo','75 Rue de Turbigo','4.3','約 380 則','早午餐，評論說份量很足','離住宿最近，走約 2 分鐘，服務評價好','08:00 才開，要吃快一點；評價有落差',TA+'g187147-d5954432-Reviews-La_Favorite_Turbigo-Paris_Ile_de_France.html'],
-['Boulangerie du Sentier','47 Rue du Caire','第 1 名','2026 大巴黎奶油可頌賽','奶油可頌','今年得獎店，07:00 開','走約 15 分鐘；Tripadvisor 只有 5 則評論','https://www.paristourism.org/best-croissants-paris/']],
-'午餐':[['Bistro Volnay','8 Rue Volney','4.3','546 則','午間三道式套餐','餐點和酒單都受好評','價位偏高',TA+'g187147-d2164367-Reviews-Bistro_Volnay-Paris_Ile_de_France.html',1],
-['Le Mesturet','77 Rue de Richelieu','4.2','1,925 則','當日特餐','這一區很划算，份量足','吵，品質時好時壞',TA+'g187147-d719159-Reviews-Le_Mesturet-Paris_Ile_de_France.html'],
-['Le Petit Vendôme','Rue des Capucines','4.1','610 則','火腿奶油康塔爾起司三明治，約 €9','快速又道地','中午很擠，座位留給點正餐的人',TA+'g187147-d1146488-Reviews-Le_Petit_Vendome-Paris_Ile_de_France.html']],
-'晚餐':[['Bistrot Victoires','勝利廣場旁','4.3','1,845 則','油封鴨、洋蔥湯、烤布蕾','經典菜色齊全','桌距近，忙時出餐慢',TA+'g187147-d1095940-Reviews-Bistrot_Victoires-Paris_Ile_de_France.html',1],
-['Kodawari Ramen Tsukiji','12 Rue de Richelieu','4.1','約 490 則','鯛魚清湯拉麵','走路就到，開到 23:00','要排隊，有人嫌鹹',TA+'g187147-d17522807-Reviews-Kodawari_Ramen_Tsukiji-Paris_Ile_de_France.html'],
-['Au Pied de Cochon','6 Rue Coquillière','3.6','約 5,000 則','洋蔥湯','開到深夜','評分普通，只當備案',TA+'g187147-d695114-Reviews-Au_Pied_de_Cochon-Paris_Ile_de_France.html']]}},
+['BO&MIE Saint-Martin','359 Rue Saint-Martin','4.7','約 120 則','巧克力紐約捲|New York roll、香草布丁塔|Flan vanille、巧克力麵包|Pain au chocolat','07:30 開，走到 4 號線約 2 分鐘，直達聖禮拜堂','評論數不多',TA+'g187147-d19450078-Reviews-BO_MIE_Saint_Martin-Paris_Ile_de_France.html',1],
+['La Favorite Turbigo','75 Rue de Turbigo','4.3','約 380 則','鬆餅|Pancakes、蛋料理|Œufs、焦糖布里歐吐司|Brioche perdue','離住宿最近，走約 2 分鐘，服務評價好','08:00 才開，要吃快一點；評價有落差',TA+'g187147-d5954432-Reviews-La_Favorite_Turbigo-Paris_Ile_de_France.html'],
+['Boulangerie du Sentier','47 Rue du Caire','第 1 名','2026 大巴黎奶油可頌賽','得獎奶油可頌|Croissant au beurre、巧克力麵包|Pain au chocolat','今年得獎店，07:00 開','走約 15 分鐘；Tripadvisor 只有 5 則評論','https://www.paristourism.org/best-croissants-paris/']],
+'午餐':[['Bistro Volnay','8 Rue Volney','4.3','546 則','香橙焦糖布丁|Crème caramel、鯛魚薄片|Carpaccio de daurade、干貝|Saint-Jacques','餐點和酒單都受好評','價位偏高',TA+'g187147-d2164367-Reviews-Bistro_Volnay-Paris_Ile_de_France.html',1],
+['Le Mesturet','77 Rue de Richelieu','4.2','1,925 則','紅酒燉牛肉|Bœuf bourguignon、白醬燉小牛|Blanquette de veau、榛果奶油泡芙|Paris-Brest','這一區很划算，份量足','吵，品質時好時壞',TA+'g187147-d719159-Reviews-Le_Mesturet-Paris_Ile_de_France.html'],
+['Le Petit Vendôme','Rue des Capucines','4.1','610 則','火腿奶油三明治|Jambon-beurre、火腿康塔爾起司三明治|Jambon cantal','快速又道地','中午很擠，座位留給點正餐的人',TA+'g187147-d1146488-Reviews-Le_Petit_Vendome-Paris_Ile_de_France.html']],
+'晚餐':[['Bistrot Victoires','勝利廣場旁','4.3','1,845 則','油封鴨|Confit de canard、烤田螺|Escargots、反烤蘋果塔|Tarte Tatin','經典菜色齊全','桌距近，忙時出餐慢',TA+'g187147-d1095940-Reviews-Bistrot_Victoires-Paris_Ile_de_France.html',1],
+['Kodawari Ramen Tsukiji','12 Rue de Richelieu','4.1','約 490 則','沙丁魚拉麵|Sardine、鯛魚白湯拉麵|Paitan','走路就到，開到 23:00','要排隊，有人嫌鹹',TA+'g187147-d17522807-Reviews-Kodawari_Ramen_Tsukiji-Paris_Ile_de_France.html'],
+['Au Pied de Cochon','6 Rue Coquillière','3.6','約 5,000 則','焗烤洋蔥湯|Soupe à l\u0027oignon、烤豬腳|Pied de cochon、韃靼生牛肉|Steak tartare','開到深夜','評分普通，只當備案',TA+'g187147-d695114-Reviews-Au_Pied_de_Cochon-Paris_Ile_de_France.html']]}},
 
 {id:'feb-4',n:'2/4',w:'星期四',t:'魯昂一日，晚上奧賽美術館',s:'奧賽週四開到 21:45。隔天要早起，晚上 20:30 前離館。',
 warn:'魯昂大教堂平日 12:00 到 14:00 休息，大鐘樓冬天 14:00 才開。順序不要對調。',
@@ -289,15 +293,15 @@ tr:['3 號線 Temple 到 Saint-Lazare 直達，不用轉車。','火車不含在
 tip:['必買：諾曼第蘋果酒、蘋果白蘭地、焦糖。','先看莫內畫過的大教堂正面，晚上到奧賽找同一座教堂的畫。','今晚先買好明天早餐，行李也先收好。'],
 bk:'火車誤點：奧賽最晚 20:00 前到，否則改 2/6 下午。',
 f:{'早餐':[
-['Boulangerie Grand Opéra','13 Rue de Mogador','4.0','約 90 則','杏仁可頌、巧克力麵包','06:30 開，走到車站 9 分鐘','近幾年的評論很少',TA+'g187147-d5517410-Reviews-Boulangerie_Grand_Opera-Paris_Ile_de_France.html',1],
-['Bread & Co','Gare Saint-Lazare 車站內，面對 12 號月台','','','咖啡加麵包，帶上火車','06:00 開，最不怕趕不上車','沒查到評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-saint-lazare/services-commerces/bread-co'],
-['Lazare','Gare Saint-Lazare 站前','3.9','約 2,020 則','早餐套餐','平日 07:30 開，可以坐下來吃','性價比 3.5，要留意火車時間',TA+'g187147-d4698107-Reviews-Lazare_Paris-Paris_Ile_de_France.html']],
-'午餐':[['Paul-Arthur','23/25 Place de la Pucelle','4.7','106 則','三道式套餐，約 €39','必比登推介，服務好','中午只有套餐，要訂位',TA+'g187191-d25309730-Reviews-Paul_Arthur_Restaurant-Rouen_Seine_Maritime_Haute_Normandie_Normandy.html',1],
-['Café Hamlet','聖馬克盧庭院內','4.1','約 220 則','當日特餐、€24 快速套餐','在古蹟庭院裡','口味評價不一',TA+'g187191-d23485100-Reviews-Cafe_Hamlet-Rouen_Seine_Maritime_Haute_Normandie_Normandy.html'],
-['La Couronne','31 Place du Vieux-Marché','9/10','TheFork 餐點分','奶油煎比目魚、柑曼怡舒芙蕾','1345 年老店，氣氛獨特','價高，有人覺得名過其實；週四中午先確認有開','https://www.thefork.com/restaurant/la-couronne-r630775']],
-'晚餐':[['Les Antiquaires','13 Rue du Bac','4.4','2,328 則','洋蔥湯、紅酒燉牛肉','從奧賽走約 5 分鐘','人多，要訂位',TA+'g187147-d1035274-Reviews-Les_Antiquaires-Paris_Ile_de_France.html',1],
-['奧賽美術館餐廳','美術館內','未查到','','週四晚餐','19:00 到 21:30，不用移動','要有門票，電話訂位 01 45 49 47 03','https://www.parisinsidersguide.com/where-to-eat-dorsay.html'],
-['Semilla','54 Rue de Seine','4.3','Tripadvisor','海鮮、每日菜單','定價套餐划算','近期有服務慢的負評',TA+'g187147-d2710981-Reviews-Semilla-Paris_Ile_de_France.html']]}},
+['Boulangerie Grand Opéra','13 Rue de Mogador','4.0','約 90 則','杏仁可頌|Croissant aux amandes、巧克力麵包|Pain au chocolat','06:30 開，走到車站 9 分鐘','近幾年的評論很少',TA+'g187147-d5517410-Reviews-Boulangerie_Grand_Opera-Paris_Ile_de_France.html',1],
+['Bread & Co','Gare Saint-Lazare 車站內，面對 12 號月台','','','~咖啡|Café、可頌|Croissant','06:00 開，最不怕趕不上車','沒查到評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-saint-lazare/services-commerces/bread-co'],
+['Lazare','Gare Saint-Lazare 站前','3.9','約 2,020 則','可頌配咖啡|Café croissant、早餐套餐|Petit déjeuner','平日 07:30 開，可以坐下來吃','性價比 3.5，要留意火車時間',TA+'g187147-d4698107-Reviews-Lazare_Paris-Paris_Ile_de_France.html']],
+'午餐':[['Paul-Arthur','23/25 Place de la Pucelle','4.7','106 則','諾曼第海鮮湯|Bouillabaisse normande、墨魚佐培根蛋醬|Tagliatelles de seiche、黑巧克力慕斯|Mousse au chocolat','必比登推介，服務好','中午只有套餐，要訂位',TA+'g187191-d25309730-Reviews-Paul_Arthur_Restaurant-Rouen_Seine_Maritime_Haute_Normandie_Normandy.html',1],
+['Café Hamlet','聖馬克盧庭院內','4.1','約 220 則','手撕牛尾漢堡|Burger queue de bœuf、坦都里雞肉漢堡|Burger tandoori、當日甜點|Pâtisserie du jour','在古蹟庭院裡','口味評價不一',TA+'g187191-d23485100-Reviews-Cafe_Hamlet-Rouen_Seine_Maritime_Haute_Normandie_Normandy.html'],
+['La Couronne','31 Place du Vieux-Marché','9/10','TheFork 餐點分','奶油煎比目魚|Sole meunière、盧昂鴨|Canard à la rouennaise、柑曼怡舒芙蕾|Soufflé Grand Marnier','1345 年老店，氣氛獨特','價高，有人覺得名過其實；週四中午先確認有開','https://www.thefork.com/restaurant/la-couronne-r630775']],
+'晚餐':[['Les Antiquaires','13 Rue du Bac','4.4','2,328 則','洋蔥湯|Soupe à l\u0027oignon、烤田螺|Escargots、煎牛排|Bavette','從奧賽走約 5 分鐘','人多，要訂位',TA+'g187147-d1035274-Reviews-Les_Antiquaires-Paris_Ile_de_France.html',1],
+['奧賽美術館餐廳','美術館內','未查到','','鴨肉料理|Canard、魚料理|Poisson、當季甜點|Dessert','19:00 到 21:30，不用移動','要有門票，電話訂位 01 45 49 47 03','https://www.parisinsidersguide.com/where-to-eat-dorsay.html'],
+['Semilla','54 Rue de Seine','4.3','Tripadvisor','綜合野菇|Champignons、朝鮮薊義大利餃|Ravioles d\u0027artichaut、海鱸魚|Bar','定價套餐划算','近期有服務慢的負評',TA+'g187147-d2710981-Reviews-Semilla-Paris_Ile_de_France.html']]}},
 
 {id:'feb-5',n:'2/5',w:'星期五',t:'聖米歇爾山自由行',s:'冬天只有一種班次走得通，全天圍著兩班巴士排。',
 warn:'16:45 是回雷恩的末班巴士，16:25 前要到站牌。還在島上的話，最晚 15:55 去搭接駁車。車上不賣票。',
@@ -318,15 +322,15 @@ tr:['首班地鐵到站的時間是推算的，沒趕上第一班就剩不到 30
 tip:['訂 Keolis 巴士會給修道院線上票的折扣碼。','風大又濕，穿防水外套和止滑鞋。','2/5 不是大潮，2 月的大潮在 2/20 到 2/24。','必買：La Mère Poulard 奶油餅乾。買餅乾就好，餐廳評分只有 2.7。'],
 bk:'去程沒趕上 08:45 的巴士：下一班 13:00 才開，14:15 到，只剩 2.5 小時，可以改在雷恩老城玩。TGV 取消或罷工：改報巴黎出發的一日團，來回約 14 小時。',
 f:{'早餐':[
-['Eric Kayser','Gare Montparnasse 1 廳 2 樓，面對 9、10 號月台','','','可頌、長棍三明治，帶上車','每天 06:00 開，就在月台旁','只有約 30 分鐘可以買；沒查到這間的評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-montparnasse/services-commerces/eric-kayser',1],
-['Paul','Gare Montparnasse 1 廳地下 1 樓','','','可頌加咖啡','每天 06:00 開','跟月台差了三層樓；沒查到這間的評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-montparnasse/services-commerces/paul'],
-['TGV Le Bistro','車上餐車','','','P\u0027tit dej 早餐組合','上車後再吃，早餐 €7.10 起','只有 06:55 的 INOUI 有，06:45 的 OUIGO 沒有餐車；沒查到開車後多久開始賣','https://www.sncf-connect.com/en-en/train/train-services/restauration-tgv-inoui']],
-'午餐':[['La Ferme Saint-Michel','La Caserne，接駁車沿線','4.1','約 2,500 則','鹽沼羊料理，套餐 €29 到 €45','觀光局寫 2026 全年每天 11:30 到 20:45','要先訂位，有人覺得偏貴','https://www.ot-montsaintmichel.com/restaurant/la-ferme-saint-michel/',1],
-['Mont Burger','24 Grande Rue，島上','4.8','69 則','漢堡','快、不用離島','評論少，冬季時間各站不一',TA+'g196646-d27867527-Reviews-Mont_Burger-Mont_Saint_Michel_Manche_Basse_Normandie_Normandy.html'],
-['Le Pré Salé','聖米歇爾山陸地側','4.0','約 1,300 則','看當日套餐','這一帶價格相對合理','冬季營業未確認','https://www.mont-saint-michel-normandie.com/les-restaurants-du-mont-saint-michel/']],
-'晚餐':[['Crêperie Le Petit Josselin','59 Rue du Montparnasse','4.2','約 560 則','蕎麥鹹可麗餅','多數網站寫開到 23:00','服務評價不一',TA+'g187147-d3393721-Reviews-Creperie_le_petit_Josselin-Paris_Ile_de_France.html',1],
-['Crêperie de Josselin','67 Rue du Montparnasse','4.1','約 1,940 則','蕎麥鹹可麗餅、蘋果酒','名氣最大','不收訂位、吵，帶現金',TA+'g187147-d718650-Reviews-La_Creperie_de_Josselin-Paris_Ile_de_France.html'],
-['Le Plomb du Cantal','3 Rue de la Gaîté','3.9','約 2,200 則','aligot 起司薯泥','份量大，適合餓了一天','室內很吵',TA+'g187147-d784439-Reviews-Le_Plomb_du_Cantal-Paris_Ile_de_France.html']]}},
+['Eric Kayser','Gare Montparnasse 1 廳 2 樓，面對 9、10 號月台','','','招牌長棍|Baguette Monge、杏仁可頌|Croissant aux amandes、費南雪|Financier','每天 06:00 開，就在月台旁','只有約 30 分鐘可以買；沒查到這間的評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-montparnasse/services-commerces/eric-kayser',1],
+['Paul','Gare Montparnasse 1 廳地下 1 樓','','','~可頌|Croissant、咖啡|Café','每天 06:00 開','跟月台差了三層樓；沒查到這間的評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-montparnasse/services-commerces/paul'],
+['TGV Le Bistro','車上餐車','','','~早餐組合|P\u0027tit dej','上車後再吃，早餐 €7.10 起','只有 06:55 的 INOUI 有，06:45 的 OUIGO 沒有餐車；沒查到開車後多久開始賣','https://www.sncf-connect.com/en-en/train/train-services/restauration-tgv-inoui']],
+'午餐':[['La Ferme Saint-Michel','La Caserne，接駁車沿線','4.1','約 2,500 則','鹽沼羊|Agneau de pré-salé','觀光局寫 2026 全年每天 11:30 到 20:45','要先訂位，有人覺得偏貴','https://www.ot-montsaintmichel.com/restaurant/la-ferme-saint-michel/',1],
+['Mont Burger','24 Grande Rue，島上','4.8','69 則','漢堡薯條套餐，約 €17|Menu burger','快、不用離島','2026 年是 2/6 才開門，2/5 可能沒開，先查官網；評論少',TA+'g196646-d27867527-Reviews-Mont_Burger-Mont_Saint_Michel_Manche_Basse_Normandie_Normandy.html'],
+['Le Pré Salé','聖米歇爾山陸地側','4.0','約 1,300 則','鹽沼羊|Agneau de pré-salé','這一帶價格相對合理','冬季營業未確認','https://www.mont-saint-michel-normandie.com/les-restaurants-du-mont-saint-michel/']],
+'晚餐':[['Crêperie Le Petit Josselin','59 Rue du Montparnasse','4.2','約 560 則','火腿蛋起司蘑菇可麗餅|Galette Josselin','多數網站寫開到 23:00','服務評價不一',TA+'g187147-d3393721-Reviews-Creperie_le_petit_Josselin-Paris_Ile_de_France.html',1],
+['Crêperie de Josselin','67 Rue du Montparnasse','4.1','約 1,940 則','雙層鹹可麗餅|Couple、菠菜培根蛋可麗餅|Maraîchère、鹹奶油焦糖可麗餅|Caramel beurre salé','名氣最大','不收訂位、吵，帶現金',TA+'g187147-d718650-Reviews-La_Creperie_de_Josselin-Paris_Ile_de_France.html'],
+['Le Plomb du Cantal','3 Rue de la Gaîté','3.9','約 2,200 則','拉絲起司薯泥|Aligot、起司煎馬鈴薯|Truffade、奧弗涅香腸|Saucisse','份量大，適合餓了一天','室內很吵',TA+'g187147-d784439-Reviews-Le_Plomb_du_Cantal-Paris_Ile_de_France.html']]}},
 
 {id:'feb-6',n:'2/6',w:'星期六',t:'蒙馬特、聖日耳曼',s:'奧賽已經在週四看完，今天可以慢慢走。巴黎寒假從今天開始，人會變多。',
 tl:[['約 08:20','出門','Temple 搭 3 號線到 Saint-Lazare，轉 12 號線到 Abbesses，約 35 分鐘。'],
@@ -341,15 +345,15 @@ tl:[['約 08:20','出門','Temple 搭 3 號線到 Saint-Lazare，轉 12 號線�
 tr:['去程 3 號線轉 12 號線，回程 4 號線直達。'],
 tip:['聖心堂階梯下常有人要幫你綁手環或請你簽名，直接走開，手不要伸出去。','蒙馬特早上去，天黑前離開。','請畫家畫像要先講好價錢。'],
 bk:'下雨：聖心堂和早午餐照舊，下午改去聖日耳曼的咖啡館和小店。明天飛冰島，今晚把託運行李壓到 20 公斤以內，其他的另外裝一袋。',
-f:{'早餐':[['Le Grenier à Pain','38 Rue des Abbesses','4.5','約 190 則','巧克力麵包、長棍','長棍麵包得獎店，週六 07:00 開','熱門時段排隊',TA+'g187147-d8020385-Reviews-Le_Grenier_a_Pain_Abbesses-Paris_Ile_de_France.html',1],
-['Pain Pain','88 Rue des Martyrs','4.4','340 則','可頌、馬卡龍','週六早上 07:30 前就開','座位少，適合外帶',TA+'g187147-d8732441-Reviews-Pain_Pain-Paris_Ile_de_France.html'],
-['Boulangerie Alexine','40 Rue Lepic','4.6','約 260 則','奶油可頌、蘋果塔、閃電泡芙','三間裡評分最高，週六 06:45 開','只能外帶，從 Abbesses 站走 5 分鐘',TA+'g187147-d2201626-Reviews-Boulangerie_Alexine-Paris_Ile_de_France.html']],
-'午餐':[['La Bossue','蒙馬特','4.7','547 則','週末吃到飽早午餐，約 €30 到 €40','自製蛋糕，氣氛好','很熱門，先訂位',TA+'g187147-d8799241-Reviews-La_Bossue-Paris_Ile_de_France.html',1],
-['Rozell Café','24 Rue la Vieuville','4.8','554 則','€15.90 套餐：鹹可麗餅、甜可麗餅、飲料','就在 Abbesses 旁','店很小，約 12:10 才開',TA+'g187147-d10498548-Reviews-Rozell_Cafe-Paris_Ile_de_France.html'],
-['Bistro L\u0027Olivier','88 Rue Ordener','4.8','約 2,979 則','蘑菇餃、牛排、開心果千層','份量足，服務評分 4.9','在山丘北側，稍遠',TA+'g187147-d3159643-Reviews-Bistro_L_Olivier-Paris_Ile_de_France.html']],
-'晚餐':[['L\u0027Oliveto','38 Rue de Buci','4.7','約 1,900 則','披薩、義大利麵','換口味的好選擇','近期有上菜慢的評論',TA+'g187147-d15283501-Reviews-L_Oliveto-Paris_Ile_de_France.html',1],
-['Le Relais de l\u0027Entrecôte','20 Rue Saint-Benoît','3.9','2,743 則','牛排薯條配祕製醬汁','不用選菜，價位約 €21 到 €40','主菜只有一種','https://www.relaisdelentrecote.com/en/addresses'],
-['Didon','8 Rue du Dragon','4.7','約 600 則','羊肩、甜點','適合慶祝，週六 19:00 開','加酒每人約 €130，空間小',TA+'g187147-d23683593-Reviews-Didon-Paris_Ile_de_France.html']]}},
+f:{'早餐':[['Le Grenier à Pain','38 Rue des Abbesses','4.5','約 190 則','得獎長棍|Baguette tradition、巧克力麵包|Pain au chocolat、葡萄乾麵包捲|Pain aux raisins','長棍麵包得獎店，週六 07:00 開','熱門時段排隊',TA+'g187147-d8020385-Reviews-Le_Grenier_a_Pain_Abbesses-Paris_Ile_de_France.html',1],
+['Pain Pain','88 Rue des Martyrs','4.4','340 則','可頌|Croissant、得獎長棍|Baguette、洋蔥鹹派|Quiche aux oignons','週六早上 07:30 前就開','座位少，適合外帶',TA+'g187147-d8732441-Reviews-Pain_Pain-Paris_Ile_de_France.html'],
+['Boulangerie Alexine','40 Rue Lepic','4.6','約 260 則','長棍|Baguette、香草鑽石餅乾|Diamant vanille、鹹派|Quiche','三間裡評分最高，週六 06:45 開','只能外帶，從 Abbesses 站走 5 分鐘',TA+'g187147-d2201626-Reviews-Boulangerie_Alexine-Paris_Ile_de_France.html']],
+'午餐':[['La Bossue','蒙馬特','4.7','547 則','吃到飽早午餐|Brunch、胡蘿蔔蛋糕|Carrot cake、瑪德蓮|Madeleines','自製蛋糕，氣氛好','很熱門，先訂位',TA+'g187147-d8799241-Reviews-La_Bossue-Paris_Ile_de_France.html',1],
+['Rozell Café','24 Rue la Vieuville','4.8','554 則','€15.90 套餐，鹹甜可麗餅加飲料|Formule、鹹奶油焦糖可麗餅|Caramel beurre salé','就在 Abbesses 旁','店很小，約 12:10 才開',TA+'g187147-d10498548-Reviews-Rozell_Cafe-Paris_Ile_de_France.html'],
+['Bistro L\u0027Olivier','88 Rue Ordener','4.8','約 2,979 則','蘑菇餃|Ravioles aux champignons、牛排|Bœuf、開心果千層|Mille-feuille pistache','份量足，服務評分 4.9','在山丘北側，稍遠',TA+'g187147-d3159643-Reviews-Bistro_L_Olivier-Paris_Ile_de_France.html']],
+'晚餐':[['L\u0027Oliveto','38 Rue de Buci','4.7','約 1,900 則','松露義大利麵|Pasta al tartufo、麵皮封蓋海鮮扁麵|Linguine ai frutti di mare','換口味的好選擇','近期有上菜慢的評論',TA+'g187147-d15283501-Reviews-L_Oliveto-Paris_Ile_de_France.html',1],
+['Le Relais de l\u0027Entrecôte','20 Rue Saint-Benoît','3.9','2,743 則','牛排薯條配祕製醬|Steak frites、冰淇淋泡芙|Profiteroles、覆盆子蛋白霜冰淇淋|Vacherin','不用選菜，價位約 €21 到 €40','主菜只有一種','https://www.relaisdelentrecote.com/en/addresses'],
+['Didon','8 Rue du Dragon','4.7','約 600 則','香料烤羊肩|Épaule d\u0027agneau、鮮蝦塔可|Tacos、香蕉巧克力甜點|Banoffee','適合慶祝，週六 19:00 開','加酒每人約 €130，空間小',TA+'g187147-d23683593-Reviews-Didon-Paris_Ile_de_France.html']]}},
 
 {id:'feb-7',n:'2/7',w:'星期日，冰島團 Day 2',t:'巴黎飛冰島、藍湖溫泉',s:'13:00 從戴高樂機場第 1 航廈起飛，下飛機直接去泡藍湖。泳衣一定要放隨身行李。',
 warn:'冰島來回每人只含一件 20 公斤託運，比長榮的兩件 23 公斤少很多。用不到的東西今天先寄放在巴黎。',
@@ -367,9 +371,9 @@ inc:['早餐、午餐自理，晚餐含在團費內。午餐在機場吃飽再�
 tr:['市區到第 1 航廈抓 1 小時。週日早上班次少，寧可早到。','冰島端都是團體巴士。'],
 tip:['隨身行李放：泳衣、毛帽、手套、厚外套、相機。','寄物處最多放 15 天，可以一次放到 2/18 晚上，每件約 €75.50。中間要換東西，2/14 早上搭 Eurostar 也在這一站。','寄物處額滿時，改去 1 Rue de Compiègne 的 Drop & Go，走 2 分鐘，每天 09:00 到 20:00，大件每天 €5.90。','首飾留在行李箱，不要戴下水。','查到的最新狀況是藍湖 12/17 正常開放，附近上一次噴發在 2025 年 8 月結束。出發前一週再看一次。'],
 bk:'RER B 停駛：改搭計程車，當天 08:30 前就要決定。藍湖臨時關閉：問旅行社會換哪個溫泉、差額怎麼處理。',f:{'早餐':[
-['Maison Bayat','112 Boulevard de Magenta','4.5','約 70 則','焦糖蝴蝶酥、香草布丁塔 flan、煙燻鮭魚長棍','週日 06:30 開，走到 Gare du Nord 4 分鐘','評論數不多，店面窄',TA+'g187147-d17794889-Reviews-Maison_Bayat-Paris_Ile_de_France.html',1],
-['La Maison Bleue','7 Place Franz Liszt','4.2','約 760 則','咖啡館早餐','氣氛分數 4.6，走到車站 6 分鐘','週日 08:00 才開，評論多半在講正餐',TA+'g187147-d8027293-Reviews-La_Maison_Bleue-Paris_Ile_de_France.html'],
-['Terminus Nord','23 Rue de Dunkerque','3.8','約 2,490 則','咖啡加麵包的簡單早餐','車站正對面，週日 07:30 開，裝潢漂亮','性價比 3.4，10 月有早餐服務差的負評',TA+'g187147-d719935-Reviews-Terminus_Nord-Paris_Ile_de_France.html']]}},
+['Maison Bayat','112 Boulevard de Magenta','4.5','約 70 則','芒果紐約捲|New York roll、焦糖蝴蝶酥|Palmier、香草布丁塔|Flan vanille','週日 06:30 開，走到 Gare du Nord 4 分鐘','評論數不多，店面窄',TA+'g187147-d17794889-Reviews-Maison_Bayat-Paris_Ile_de_France.html',1],
+['La Maison Bleue','7 Place Franz Liszt','4.2','約 760 則','起司蛋糕|Cheesecake、提拉米蘇|Tiramisu','氣氛分數 4.6，走到車站 6 分鐘','週日 08:00 才開，評論多半在講正餐',TA+'g187147-d8027293-Reviews-La_Maison_Bleue-Paris_Ile_de_France.html'],
+['Terminus Nord','23 Rue de Dunkerque','3.8','約 2,490 則','~咖啡加麵包|Petit déjeuner','車站正對面，週日 07:30 開，裝潢漂亮','性價比 3.4，10 月有早餐服務差的負評',TA+'g187147-d719935-Reviews-Terminus_Nord-Paris_Ile_de_France.html']]}},
 
 {id:'feb-8',n:'2/8',w:'星期一，冰島團 Day 3',t:'金環、黑沙灘',s:'今天車程長，白天約 8 小時，景點順序由導遊看天氣調整。',
 warn:'黑沙灘會有突然衝很遠的瘋狗浪。2026 年 2 月的風暴讓沙灘嚴重侵蝕，玄武岩柱那一側有時不能靠近。看燈號，聽導遊的。',
@@ -414,9 +418,9 @@ inc:['早餐飯店自助，午餐西式二道式，晚餐三道式，午晚餐�
 tr:['市區景點都能用走的。'],
 tip:['雪橇犬要不要去：想要特別體驗就去；已經累了，選導遊私房景點比較划算。','必買：羊毛衣、羊毛手套、海鹽、火山泥面膜。','同一張收據滿 12,000 克朗可以退稅。跟店家要退稅單，明天在凱夫拉維克機場託運前辦好，不能留到巴黎。'],
 bk:'明天約 04:00 就要離開飯店，今晚先收好行李、填好退稅單，早點睡。託運只有 20 公斤，羊毛衣太佔重量就直接穿上飛機。',
-f:{'散步時的小點心':[['Brauð & Co','Frakkastígur 16','未查到','','肉桂捲','離彩虹街和教堂很近','約 17:00 關門，太晚買不到','https://adventures.is/blog/best-places-eat-reykjavik/',1],
-['Café Loki','哈格陵姆教堂旁','4.4','約 4,200 則','黑麥麵包冰淇淋','教堂拍完就到','尖峰要等 30 分鐘以上',TA+'g189970-d1960952-Reviews-Cafe_Loki-Reykjavik_Capital_Region.html'],
-['Bæjarins Beztu Pylsur','Tryggvagata 1','4.2','5,776 則','羊肉熱狗，全部配料都加','便宜，開到深夜','戶外站著吃',TA+'g189970-d1852122-Reviews-Baejarins_Beztu_Pylsur-Reykjavik_Capital_Region.html']]}},
+f:{'散步時的小點心':[['Brauð & Co','Frakkastígur 16','未查到','','肉桂捲|Snúður、藍莓肉桂捲|Blueberry snúður、可頌|Croissant','離彩虹街和教堂很近','約 17:00 關門，太晚買不到','https://adventures.is/blog/best-places-eat-reykjavik/',1],
+['Café Loki','哈格陵姆教堂旁','4.4','約 4,200 則','黑麥麵包冰淇淋|Rye bread ice cream、冰島拼盤|Icelandic plate、奶醬薯泥燉魚|Plokkfiskur','教堂拍完就到','尖峰要等 30 分鐘以上',TA+'g189970-d1960952-Reviews-Cafe_Loki-Reykjavik_Capital_Region.html'],
+['Bæjarins Beztu Pylsur','Tryggvagata 1','4.2','5,776 則','羊肉熱狗，配料全加|Eina með öllu','便宜，開到深夜','戶外站著吃',TA+'g189970-d1852122-Reviews-Baejarins_Beztu_Pylsur-Reykjavik_Capital_Region.html']]}},
 
 {id:'feb-12',n:'2/12',w:'星期五，冰島團 Day 7',t:'冰島回巴黎、凱旋門、鐵塔',s:'07:30 就起飛，凌晨要出門。凱旋門和鐵塔都只看外觀、不登頂，晚餐後是自己的時間。',
 tl:[['約 04:00','離開雷克雅維克的飯店','到機場約 45 分鐘。確切時間聽領隊的。'],
@@ -447,14 +451,14 @@ tip:['語音導覽可用官方免費 App，先下載。','同一店家 3 天內�
 bk:'下雨：花園快速走過，特里亞農照去，或提早回百貨。',
 f:{'早餐':[
 ['飯店早餐','','','','含在團費內','不用另外花錢','前一晚先問幾點開始，太晚就請飯店打包','',1],
-['Juliette','1 Rue Ducis，Versailles','4.4','37 則','可頌、咖啡、熱巧克力','週六 07:00 開，就在 Rive Droite 站走去宮殿的路上','評論少，餐點分數只有 3.5',TA+'g187148-d10047550-Reviews-Juliette-Versailles_Yvelines_Ile_de_France.html'],
-['The Stray Bean','6 Rue Royale，Versailles','4.5','約 90 則','手沖咖啡、起司蛋早餐','改搭 RER C 時順路，走到宮殿 11 分鐘','週六 08:00 才開，室內約 10 個位子',TA+'g187148-d12834468-Reviews-The_Stray_Bean-Versailles_Yvelines_Ile_de_France.html']],
-'午餐':[['Le Bar à Crêpes','84 Rue de la Paroisse','5.0','116 則','鹹甜可麗餅','評價最穩定，週六 12:00 到 15:00','客滿時很吵',TA+'g187148-d21304549-Reviews-Le_Bar_A_Crepes-Versailles_Yvelines_Ile_de_France.html',1],
-['La Perle de Saint-Louis','5 bis Rue du Marché Neuf','4.6','449 則','干貝、鮮魚','海鮮新鮮','偏貴',TA+'g187148-d2014744-Reviews-La_Perle_de_Saint_Louis-Versailles_Yvelines_Ile_de_France.html'],
-['Monument Café','1 Rue du Maréchal Joffre','4.2','600 多則','早午餐','週六 09:00 到 16:00，時間彈性','餐點中規中矩',TA+'g187148-d3166937-Reviews-Monument_Cafe_Versailles-Versailles_Yvelines_Ile_de_France.html']],
-'晚餐':[['La Riotte','10 Rue de Castellane','4.6','約 340 則','法式小酒館菜、葡萄酒','服務和氣氛都受好評','一定要訂位',TA+'g187147-d32717335-Reviews-La_Riotte-Paris_Ile_de_France.html',1],
-['À Côté','16 Rue La Fayette','4.5','439 則','帶骨牛排，兩人分','就在百貨後面','有人說肉質不穩',TA+'g187147-d8660581-Reviews-or45-A_Cote-Paris_Ile_de_France.html'],
-['Vaudeville','29 Rue Vivienne','3.8','1,584 則','經典啤酒館菜色','裝飾藝術風大廳很美','餐點評價普通',TA+'g187147-d719464-Reviews-or45-Brasserie_Vaudeville-Paris_Ile_de_France.html']]}},
+['Juliette','1 Rue Ducis，Versailles','4.4','37 則','杏仁可頌|Croissant aux amandes、巧克力瑪芬|Muffin au chocolat、巧克力麵包|Pain au chocolat','週六 07:00 開，就在 Rive Droite 站走去宮殿的路上','評論少，餐點分數只有 3.5',TA+'g187148-d10047550-Reviews-Juliette-Versailles_Yvelines_Ile_de_France.html'],
+['The Stray Bean','6 Rue Royale，Versailles','4.5','約 90 則','手沖咖啡|V60、胡蘿蔔蛋糕|Carrot cake、起司蛋早餐|Egg & cheese','改搭 RER C 時順路，走到宮殿 11 分鐘','週六 08:00 才開，室內約 10 個位子',TA+'g187148-d12834468-Reviews-The_Stray_Bean-Versailles_Yvelines_Ile_de_France.html']],
+'午餐':[['Le Bar à Crêpes','84 Rue de la Paroisse','5.0','116 則','蕎麥鹹可麗餅|Galette、甜可麗餅|Crêpe','評價最穩定，週六 12:00 到 15:00','客滿時很吵',TA+'g187148-d21304549-Reviews-Le_Bar_A_Crepes-Versailles_Yvelines_Ile_de_France.html',1],
+['La Perle de Saint-Louis','5 bis Rue du Marché Neuf','4.6','449 則','干貝|Saint-Jacques、鮮魚|Poisson','海鮮新鮮','偏貴',TA+'g187148-d2014744-Reviews-La_Perle_de_Saint_Louis-Versailles_Yvelines_Ile_de_France.html'],
+['Monument Café','1 Rue du Maréchal Joffre','4.2','600 多則','週末早午餐吧|Brunch、鑄鐵鍋燉菜|Cocotte、杯裝前菜|Verrines','週六 09:00 到 16:00，時間彈性','餐點中規中矩',TA+'g187148-d3166937-Reviews-Monument_Cafe_Versailles-Versailles_Yvelines_Ile_de_France.html']],
+'晚餐':[['La Riotte','10 Rue de Castellane','4.6','約 340 則','酥皮肉派|Pâté en croûte、奶油煎比目魚|Sole meunière、漂浮島|Île flottante','服務和氣氛都受好評','一定要訂位',TA+'g187147-d32717335-Reviews-La_Riotte-Paris_Ile_de_France.html',1],
+['À Côté','16 Rue La Fayette','4.5','439 則','帶骨牛排，兩人分|Côte de bœuf、開心果烤布蕾|Crème brûlée pistache、鵝肝|Foie gras','就在百貨後面','有人說肉質不穩',TA+'g187147-d8660581-Reviews-or45-A_Cote-Paris_Ile_de_France.html'],
+['Vaudeville','29 Rue Vivienne','3.8','1,584 則','海鮮拼盤|Plateau de fruits de mer、脆煎小牛頭肉|Tête de veau、烤田螺|Escargots','裝飾藝術風大廳很美','餐點評價普通',TA+'g187147-d719464-Reviews-or45-Brasserie_Vaudeville-Paris_Ile_de_France.html']]}},
 
 {id:'feb-14',n:'2/14',w:'星期日，離團去英國',t:'Eurostar 到倫敦、南岸散步',s:'團體今天去機場，你們改去 Gare du Nord 搭火車。英國五天住朋友家，在倫敦西北邊的 Harlesden 附近，進市區約 40 分鐘。',
 warn:'沒有 ETA 不能搭 Eurostar 去英國。每人 £20，只用英國政府官網或官方 App 辦。台灣護照要有身分證字號才適用。',
@@ -472,14 +476,14 @@ tip:['伴手禮帶巧克力或餅乾給朋友。起司、奶油、火腿和肉�
 bk:'Eurostar 誤點：今天放完行李只吃晚餐，大笨鐘和南岸改到 2/15 晚餐前。',
 f:{'早餐':[
 ['飯店早餐','','','','吃飽再離團','不用帶著行李找店','先問週日幾點開始','',1],
-['Bara de Thierry Breton','Gare du Nord 車站內，面對 12 號月台','','','布列塔尼風三明治','週日 06:00 開，報到前買','沒查到評分；含肉、起司的要在下車前吃完','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/bara-thierry-breton'],
-['Exki','Gare du Nord 的 Eurostar 候車室內','','','咖啡、蔬菜輕食','過完安檢和入境再吃，週日 07:00 開','只有 Eurostar 乘客進得去；沒查到評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/exki']],
-'午餐':[['Dishoom King\u0027s Cross','King\u0027s Cross 站北側','4.5','約 4,640 則','黑扁豆咖哩 House Black Daal、Chicken Ruby','評價很穩，離車站近','尖峰要排 45 分鐘以上',TA+'g186338-d7212464-Reviews-or30-Dishoom_King_s_Cross-London_England.html',1],
-['Honest Burgers King\u0027s Cross','251 Pentonville Road','4.4','約 1,030 則','Californian Smash 漢堡、哈羅米起司條','車站走 2 分鐘，店面隨性，服務親切','有人嫌薯條太鹹',TA+'g186338-d6487769-Reviews-Honest_Burgers_King_s_Cross-London_England.html'],
-['German Gymnasium','1 King\u0027s Boulevard','4.1','約 3,580 則','炸小牛排 Schnitzel、德國香腸','老體育館改建，空間大，份量足','性價比只有 3.7，忙時上菜慢',TA+'g186338-d8803043-Reviews-German_Gymnasium_Restaurant-London_England.html']],
-'晚餐':[['Blacklock Soho','24 Great Windmill Street','4.5','約 2,000 則','週日烤肉 Sunday Roast，兩人點 All In 分食','週日限定的英國傳統','一定要訂位，先問烤肉供應到幾點',TA+'g186338-d7707197-Reviews-Blacklock_Soho-London_England.html',1],
-['Randall & Aubin','14–16 Brewer Street','4.5','約 2,100 則','生蠔、海鮮濃湯','週日開到 22:30，氣氛熱鬧，適合情人節','偏貴、很吵，沒訂位常要久等',TA+'g186338-d1019304-Reviews-Randall_Aubin-London_England.html'],
-['The Palomar','34 Rupert Street','4.4','約 1,660 則','羊肉 shawarma 可樂餅、章魚','中東分享菜，餐點分數 4.6','性價比 4.0，週日只到 21:00',TA+'g186338-d6678634-Reviews-The_Palomar-London_England.html']]}},
+['Bara de Thierry Breton','Gare du Nord 車站內，面對 12 號月台','','','~布列塔尼風三明治|Sandwich breton','週日 06:00 開，報到前買','沒查到評分；含肉、起司的要在下車前吃完','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/bara-thierry-breton'],
+['Exki','Gare du Nord 的 Eurostar 候車室內','','','~咖啡|Café、蔬菜輕食|Salade','過完安檢和入境再吃，週日 07:00 開','只有 Eurostar 乘客進得去；沒查到評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/exki']],
+'午餐':[['Dishoom King\u0027s Cross','King\u0027s Cross 站北側','4.5','約 4,640 則','黑扁豆咖哩|House Black Daal、奶油番茄雞咖哩|Chicken Ruby、炸秋葵|Okra Fries','評價很穩，離車站近','尖峰要排 45 分鐘以上',TA+'g186338-d7212464-Reviews-or30-Dishoom_King_s_Cross-London_England.html',1],
+['Honest Burgers King\u0027s Cross','251 Pentonville Road','4.4','約 1,030 則','迷迭香鹽薯條|Rosemary chips、招牌培根起司漢堡|Tribute、壓扁肉排漢堡|Californian Smash','車站走 2 分鐘，店面隨性，服務親切','有人嫌薯條太鹹',TA+'g186338-d6487769-Reviews-Honest_Burgers_King_s_Cross-London_England.html'],
+['German Gymnasium','1 King\u0027s Boulevard','4.1','約 3,580 則','炸小牛排|Schnitzel、德國白香腸|Weisswurst、匈牙利燉牛肉|Goulash','老體育館改建，空間大，份量足','性價比只有 3.7，忙時上菜慢',TA+'g186338-d8803043-Reviews-German_Gymnasium_Restaurant-London_England.html']],
+'晚餐':[['Blacklock Soho','24 Great Windmill Street','4.5','約 2,000 則','三種烤肉拼盤，兩人分|All In、焗烤花椰菜，要另外點|Cauliflower cheese','週日限定的英國傳統','一定要訂位，先問烤肉供應到幾點',TA+'g186338-d7707197-Reviews-Blacklock_Soho-London_England.html',1],
+['Randall & Aubin','14–16 Brewer Street','4.5','約 2,100 則','龍蝦|Lobster、生蠔|Oysters、海鮮拼盤|Fruits de mer','週日開到 22:30，氣氛熱鬧，適合情人節','偏貴、很吵，沒訂位常要久等',TA+'g186338-d1019304-Reviews-Randall_Aubin-London_England.html'],
+['The Palomar','34 Rupert Street','4.4','約 1,660 則','葉門烤麵包|Kubaneh、烤章魚|Octopus、松露玉米糊|Polenta','中東分享菜，餐點分數 4.6','性價比 4.0，週日只到 21:00',TA+'g186338-d6678634-Reviews-The_Palomar-London_England.html']]}},
 
 {id:'feb-15',n:'2/15',w:'星期一，倫敦',t:'衛兵交接、西敏寺、音樂劇',s:'這週是英國學校期中假，熱門景點都要先訂時段。',
 tl:[['約 08:00','從朋友家出門','公車到 North Acton，搭 Central 線到 Oxford Circus，轉 Victoria 線到 Pimlico。約 50 分鐘。'],
@@ -495,15 +499,15 @@ tl:[['約 08:00','從朋友家出門','公車到 North Acton，搭 Central 線�
 tr:['St James\u0027s Park、Westminster、Charing Cross 三站之間都能走。'],
 tip:['看交接站在維多利亞女王紀念碑旁，視野最好但要早到。','西敏寺週日不開放參觀，不要改到 2/14。'],
 bk:'下大雨時衛兵交接會取消，直接提早進西敏寺。',
-f:{'早餐':[['Regency Café','17–19 Regency Street','4.6','約 1,600 則','全套英式早餐','老派食堂，價格很親民','週日休息，15:30 關門',TA+'g186338-d1986778-Reviews-or15-Regency_Cafe-London_England.html',1],
-['Gianni\u0027s Sandwich Bar','48 Horseferry Road','4.7','約 210 則','全套英式早餐','06:00 就開，服務和價格評價都好','評論數少，從 Pimlico 站要走 14 分鐘',TA+'g186338-d4326770-Reviews-Gianni_s_Sandwich_Bar-London_England.html'],
-['Timmy Green','11 Sir Simon Milton Square','4.4','約 1,360 則','鬆餅、早午餐盤','離白金漢宮 9 分鐘，三間裡最近，氣氛分數 4.6','比前兩間貴，有人不滿加收服務費',TA+'g186338-d11890640-Reviews-Timmy_Green-London_England.html']],
-'午餐':[['Buckingham Arms','62 Petty France','4.7','約 830 則','炸魚薯條、蘇格蘭蛋','離白金漢宮 6 分鐘的傳統酒吧，氣氛分數 4.8','人多，先訂位比較穩',TA+'g186338-d2666294-Reviews-Buckingham_Arms-London_England.html',1],
-['The Laughing Halibut','38 Strutton Ground','4.3','約 750 則','炸鱈魚配薯條','份量大、價格實在，當地人多','店面簡單，氣氛分數 4.0',TA+'g186338-d2307647-Reviews-The_Laughing_Halibut-London_England.html'],
-['Sapori Café','60 Horseferry Road','4.6','約 430 則','辣味筆管麵、雞肉蘑菇','義大利家常菜，上菜快，性價比 4.8','評論說菜色照片不起眼，實際好吃',TA+'g186338-d5292714-Reviews-Sapori_Cafe_and_Restaurant-London_England.html']],
-'晚餐':[['Flat Iron Covent Garden','柯芬園','4.6','約 4,070 則','招牌 Flat Iron 牛排','平價牛排，送冰淇淋','人多、座位擠',TA+'g186338-d8856616-Reviews-or30-Flat_Iron_Covent_Garden-London_England.html',1],
-['The Oystermen','32 Henrietta Street','4.7','約 1,610 則','生蠔、螃蟹','海鮮新鮮，週一晚餐 17:00 開','人多先訂位，有些菜份量少',TA+'g186338-d12518072-Reviews-The_Oystermen_Seafood_Bar_Kitchen-London_England.html'],
-['Da Mario Covent Garden','63 Endell Street','4.6','約 2,000 則','松露義大利麵、甜點','服務親切，餐點分數 4.7','蔬菜湯評價普通',TA+'g186338-d718583-Reviews-Da_Mario_Covent_Garden-London_England.html']]}},
+f:{'早餐':[['Regency Café','17–19 Regency Street','4.6','約 1,600 則','全套英式早餐|Full English、高麗菜馬鈴薯餅|Bubble and squeak、黑布丁|Black pudding','老派食堂，價格很親民','週日休息，15:30 關門',TA+'g186338-d1986778-Reviews-or15-Regency_Cafe-London_England.html',1],
+['Gianni\u0027s Sandwich Bar','48 Horseferry Road','4.7','約 210 則','全套英式早餐|Full English','06:00 就開，服務和價格評價都好','評論數少，從 Pimlico 站要走 14 分鐘',TA+'g186338-d4326770-Reviews-Gianni_s_Sandwich_Bar-London_England.html'],
+['Timmy Green','11 Sir Simon Milton Square','4.4','約 1,360 則','法式吐司|French toast、鬆餅|Pancakes、招牌早餐盤|Bondi Breakfast','離白金漢宮 9 分鐘，三間裡最近，氣氛分數 4.6','比前兩間貴，有人不滿加收服務費',TA+'g186338-d11890640-Reviews-Timmy_Green-London_England.html']],
+'午餐':[['Buckingham Arms','62 Petty France','4.7','約 830 則','炸魚薯條|Fish and chips、蘇格蘭蛋|Scotch egg','離白金漢宮 6 分鐘的傳統酒吧，氣氛分數 4.8','人多，先訂位比較穩',TA+'g186338-d2666294-Reviews-Buckingham_Arms-London_England.html',1],
+['The Laughing Halibut','38 Strutton Ground','4.3','約 750 則','炸鱈魚薯條|Cod and chips、炸大比目魚|Halibut','份量大、價格實在，當地人多','店面簡單，氣氛分數 4.0',TA+'g186338-d2307647-Reviews-The_Laughing_Halibut-London_England.html'],
+['Sapori Café','60 Horseferry Road','4.6','約 430 則','辣味筆管麵|Penne arrabbiata、雞肉蘑菇|Chicken & mushroom','義大利家常菜，上菜快，性價比 4.8','官方衛生評等只有 1 分，滿分 5 分，2026 年 6 月檢查，建議先選另外兩間',TA+'g186338-d5292714-Reviews-Sapori_Cafe_and_Restaurant-London_England.html']],
+'晚餐':[['Flat Iron Covent Garden','柯芬園','4.6','約 4,070 則','招牌牛排|Flat Iron steak、奶油菠菜|Creamed spinach、牛油薯條|Beef dripping chips、離開時送的冰淇淋|Ice cream','平價牛排，送冰淇淋','人多、座位擠',TA+'g186338-d8856616-Reviews-or30-Flat_Iron_Covent_Garden-London_England.html',1],
+['The Oystermen','32 Henrietta Street','4.7','約 1,610 則','生蠔|Oysters、螃蟹|Crab、煙燻鱈魚卵|Smoked cod\u0027s roe','海鮮新鮮，週一晚餐 17:00 開','人多先訂位，有些菜份量少',TA+'g186338-d12518072-Reviews-The_Oystermen_Seafood_Bar_Kitchen-London_England.html'],
+['Da Mario Covent Garden','63 Endell Street','4.6','約 2,000 則','招牌蘑菇火腿水管麵|Rigatoni Da Mario、提拉米蘇|Tiramisu、熔岩巧克力|Chocolate fondant','服務親切，餐點分數 4.7','蔬菜湯評價普通',TA+'g186338-d718583-Reviews-Da_Mario_Covent_Garden-London_England.html']]}},
 
 {id:'feb-16',n:'2/16',w:'星期二，倫敦',t:'倫敦塔、波羅市場、Sky Garden、逛街',s:'白天沿著泰晤士河走，傍晚進市中心買伴手禮。地鐵今天正常，要逛街就趁今天。',
 tl:[['約 07:15','從朋友家出門','公車到 North Acton，搭 Central 線到 Bank，走到 Monument 再搭一站到 Tower Hill。約 55 分鐘。'],
@@ -519,15 +523,15 @@ tl:[['約 07:15','從朋友家出門','公車到 North Acton，搭 Central 線�
 tr:['Tower Hill 出站就是倫敦塔。','買完東西再回朋友家放，不用寄物。'],
 tip:['Sky Garden 的票每週一開放三週後的整週，這週的票約 1/25 上架。','Padella 不收訂位，用 Dojo App 線上排隊，11:45 開放。','有評論說 Wright Brothers 週一到週三 15:00 到 18:00 生蠔一顆 £1，去之前先問。','必買：Fortnum & Mason 茶葉、Liberty 印花小物、Whittard 茶。','英國本島購物沒有觀光客退稅，精品留在巴黎買。'],
 bk:'Sky Garden 沒搶到：可以現場排，但不保證進得去。或直接提早去逛街。',
-f:{'早餐':[['Devine Restaurant Coffee Bar','19 Vine Street','5.0','約 2,130 則','Full English £9、Full Monty £12','07:00 開，目前是 Tripadvisor 倫敦第一名','座位擠，尖峰要等位',TA+'g186338-d13082910-Reviews-Devine_Restaurant_Coffee_Bar-London_England.html',1],
-['WatchHouse Tower Bridge','37 Shad Thames','4.5','約 200 則','精品咖啡、可頌類麵包','07:00 開，空間漂亮','在塔橋南岸，離倫敦塔 12 分鐘，價格略高',TA+'g186338-d10532763-Reviews-WatchHouse_Tower_Bridge-London_England.html'],
-['Nora Cafe','9 Wentworth Street','4.9','約 530 則','breakfast hash、全套英式早餐','06:30 開，服務和性價比都是 4.8','要在 Liverpool Street 站下車，走到倫敦塔 12 分鐘',TA+'g186338-d19982460-Reviews-Nora_Cafe-London_England.html']],
-'午餐':[['Padella','6 Southwark Street','4.3','約 1,540 則','胡椒起司手工粗麵 £13.50','現做義大利麵，餐點分數 4.6','不收訂位，要線上排隊，15:45 後休息',TA+'g186338-d10165006-Reviews-Padella-London_England.html',1],
-['Kappacasein Dairy','波羅市場攤位','4.5','約 100 則','烤起司三明治、融化起司馬鈴薯','最常被推薦的攤位之一','每攤營業日不同',TA+'g186338-d8262373-Reviews-Kappacasein_Dairy-London_England.html'],
-['Wright Brothers Borough','11 Stoney Street','4.4','約 1,340 則','生蠔、整條鰈魚','市場旁坐著吃海鮮，服務細心','性價比 3.9，一般時段偏貴',TA+'g186338-d887068-Reviews-Wright_Brothers_Borough-London_England.html']],
-'晚餐':[['BAO Soho','53 Lexington Street','4.2','約 990 則','經典刈包、台式炸雞','餐點評分 4.4','份量小，偏貴',TA+'g186338-d7999757-Reviews-or30-BAO_Soho-London_England.html',1],
-['Poppies Fish & Chips Soho','55–59 Old Compton Street','3.9','約 850 則','炸魚薯條','復古裝潢，魚的評價不錯','偏貴，薯條評價不一',TA+'g186338-d27710737-Reviews-Poppies_Fish_Chips_Soho-London_England.html'],
-['The Clachan','34 Kingly Street','4.4','約 1,480 則','牛肉麥酒派','就在 Liberty 後面，老酒吧裝潢漂亮','忙時上菜慢，結帳看一下服務費',TA+'g186338-d1044010-Reviews-The_Clachan-London_England.html']]}},
+f:{'早餐':[['Devine Restaurant Coffee Bar','19 Vine Street','5.0','約 2,130 則','全套英式早餐 £9|Full English、加量版 £12|Full Monty、薯餅|Hash browns','07:00 開，目前是 Tripadvisor 倫敦第一名','座位擠，尖峰要等位',TA+'g186338-d13082910-Reviews-Devine_Restaurant_Coffee_Bar-London_England.html',1],
+['WatchHouse Tower Bridge','37 Shad Thames','4.5','約 200 則','酪梨蛋吐司|Avocado & eggs on toast、荳蔻捲|Cardamom bun、義式濃縮|Espresso','07:00 開，空間漂亮','在塔橋南岸，離倫敦塔 12 分鐘，價格略高',TA+'g186338-d10532763-Reviews-WatchHouse_Tower_Bridge-London_England.html'],
+['Nora Cafe','9 Wentworth Street','4.9','約 530 則','薯餅早餐盤|Breakfast hash、全套英式早餐|Full English','06:30 開，服務和性價比都是 4.8','要在 Liverpool Street 站下車，走到倫敦塔 12 分鐘',TA+'g186338-d19982460-Reviews-Nora_Cafe-London_England.html']],
+'午餐':[['Padella','6 Southwark Street','4.3','約 1,540 則','胡椒起司手工粗麵 £13.50|Pici cacio e pepe、肉醬寬麵|Pappardelle','現做義大利麵，餐點分數 4.6','不收訂位，要線上排隊，15:45 後休息',TA+'g186338-d10165006-Reviews-Padella-London_England.html',1],
+['Kappacasein Dairy','波羅市場攤位','4.5','約 100 則','烤起司三明治|Cheese toastie、融化起司馬鈴薯|Raclette','最常被推薦的攤位之一','每攤營業日不同',TA+'g186338-d8262373-Reviews-Kappacasein_Dairy-London_England.html'],
+['Wright Brothers Borough','11 Stoney Street','4.4','約 1,340 則','生蠔|Oysters、半品脫鮮蝦|Half pint of prawns、整條鰈魚','市場旁坐著吃海鮮，服務細心','性價比 3.9，一般時段偏貴',TA+'g186338-d887068-Reviews-Wright_Brothers_Borough-London_England.html']],
+'晚餐':[['BAO Soho','53 Lexington Street','4.2','約 990 則','經典刈包|Classic Bao、台式炸雞|Fried chicken、好立克冰淇淋刈包|Horlicks ice cream bao','餐點評分 4.4','份量小，偏貴',TA+'g186338-d7999757-Reviews-or30-BAO_Soho-London_England.html',1],
+['Poppies Fish & Chips Soho','55–59 Old Compton Street','3.9','約 850 則','炸鱈魚薯條|Cod and chips、炸黑線鱈|Haddock、太妃糖布丁|Sticky toffee pudding','復古裝潢，魚的評價不錯','偏貴，薯條評價不一',TA+'g186338-d27710737-Reviews-Poppies_Fish_Chips_Soho-London_England.html'],
+['The Clachan','34 Kingly Street','4.4','約 1,480 則','牛肉麥酒派|Steak & ale pie、雞肉蘋果酒派|Chicken & cider pie','就在 Liberty 後面，老酒吧裝潢漂亮','忙時上菜慢，結帳看一下服務費',TA+'g186338-d1044010-Reviews-The_Clachan-London_England.html']]}},
 
 {id:'feb-17',n:'2/17',w:'星期三，倫敦近郊',t:'劍橋一日遊',s:'King\u0027s Cross 直達，快車 49 分鐘。今天中午起地鐵罷工，但去程和回程都不用搭地鐵。',
 warn:'劍橋站不能感應信用卡或 Oyster 進出。King\u0027s Cross 到劍橋這段一定要先買火車票。',
@@ -547,15 +551,15 @@ tl:[['約 08:30','從朋友家出門','公車 5 分鐘到 Harlesden，搭 Liones
 tr:['Lioness 是地上鐵，不在這次地鐵司機罷工範圍內。交通局公告 2/14 到 2/19 這條線正常，但會比較擠。','從 King\u0027s Cross 主車站上車，不要去旁邊 St Pancras 搭 Thameslink，那條線這週受南邊施工影響。','火車會先停 Cambridge South，不要下車，坐到 Cambridge。','£15.20 是指定班次的預售票，錯過要重買。想彈性就買離峰來回 £32.40，買之前確認 09:54 能不能用。'],
 tip:['撐篙價差很大：船公司 Scudamore\u0027s 官網成人 £41 起，代訂平台上別家的共乘船有 £15 起。先比價再訂。','不要跟 King\u0027s Parade 路邊拉客的人買撐篙票，那是違法的。','河上很冷，戴手套和毛帽。船上多半有毛毯。','Fitzbillies 的 Chelsea bun 很有名，但 Tripadvisor 只有 3.6，外帶一個嚐鮮就夠。'],
 bk:'下大雨：撐篙改成多逛博物館。Lioness 線臨時停駛：在 Euston 搭 18 路公車到 Harlesden 一帶，再轉一班公車，約 1 小時。',
-f:{'早餐':[['Pinner Cafe','44 Chalton Street, London','4.8','約 90 則','早餐三明治','就在走去 King\u0027s Cross 的路上，服務和性價比都是 4.9','評論數少',TA+'g186338-d3952740-Reviews-Pinner_Cafe-London_England.html',1],
-['Double Six','66 Eversholt Street, London','4.6','約 180 則','全套英式早餐、煎蘑菇','Euston 站走 1 分鐘，上菜快又便宜','傳統小店，氣氛分數 3.9',TA+'g186338-d2509966-Reviews-Double_Six-London_England.html'],
-['Blue River Cafe','44 Northdown Street, London','4.7','約 110 則','全套英式早餐','07:00 開，服務和性價比都是 4.8','在 King\u0027s Cross 站另一邊，走回車站 5 分鐘',TA+'g186338-d2369427-Reviews-Blue_River_Cafe-London_England.html']],
-'午餐':[['Bread & Meat','Bene\u0027t Street, Cambridge','4.6','餐點分數，約 1,070 則','義式烤豬肉三明治 Porchetta、Philly cheesesteak','服務和性價比都有 4.7','店很小，尖峰要排隊',TA+'g186225-d7187574-Reviews-Bread_Meat-Cambridge_Cambridgeshire_England.html',1],
-['The Cambridge Chop House','1 King\u0027s Parade, Cambridge','4.3','約 2,300 則','牛排、牛肉麥酒派','正對國王學院，適合坐下來吃','偏貴，忙時上菜慢',TA+'g186225-d1399981-Reviews-The_Cambridge_Chop_House-Cambridge_Cambridgeshire_England.html'],
-['The Eagle','8 Bene\u0027t Street, Cambridge','4.0','約 2,950 則','Eagle\u0027s DNA 啤酒、漢堡','宣布發現 DNA 的老酒吧，有二戰飛官簽名天花板','餐點只有 3.7，去感受氣氛就好',TA+'g186225-d1629033-Reviews-Eagle-Cambridge_Cambridgeshire_England.html']],
-'晚餐':[['Harry\u0027s King\u0027s Cross','3 King\u0027s Boulevard, London','4.4','約 480 則','義大利麵、披薩','車站旁，週三開到半夜，回來晚也吃得到','評價兩極，忙時上菜慢',TA+'g186338-d33237780-Reviews-Harry_s_King_s_Cross-London_England.html',1],
-['Caravan King\u0027s Cross','1 Granary Square, London','3.9','約 1,890 則','labneh 優格起司、分享小盤','倉庫改建，氣氛分數 4.2','有人嫌貴、上菜慢',TA+'g186338-d3446655-Reviews-Caravan_King_s_Cross-London_England.html'],
-['The Parcel Yard','King\u0027s Cross 站內, London','3.9','約 1,270 則','肉派配馬鈴薯泥、炸魚薯條','下火車就到，不用再走','餐點溫度和速度不穩',TA+'g186338-d2690666-Reviews-The_Parcel_Yard_King_s_Cross-London_England.html']]}},
+f:{'早餐':[['Pinner Cafe','44 Chalton Street, London','4.8','約 90 則','招牌早餐盤|Pinner Breakfast、早餐三明治|Breakfast sandwich','就在走去 King\u0027s Cross 的路上，服務和性價比都是 4.9','評論數少',TA+'g186338-d3952740-Reviews-Pinner_Cafe-London_England.html',1],
+['Double Six','66 Eversholt Street, London','4.6','約 180 則','全套英式早餐|Full English、培根三明治|Bacon sandwich、煎蘑菇|Mushrooms','Euston 站走 1 分鐘，上菜快又便宜','傳統小店，氣氛分數 3.9',TA+'g186338-d2509966-Reviews-Double_Six-London_England.html'],
+['Blue River Cafe','44 Northdown Street, London','4.7','約 110 則','全套英式早餐|Full English','07:00 開，服務和性價比都是 4.8','在 King\u0027s Cross 站另一邊，走回車站 5 分鐘',TA+'g186338-d2369427-Reviews-Blue_River_Cafe-London_England.html']],
+'午餐':[['Bread & Meat','Bene\u0027t Street, Cambridge','4.6','餐點分數，約 1,070 則','烤豬肉三明治|Porchetta、肉汁起司薯條|Poutine、費城牛肉起司三明治|Philly cheesesteak','服務和性價比都有 4.7','店很小，尖峰要排隊',TA+'g186225-d7187574-Reviews-Bread_Meat-Cambridge_Cambridgeshire_England.html',1],
+['The Cambridge Chop House','1 King\u0027s Parade, Cambridge','4.3','約 2,300 則','牛排|Steak、太妃糖布丁|Sticky toffee pudding、牛肉麥酒派|Steak & ale pie','正對國王學院，適合坐下來吃','偏貴，忙時上菜慢',TA+'g186225-d1399981-Reviews-The_Cambridge_Chop_House-Cambridge_Cambridgeshire_England.html'],
+['The Eagle','8 Bene\u0027t Street, Cambridge','4.0','約 2,950 則','炸魚薯條|Fish and chips、DNA 啤酒|Eagle\u0027s DNA、太妃糖布丁|Sticky toffee pudding','宣布發現 DNA 的老酒吧，有二戰飛官簽名天花板','餐點只有 3.7，去感受氣氛就好',TA+'g186225-d1629033-Reviews-Eagle-Cambridge_Cambridgeshire_England.html']],
+'晚餐':[['Harry\u0027s King\u0027s Cross','3 King\u0027s Boulevard, London','4.4','約 480 則','松露義大利麵|Truffle tagliolini、龍蝦餃|Lobster ravioli、手工披薩|Pizza','車站旁，週三開到半夜，回來晚也吃得到','評價兩極，忙時上菜慢',TA+'g186338-d33237780-Reviews-Harry_s_King_s_Cross-London_England.html',1],
+['Caravan King\u0027s Cross','1 Granary Square, London','3.9','約 1,890 則','墨西哥辣椒玉米麵包|Jalapeño cornbread、起司玉米粥|Grits、披薩|Pizza','倉庫改建，氣氛分數 4.2','有人嫌貴、上菜慢',TA+'g186338-d3446655-Reviews-Caravan_King_s_Cross-London_England.html'],
+['The Parcel Yard','King\u0027s Cross 站內, London','3.9','約 1,270 則','炸魚薯條|Fish and chips、肉派配薯泥|Pie and mash','下火車就到，不用再走','餐點溫度和速度不穩',TA+'g186338-d2690666-Reviews-The_Parcel_Yard_King_s_Cross-London_England.html']]}},
 
 {id:'feb-18',n:'2/18',w:'星期四，回巴黎',t:'大英博物館、Eurostar 回巴黎',s:'早上直接帶行李出門，寄在 St Pancras 再去玩，不用再跑回朋友家。今晚一定要回到巴黎。',
 warn:'不要留到 2/19 早上才從倫敦出發。長榮 10:20 就關櫃，火車只要誤點就會錯過回台北的班機。',
@@ -573,15 +577,15 @@ tl:[['約 08:30','帶行李離開朋友家','公車到 Harlesden，搭 Lioness �
 tr:['罷工到中午結束，但 11 月那次影響到傍晚。今天全天都用 Overground、公車和走路。','RER B 平日 22:45 後施工停駛，一定要在那之前上車。','Roissypôle 的 Pullman、Novotel、ibis、ibis Styles、Hilton 都在 RER 站步行範圍內。','Eurostar 官網已公告 2/8 到 3/21 有取消班次，查到的都是布魯塞爾到巴黎，倫敦線不在裡面。'],
 tip:['今晚把退稅品集中在一個袋子，明天蓋完章再放進託運行李。','英國買的茶和餅乾可以帶進法國，肉類和乳製品不行。有肉或起司的晚餐，在車上吃完再下車。'],
 bk:'Eurostar 取消：馬上改訂今晚倫敦飛戴高樂機場的班機。早上起晚了：跳過大英圖書館，不要壓縮報到時間。',
-f:{'早餐':[['Sandwich Street Kitchen','Sinclair House, Hastings Street','4.7','約 210 則','Biscoff 法式吐司、香脆班尼迪克蛋','餐點分數 4.9，份量大','人多時要排隊，趕時間就換一間',TA+'g186338-d11915993-Reviews-Sandwich_Street_Kitchen-London_England.html',1],
-['Half Cup','100–102 Judd Street','4.4','約 410 則','水波蛋配鮭魚或火腿、薯餅','車站走 5 分鐘，平日 08:00 開','店不大，晚到要等',TA+'g186338-d7355954-Reviews-Half_Cup-London_England.html'],
-['Salt & Pepper','5 Bloomsbury Street','4.5','約 640 則','培根蛋三明治','離大英博物館最近，每天 07:00 開','簡單小店，氣氛分數 4.1',TA+'g186338-d6352741-Reviews-Salt_Pepper-London_England.html']],
-'午餐':[['Bloomsbury Street Kitchen','9–13 Bloomsbury Street','4.8','約 1,250 則','地中海加日式的分享小盤','離大英博物館約 5 分鐘，評價很穩','有人覺得份量小',TA+'g186338-d17763477-Reviews-Bloomsbury_Street_Kitchen-London_England.html',1],
-['Abeno','47 Museum Street','4.4','約 590 則','桌邊現煎大阪燒','家庭經營，評論說很道地','性價比 3.9，先訂位比較穩',TA+'g186338-d1010120-Reviews-Abeno-London_England.html'],
-['Fishoria Fish And Chips','52–54 New Oxford Street','4.7','約 520 則','炸鱈魚薯條、洋蔥圈','酥脆、份量大，服務親切','尖峰等比較久，品質偶爾不穩',TA+'g186338-d24085383-Reviews-Fishoria_Fish_And_Chips-London_England.html']],
-'車上晚餐':[['M&S Simply Food','St Pancras 車站 The Circle','','','沙拉、三明治、水果','06:00 開到 23:59','以冷食為主','https://www.marksandspencer.com/stores/st-pancras-rail-circle-simply-food-66',1],
-['Pret A Manger','St Pancras 車站','','','熱湯、三明治','有熱湯可以帶上車','查到的營業時間不一致，現場看','https://stpancras-highspeed.com/eat-drink/pret-a-manger/'],
-['Eurostar Café','車上餐車','','','冬天有熱食、熱飲','不用提前買，可以線上點餐、刷卡','選擇少，菜單每季換','https://www.eurostar.com/uk-en/travel-info/eurostar-experience/food-on-board/eurostar-cafe']]}},
+f:{'早餐':[['Sandwich Street Kitchen','Sinclair House, Hastings Street','4.7','約 210 則','Biscoff 法式吐司|Biscoff French toast、厚鬆餅|Pancakes、香脆班尼迪克蛋|Crispy Benedict','餐點分數 4.9，份量大','人多時要排隊，趕時間就換一間',TA+'g186338-d11915993-Reviews-Sandwich_Street_Kitchen-London_England.html',1],
+['Half Cup','100–102 Judd Street','4.4','約 410 則','炸雞格子鬆餅|Chicken & waffle、薯餅班尼迪克蛋|Hash Benedict、Oreo 法式吐司|Oreo French toast','車站走 5 分鐘，平日 08:00 開','店不大，晚到要等',TA+'g186338-d7355954-Reviews-Half_Cup-London_England.html'],
+['Salt & Pepper','5 Bloomsbury Street','4.5','約 640 則','全套英式早餐|Full English、培根蛋三明治|Bacon & egg sandwich','離大英博物館最近，每天 07:00 開','簡單小店，氣氛分數 4.1',TA+'g186338-d6352741-Reviews-Salt_Pepper-London_England.html']],
+'午餐':[['Bloomsbury Street Kitchen','9–13 Bloomsbury Street','4.8','約 1,250 則','~牛肉薄切佐松露柚子醋|Beef tataki、黃尾鰤魚塔塔|Yellowtail tartare','離大英博物館約 5 分鐘，評價很穩','有人覺得份量小',TA+'g186338-d17763477-Reviews-Bloomsbury_Street_Kitchen-London_England.html',1],
+['Abeno','47 Museum Street','4.4','約 590 則','豬肉花枝蝦大阪燒|Tokyo Mix、培根起司大阪燒|Bacon & Cheese、炸牛肉塊|Beef karaage','家庭經營，評論說很道地','性價比 3.9，先訂位比較穩',TA+'g186338-d1010120-Reviews-Abeno-London_England.html'],
+['Fishoria Fish And Chips','52–54 New Oxford Street','4.7','約 520 則','炸鱈魚薯條|Cod & chips、洋蔥圈|Onion rings','酥脆、份量大，服務親切','尖峰等比較久，品質偶爾不穩',TA+'g186338-d24085383-Reviews-Fishoria_Fish_And_Chips-London_England.html']],
+'車上晚餐':[['M&S Simply Food','St Pancras 車站 The Circle','','','蝦仁美乃滋三明治|Prawn mayonnaise、凱薩雞肉三明治|Chicken Caesar','06:00 開到 23:59','以冷食為主','https://www.marksandspencer.com/stores/st-pancras-rail-circle-simply-food-66',1],
+['Pret A Manger','St Pancras 車站','','','~熱湯|Soup、三明治|Sandwich','有熱湯可以帶上車','查到的營業時間不一致，現場看','https://stpancras-highspeed.com/eat-drink/pret-a-manger/'],
+['Eurostar Café','車上餐車','','','~當季熱食|Hot dish、熱飲|Hot drink','不用提前買，可以線上點餐、刷卡','選擇少，菜單每季換','https://www.eurostar.com/uk-en/travel-info/eurostar-experience/food-on-board/eurostar-cafe']]}},
 
 {id:'feb-19',n:'2/19',w:'星期五',t:'退稅、搭機回台北',s:'11:20 從戴高樂機場第 1 航廈起飛，直飛 13 小時。',
 tl:[['約 07:45','從機場飯店出發','走到 CDGVAL 站，搭免費接駁電車到第 1 航廈。住市區的話要 07:00 前出門搭 RER B。'],
@@ -593,8 +597,8 @@ tl:[['約 07:45','從機場飯店出發','走到 CDGVAL 站，搭免費接駁電
 tr:['CDGVAL 每天 04:00 到隔天 01:00，免費。'],
 tip:['經濟艙基本票飛歐洲，每人可託運 2 件，每件 23 公斤。','基本票提早選位要付費，起飛前 48 小時開放線上報到時再選。'],
 bk:'退稅機台出現紅燈：到旁邊的海關櫃台，帶著商品、護照和登機證。',f:{'早餐':[
-['Cojean','戴高樂機場第 1 航廈 5 樓，安檢後','','','咖啡、輕食','退稅、託運都辦完再吃，最安心','官網沒寫清楚幾點開；沒查到評分','https://www.parisaeroport.fr/en/passengers/at-the-airport/bars-restaurants/restaurant/cdg?brandId=1719',1],
-['Brioche Dorée','戴高樂機場第 1 航廈，5 樓安檢前、4 樓安檢後','','','可頌加咖啡','安檢前後都有店','官網沒寫清楚幾點開；沒查到評分','https://www.parisaeroport.fr/en/passengers/at-the-airport/bars-restaurants/restaurant/cdg?brandId=37'],
+['Cojean','戴高樂機場第 1 航廈 5 樓，安檢後','','','~咖啡|Café、輕食|Salade','退稅、託運都辦完再吃，最安心','官網沒寫清楚幾點開；沒查到評分','https://www.parisaeroport.fr/en/passengers/at-the-airport/bars-restaurants/restaurant/cdg?brandId=1719',1],
+['Brioche Dorée','戴高樂機場第 1 航廈，5 樓安檢前、4 樓安檢後','','','~可頌|Croissant、咖啡|Café','安檢前後都有店','官網沒寫清楚幾點開；沒查到評分','https://www.parisaeroport.fr/en/passengers/at-the-airport/bars-restaurants/restaurant/cdg?brandId=37'],
 ['機場飯店早餐','','','','訂房時看有沒有含','07:45 出門前吃完','先問平日幾點開始','']]}}
 ];
 const city=d=>({'feb-4':'','feb-5':'','feb-11':'Reykjavik','feb-13':'','feb-14':'London','feb-15':'London','feb-16':'London','feb-17':'','feb-18':'London'}[d]??'Paris');
@@ -687,7 +691,20 @@ cone:'l:c16,11,8|m:M7 15h18l-9 15.500z|ds:M11.500 16.500l7 8M20.500 16.500l-7 8|
 dog:'l:M5.500 14h21a5 5 0 0 1 5 5q0 7-7 7h-17q-7 0-7-7a5 5 0 0 1 5-5z|m:M4 9.500h24a4.500 4.500 0 0 1 0 9H4a4.500 4.500 0 0 1 0-9z|ds:M5 14q2-3 4.400 0t4.400 0 4.400 0 4.400 0 4.400 0'};
 const ic=(k,c)=>`<svg class="ic${c?' '+c:''}" viewBox="0 0 32 32" aria-hidden="true">${K[k].split('|').map(p=>{const i=p.indexOf(':'),a=p.slice(0,i),v=p.slice(i+1);if(v[0]!=='c')return `<path class="${a}" d="${v}"/>`;const q=v.slice(1).split(',');return `<circle class="${a}" cx="${q[0]}" cy="${q[1]}" r="${q[2]}"/>`}).join('')}</svg>`;
 const T={2:'plane train bag cup fork lamp palace church dome wine moon',3:'cup church mask fork tree pyramid wine moon',4:'door cup train church village fork clock church train museum2 wine moon',5:'door cup train bus pin castle lamp fork cam bus train wine moon',6:'door heart dome paint fork lamp tree wine bag',7:'door bag cup train people pass plane hot wine aur',8:'mount geyser fall wave bed',9:'mount fork ice jeep bed',10:'gem fork fall fall bed',11:'paw hot village wine',12:'door tax plane fork tower ramen boat spark',13:'door palace tree fork crown train shop wine',14:'cup bag pass train fork home ben wine moon',15:'door cup guard tree fork church museum wine music moon',16:'door cup castle bridge fork dome sun shop wine moon',17:'door cup train bus church fork punt book museum music train wine moon',18:'door bag cup museum fork book shop pass train bag bed',19:'door tax pass cup plane home'};
-const F={2:['egg pan cro','fish crepe pita','cheese crepe soup'],3:['cro egg cro','cloche cloche bread','leg ramen soup'],4:['cro cup cup','cloche cloche fish','soup cloche fish'],5:['bread cro cup','leg burger cloche','crepe crepe cheese'],6:['bread cro cake','egg crepe steak','pizza steak leg'],7:['bread cup cup'],11:['roll cone dog'],13:['cloche cro egg','crepe fish egg','wine steak cloche'],14:['cloche sand leaf','curry burger steak','leg oyster pita'],15:['egg egg pan','chips chips pasta','steak oyster pasta'],16:['egg cup egg','pasta cheese oyster','bao chips pie'],17:['sand egg egg','sand steak burger','pizza cloche pie'],18:['egg egg sand','cloche pan chips','sand soup cup'],19:['cup cro cloche']};
+const F={2:['pan pan cro','pasta crepe pita','cheese crepe soup'],
+3:['roll egg cro','cake steak bread','leg ramen soup'],
+4:['cro cup cup','soup burger fish','soup leg leaf'],
+5:['bread cro cup','leg burger leg','crepe crepe cheese'],
+6:['bread cro bread','egg crepe steak','pasta steak leg'],
+7:['roll cake cup'],
+11:['roll cone dog'],
+13:['cloche cro cup','crepe fish egg','pie steak oyster'],
+14:['cloche sand leaf','curry burger steak','leg fish bread'],
+15:['egg egg pan','chips chips pasta','steak oyster pasta'],
+16:['egg cup egg','pasta cheese oyster','bao chips pie'],
+17:['sand egg egg','sand steak chips','pizza cloche chips'],
+18:['egg pan sand','cloche pan chips','sand soup cup'],
+19:['cup cro cloche']};
 const TI={t0:'train',t1:'bus',e1:'pass',e2:'train',t9:'people',h1:'home',b1:'bag',e3:'bed',t2:'pyramid',t3:'church',t4:'mask',t5:'museum2',t6:'palace',t7:'train',e4:'castle',e7:'train',e6:'church',e5:'sun',t8:'fork',t10:'church',x1:'alert'};
 const CI=['pyramid church mask museum2 palace castle bus clock metro','pass castle church metro train church'],QI=['metro ticket train metro train train alert pass','people train home'];
 const MI={'早餐':'cup','午餐':'fork','晚餐':'wine','車上晚餐':'train'};
@@ -719,10 +736,10 @@ const pic=d=>`<svg viewBox="0 0 240 262" preserveAspectRatio="xMidYMax slice" ar
 const li=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
 const box=(k,t,h)=>`<section><h3>${ic(k)}${t}</h3>${h}</section>`;
 const OFF=/marksandspencer|stpancras-|eurostar|relaisdelentrecote|garesetconnexions|sncf-connect|parisaeroport/,
-rev=q=>'https://www.google.com/search?hl=zh-TW&q='+encodeURIComponent(q+' 評論'),
 town=(d,m)=>({'feb-4':m==='午餐'?'Rouen':'Paris','feb-5':m==='午餐'?'Le Mont-Saint-Michel':'Paris','feb-13':m==='晚餐'?'Paris':'Versailles','feb-14':m==='早餐'?'Paris':'London','feb-19':'CDG Airport Terminal 1'}[d]??city(d)),
 place=(r,d,m)=>[r[0],r[1].split('，')[0].replace('瑪黑區','Le Marais').replace(/\s*\d*\s*[\u3400-\u9fff].*$/,'').trim(),town(d,m)].filter(Boolean).join(' ');
-const food=(r,d,m,k)=>`<article class="r${r[8]?' top':''}">${r[8]?'<span class="pick">首選</span>':''}<div class="hn"><div class="dish">${ic(k)}</div><div><h4>${r[0]}</h4>${r[1]?`<p class="ad">${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${ic('star')}${r[2]}</b><small>${r[3]}</small></div>`:''}</div><p class="k"><b>點</b><span>${r[4]}</span></p><p class="k g"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]?`<div class="ln">${r[1]==='車上餐車'?'':(r[2]||!OFF.test(r[7])?`<a href="${rev(place(r,d,m))}">${ic('chat')}評論和照片</a>`:'')+`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`;
+const rec=t=>{const own=t[0]==='~';if(!t.includes('|'))return `<p class="rec">${t}</p>`;return `<div class="rec"><b>${ic(own?'fork':'heart')}${own?'可以點':'網路推薦點'}</b><ul>${t.replace('~','').split('、').map(x=>{const [z,o]=x.split('|');return `<li>${z}${o?` <small translate="no">${o}</small>`:''}</li>`}).join('')}</ul></div>`};
+const food=(r,d,m,k)=>`<article class="r${r[8]?' top':''}">${r[8]?'<span class="pick">首選</span>':''}<div class="hn"><div class="dish">${ic(k)}</div><div><h4>${r[0]}</h4>${r[1]?`<p class="ad">${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${/^\d/.test(r[2])?ic('star'):''}${r[2]}</b><small>${r[3]}</small></div>`:''}</div>${rec(r[4])}<p class="k g"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`;
 $('nav').innerHTML='<a class="p" href="#todo">訂票<small>清單</small></a>'+D.map(d=>`<a class="${leg(d)}" href="#${d.id}">${d.n}<small>${d.w.slice(1,3).replace('期','週')}</small></a>`).join('');
 $('days').innerHTML=D.map(d=>{const n=+d.id.slice(4),t=T[n].split(' ');return `<section class="${leg(d)}" id="${d.id}"><div class="hd"><div class="in"><div class="tx"><span class="num">${d.n}</span><p class="wk">${d.w}</p><h2>${d.t}</h2></div>${pic(d)}</div></div>
 <div class="bd"><div class="in"><p class="lead">${d.s}</p>${d.warn?`<div class="warn">${ic('alert')}<p><b>注意：</b>${d.warn}</p></div>`:''}
