@@ -164,7 +164,7 @@ button,input{font:inherit;color:inherit}
 <div class="pad"><div id="next"></div><a class="left" href="#lists" id="left"></a>
 <div class="find"><input type="search" id="q" placeholder="找景點、餐廳或小店" aria-label="找景點、餐廳或小店" autocomplete="off" enterkeyhint="search"></div><div class="hits" id="hits" hidden></div>
 <h2 class="t">每天一張郵票</h2><p>點一張，就會打開那天的行程。</p><div id="alb"></div>
-<h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 113 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
+<h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 130 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
 </div>
 <div class="view" id="day" hidden>
 <nav class="bar" aria-label="日期"><div class="pills" id="pills"></div></nav>
@@ -978,6 +978,26 @@ const PH={"w_t1gate":["第 1 航廈的 CDGVAL 入口","50% 40%",820,615],
 "w_versg":["Versailles Château Rive Gauche 車站","50% 70%",820,615],
 "w_versgate":["凡爾賽車站的驗票閘門","50% 55%",820,615],
 "w_rennes":["雷恩車站北側廣場","50% 45%",820,565],
+"palroyal":["皇家宮殿花園的噴水池","50% 55%",820,614],
+"vivienne":["薇薇安拱廊的馬賽克地板","50% 60%",820,615],
+"shakes":["莎士比亞書店","50% 50%",820,547],
+"aitre":["聖馬克盧墓園庭院的木架房屋","50% 50%",820,615],
+"mbarouen":["魯昂美術館","50% 50%",820,615],
+"moulin":["紅磨坊","50% 40%",820,806],
+"bonmarche":["樂蓬馬歇百貨","50% 50%",820,574],
+"sulpice":["聖許畢斯教堂的塔樓","50% 30%",547,820],
+"canal":["凡爾賽大運河","50% 50%",820,547],
+"horseg":["騎兵衛隊","50% 45%",820,545],
+"tate":["泰晤士河畔的泰特現代美術館","55% 50%",820,547],
+"onenew":["One New Change 購物中心","50% 50%",820,547],
+"leaden":["利德賀市場","50% 50%",820,547],
+"s_stohrer":["Stohrer 甜點店","50% 50%",820,615],
+"s_herme":["Pierre Hermé 的甜點","50% 50%",820,543],
+"s_fitzb":["Fitzbillies 的 Chelsea bun","50% 50%",820,588],
+"s_bonus":["Bónus 超市的小豬招牌","50% 50%",820,615],
+"s_fortnum":["Fortnum &amp; Mason 本店","50% 30%",663,820],
+"s_hamleys":["Hamleys 玩具店","50% 50%",820,615],
+"s_jsmith":["James Smith &amp; Sons 雨傘店","50% 50%",820,615],
 "vosges":["孚日廣場的紅磚樓與噴泉","50% 45%",820,547],
 "vosges2":["孚日廣場的草坪與步道","50% 40%",820,547],
 "cityhall":["巴黎市政廳正面","50% 45%",820,653],
@@ -1101,7 +1121,7 @@ const PH={"w_t1gate":["第 1 航廈的 CDGVAL 入口","50% 40%",820,615],
 "bl":["大英圖書館廣場","50% 50%",820,615],
 "eva":["長榮航空波音 777 起飛","50% 50%",900,591],
 "eva2":["長榮航空客機在藍天中","50% 50%",820,513]};
-const TP={"2":{"5":["vosges"],"6":["cityhall","stlouis"],"7":["notredame"],"8":["stmichel"]},"3":{"1":["chapelle"],"2":["garnier"],"3":["lafayette"],"5":["tuileries","concorde"],"6":["louvre"]},"4":{"3":["rouen"],"4":["maclou","damiette"],"7":["gros2"],"8":["jeanne"],"11":["orsay"]},"5":{"5":["abbaye"],"6":["wall","rue"],"8":["msm2"]},"6":{"1":["jetaime"],"2":["sacre"],"3":["tertre","tertre2"],"7":["germain"],"8":["luxem"]},"7":{"7":["lagoon"],"9":["aurora"]},"8":{"0":["thing"],"1":["geyser2"],"2":["gullfoss"],"3":["reynis"]},"9":{"0":["vestra"],"1":["hofn"],"2":["jokul"],"3":["cave2"]},"10":{"0":["diamond"],"1":["jokul3"],"2":["skoga"],"3":["selja"]},"11":{"0":["husky"],"1":["sky"],"2":["rainbow","reyk"]},"12":{"4":["arc"]},"13":{"1":["versailles"],"2":["vgarden"],"4":["gtrianon","ptrianon"],"6":["eiffel2"],"8":["boat"]},"14":{"4":["kx"],"6":["ben2","eye"],"7":["soho"]},"15":{"2":["guard2"],"3":["jpark"],"5":["abbey"],"7":["trafalgar","gallery"],"8":["covent"],"9":["palace"]},"16":{"2":["tol"],"3":["tbridge"],"4":["borough"],"6":["mbridge","stpaul"],"9":["skyg"],"10":["liberty"]},"17":{"4":["kings"],"5":["trinity"],"7":["punt"],"8":["fitz"],"9":["kings3"]},"18":{"3":["bm2"],"5":["bl","p934"]},"19":{"4":["eva2"]}},
+const TP={"2":{"5":["vosges"],"6":["cityhall","stlouis"],"7":["notredame"],"8":["shakes","stmichel"]},"3":{"1":["chapelle"],"2":["garnier"],"3":["lafayette"],"5":["tuileries","concorde"],"6":["louvre"],"7":["palroyal","vivienne"]},"4":{"3":["rouen"],"4":["maclou","aitre"],"7":["gros2"],"8":["jeanne"],"11":["orsay"],"6":["mbarouen"]},"5":{"5":["abbaye"],"6":["wall","rue"],"8":["msm2"]},"6":{"1":["jetaime"],"2":["sacre"],"3":["tertre","tertre2"],"7":["germain","sulpice"],"8":["luxem"],"5":["moulin"],"6":["bonmarche"]},"7":{"7":["lagoon"],"9":["aurora"]},"8":{"0":["thing"],"1":["geyser2"],"2":["gullfoss"],"3":["reynis"]},"9":{"0":["vestra"],"1":["hofn"],"2":["jokul"],"3":["cave2"]},"10":{"0":["diamond"],"1":["jokul3"],"2":["skoga"],"3":["selja"]},"11":{"0":["husky"],"1":["sky"],"2":["rainbow","reyk"]},"12":{"4":["arc"]},"13":{"1":["versailles"],"2":["vgarden"],"4":["gtrianon","ptrianon"],"6":["eiffel2"],"8":["boat"],"3":["canal"]},"14":{"4":["kx"],"6":["ben2","eye"],"7":["soho"]},"15":{"2":["guard2"],"3":["jpark"],"5":["abbey"],"7":["trafalgar","gallery"],"8":["covent"],"9":["palace"],"6":["horseg"]},"16":{"2":["tol"],"3":["tbridge"],"4":["borough"],"6":["mbridge","stpaul"],"9":["skyg"],"10":["liberty"],"5":["tate"],"7":["onenew"],"8":["leaden"]},"17":{"4":["kings"],"5":["trinity"],"7":["punt"],"8":["fitz"],"9":["kings3"]},"18":{"3":["bm2"],"5":["bl","p934"]},"19":{"4":["eva2"]}},
 SP={"2":["vosges2","notredame2"],"3":["chapelle2","garnier2","lafayette2","louvre2"],"4":["rouen2","market","orsay2"],"5":["sheep"],"6":["jetaime2","sacre2","luxem2"],"7":["lagoon2"],"8":["thing2","geysir","reynis2"],"9":["vestra2","jokul2"],"10":["diamond2","skoga2"],"11":["hallgrim"],"12":["arc2","eiffel"],"13":["mirrors"],"14":["ben"],"15":["buck","abbey2"],"16":["raven","tbridge2"],"17":["vault","math"],"18":["rosetta"]},
 HP={"2":"notredame2","3":"louvre2","4":"gros","5":"msm","6":"sacre2","7":"lagoon2","8":"strokkur","9":"cave","10":"selja2","11":"rainbow2","12":"eiffel","13":"mirrors","14":"ben","15":"guard","16":"tbridge2","17":"kings2","18":"bm","19":"eva"};
 const $=i=>document.getElementById(i),map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
@@ -1145,7 +1165,16 @@ const way=g=>g?g.map(([t,st,lk])=>`<details class="way"><summary>${ic('cam')}<sp
 const spots=(n,s)=>s?`<div class="pl" translate="no">${s.split('・').map(x=>NOMAP.includes(x)?(x==='Blue Lagoon'?'':`<span>${x}</span>`):`<a href="${map((x+' '+(AT[x]??CT[n])).trim())}" aria-label="在地圖打開 ${x}">${ic('pin')}${x}</a>`).join('')}</div>`:'';
 const pics=a=>a?`<div class="ph n${a.length}">${a.map(k=>`<figure class="st">${img(k)}<figcaption>${PH[k][0]}</figcaption></figure>`).join('')}</div>`:'';
 // 店家照片：店名對應照片
-const RP={};
+const RP={'Stohrer':'s_stohrer',
+'À la Mère de Famille、Stohrer':'s_stohrer',
+'Shakespeare and Company':'shakes',
+'La Grande Épicerie de Paris':'bonmarche',
+'Pierre Hermé':'s_herme',
+'Bónus Hveragerði':'s_bonus',
+'Fortnum & Mason':'s_fortnum',
+'Fitzbillies':'s_fitzb',
+'Hamleys':'s_hamleys',
+'James Smith & Sons':'s_jsmith'};
 const VIEW={
 tl:d=>{const n=num(d),on=live(d);return `<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<span>${GO[n][i-1].replace(/^\S+ /,'')}</span></li>`:''}<li class="s${i===on?' on':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><time>${x[0]}${x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1]}</h3>${x[2]?`<p>${x[2]}</p>`:''}${way((WAY[n]||{})[i])}${spots(n,(LN[n]||[])[i])}${pics((TP[n]||{})[i])}</li>`).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
 eat:d=>Object.entries(d.f).map(([m,a],j)=>`<section class="meal"><h2>${m}<small>左右滑，共 ${a.length} 間</small></h2><div class="row" tabindex="0" aria-label="${m}的餐廳">${a.map((r,i)=>`<article class="r" id="eat-${j}-${i}">${r[8]?'<span class="pick">首選</span>':''}<header><div><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${r[2]}</b>${r[3]}</div>`:''}</header>${RP[r[0]]?pics([RP[r[0]]]):''}${rec(r[4])}<p class="k"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]||r[1]&&r[1]!=='車上餐車'?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`).join('')}</div></section>`).join(''),
