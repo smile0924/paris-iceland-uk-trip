@@ -164,7 +164,7 @@ button,input{font:inherit;color:inherit}
 <div class="pad"><div id="next"></div><a class="left" href="#lists" id="left"></a>
 <div class="find"><input type="search" id="q" placeholder="找景點、餐廳或小店" aria-label="找景點、餐廳或小店" autocomplete="off" enterkeyhint="search"></div><div class="hits" id="hits" hidden></div>
 <h2 class="t">每天一張郵票</h2><p>點一張，就會打開那天的行程。</p><div id="alb"></div>
-<h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 130 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
+<h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 142 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
 </div>
 <div class="view" id="day" hidden>
 <nav class="bar" aria-label="日期"><div class="pills" id="pills"></div></nav>
@@ -608,7 +608,7 @@ warn:'劍橋站不能感應信用卡或 Oyster 進出。King\u0027s Cross 到劍
 tl:[['約 08:30','從朋友家出門','公車 5 分鐘到 Harlesden，搭 Lioness 線 21 分鐘到 Euston。出站要感應，這段才算結束。'],
 ['約 09:15','外帶早餐，走到 King\u0027s Cross','走路約 15 分鐘，Pinner Cafe 就在路上。想坐下來吃，早半小時出門。'],
 ['09:54','King\u0027s Cross 搭 Great Northern 快車','10:43 到劍橋，單程 £15.20 起。沒趕上還有 10:24 和 10:54，都是 49 分鐘。09:35 是慢車，不要搭錯。',1],
-['約 11:00','進市中心','車站外搭 U 線公車，£3，最多 15 分鐘一班。走路約 25 分鐘。'],
+['約 11:00','進市中心','在車站外的 8 號站牌搭 U1 或 U2 公車，£3，最多 15 分鐘一班。走路約 25 分鐘。'],
 ['約 11:30','國王學院禮拜堂','£15.75 到 £17。看扇形拱頂和彩繪玻璃，約 1 小時。'],
 ['約 12:30','三一學院大門、市集廣場','從禮拜堂往北走約 5 分鐘，逛小店，再繞回來吃午餐。'],
 ['約 13:00','午餐','餐廳都在 King\u0027s Parade 和 Bene\u0027t Street，走路 5 分鐘內。'],
@@ -758,16 +758,23 @@ const SH={
 // 看照片走：[標題, [[照片, 看到什麼, 怎麼走]], [[參考文章, 網址]]]
 const WO=[['w_gnsign','藍色圓圈 B，旁邊有小飛機','跟著 RER B 走，過閘門。'],['w_rerscr','螢幕「B Nord」','看 Nord（往北）那一塊，選有寫 Aéroport Charles de Gaulle 2 的車。只寫 Mitry-Claye 的不到機場。右邊的數字是月台，照片上是 43。'],['w_gn43','43 號月台','上車前再看一次月台螢幕，確認有 Aéroport CDG 1。'],['w_cdg1p','站名「Aéroport Charles de Gaulle 1」','在這站下車，不要坐到 CDG 2。搭手扶梯上樓。']],
 WT=[['w_t3gate','「Terminals 1, 2」和 CDGVAL 標誌','從火車站大廳走進這個入口，免費。'],['w_t3t1','「CDGVAL Terminal 1」，箭頭往左下','跟 Terminal 1 的箭頭下樓。往 Terminal 2 的月台是反方向。'],['w_t1in','「Terminal 1」','坐 2 站到終點，沿著電動步道往下，走進第 1 航廈。']];
-const WAY={2:{1:[['第 1 航廈到住宿',[['w_t1gate','白色大看板「CDGVAL」，上方牌子寫 Gare（火車站）','領完行李出關後，跟著 CDGVAL 指標搭電梯往下。看到這個入口就走進去，搭斜坡電動步道上月台。免費，不用票。'],['w_t1plat','橘色的路線圖','這裡是起點站，來的車都能搭。坐 2 站，約 5 分鐘。第 1 站是停車場（Parking），先別下車。'],['w_t3wall','綠色的牆，寫著「Terminal 3 - Roissypole」','在這裡下車，不要坐到 Terminal 2。跟著 Sortie（出口）搭手扶梯上樓。'],['w_t3out','一排矮柱，外面是挑高的大廳','穿過矮柱就是火車站，站名叫 Aéroport Charles de Gaulle 1。手機有週票就直接刷進站，沒有就在售票機買機場單程票，每人 €14.90。'],['w_cdg1','藍色牌子「Tous les trains vont à Paris」','意思是這裡每班車都到巴黎。過閘門後下樓到這個月台。螢幕寫 Aéroport Charles de Gaulle 2 的是反方向。車門沒開就按門上的按鈕。'],['w_gn42','月台上方的「RER B」和 42 號','約 35 分鐘後到 Gare du Nord，下車的月台通常是這裡。票收好，轉地鐵還要再刷。'],['w_gnsign','橘色圓圈 5','搭手扶梯上樓，一路跟著橘色 5 走。藍色 2 和紫色 4 不要跟。'],['w_m5gate','箭頭往下的 Ⓜ 5','這就是 5 號線的閘門，刷同一張票進去。'],['w_m5dir','「Bobigny」和「Place d’Italie」兩個方向','走往 Place d’Italie 的月台，坐 3 站到 République。Bobigny 是反方向。'],['w_rep2','藍色牌子「Sortie 2 r. du Temple」','跟 2 號出口出站，住宿在這一側，走約 5 分鐘。']],[['小氣少年：CDGVAL 圖文','https://nicklee.tw/1109/paris-cdgval/'],['小氣少年：RER B 圖文','https://nicklee.tw/1110/cdg-to-city-rerb/']]],
-['手機買不到週票，在 Gare du Nord 辦卡',[['w_gnfoto','大頭照機「Photomaton」','沒帶照片就在這裡拍。卡片要貼一張約 2.5 × 3 公分的照片。'],['w_gnsell','藍綠色招牌「Tickets」的櫃台','跟櫃台說「Navigo Découverte, semaine, toutes zones」。卡 €5，週票 €33.40。旁邊的售票機買不到這張卡。']],[]]]},
-5:{3:[['雷恩車站到巴士站',[['w_rennes','北側出口外的廣場','下火車後走北側出口（Nord），出站右轉，跟著「Gare Routière」指標走到長途巴士站。月台號碼看現場螢幕。']],[]]]},
-7:{3:[['Gare du Nord 到第 1 航廈',[...WO,...WT],[]]]},
-13:{5:[['凡爾賽搭 RER C 到鐵塔',[['w_versg','站名「Versailles Château Rive Gauche」','凡爾賽有三個車站，認明這個名字，離宮殿最近。'],['w_versgate','驗票閘門','這裡是起點站，每班都往巴黎。在 Champ de Mars – Tour Eiffel 下車。']],[]]]},
-14:{2:[['在 Gare du Nord 找 Eurostar',[['w_gnhall','大廳上方的二樓陽台','Eurostar 在二樓。手扶梯在 17 號月台對面，電梯在 9、10 號月台對面。'],['w_london','英國國旗','沿著二樓陽台走到底就是報到入口。照片比較舊，官網說現在的牌子寫「Hall 2」，一樣認英國國旗。']],[]]],
-5:[['St Pancras 走到 Euston 搭車',[['w_wayout','黃字「Way out」','跟著 Way out 出站，走到 Euston Road 大馬路，右轉直走約 15 分鐘。'],['w_euston','「Euston」車站','進大廳看發車螢幕，找 Lioness 線往 Watford Junction 的車。'],['w_reader','黃色圓形感應器','進站、出站都要感應，每人固定用同一張卡。坐到 Harlesden 下車。']],[]]]},
-18:{7:[['在 St Pancras 找 Eurostar',[['w_spdep','「International Departures」','在下層商店街的中段，過票閘後是安檢和護照檢查。照片比較舊，招牌樣式可能不同。']],[]]],
-10:[['Gare du Nord 到機場飯店',WO,[]]]},
-19:{0:[['機場飯店到第 1 航廈',WT,[]]]}};
+const WAY={2:{1:[['第 1 航廈到住宿',[['w_t1gate','白色大看板「CDGVAL」，上方牌子寫 Gare（火車站）','領完行李出關後，跟著 CDGVAL 指標搭電梯往下。看到這個入口就走進去，搭斜坡電動步道上月台。免費，不用票。'],['w_t1plat','橘色的路線圖','這裡是起點站，來的車都能搭。坐 2 站，約 6 分鐘。第 1 站是停車場（Parking），先別下車。'],['w_t3wall','綠色的牆，寫著「Terminal 3 - Roissypole」','在這裡下車，不要坐到 Terminal 2。跟著 Sortie（出口）搭手扶梯上樓。'],['w_t3out','一排矮柱，外面是挑高的大廳','穿過矮柱就是火車站，站名叫 Aéroport Charles de Gaulle 1。手機有週票就直接刷進站，沒有就在售票機買機場單程票，每人 €14.90。'],['w_cdg1','藍色牌子「Tous les trains vont à Paris」','意思是這裡每班車都到巴黎。過閘門後下樓到這個月台。螢幕寫 Aéroport Charles de Gaulle 2 的是反方向。車門沒開就按門上的按鈕。'],['w_gn42','月台上方的「RER B」和 42 號','約 25 到 35 分鐘後到 Gare du Nord，下車的月台通常是這裡。票收好，轉地鐵還要再刷。'],['w_gnsign','橘色圓圈 5','搭手扶梯上樓，一路跟著橘色 5 走。藍色 2 和紫色 4 不要跟。'],['w_m5gate','箭頭往下的 Ⓜ 5','這就是 5 號線的閘門，刷同一張票進去。'],['w_m5dir','「Bobigny」和「Place d’Italie」兩個方向','走往 Place d’Italie 的月台，坐 3 站到 République。Bobigny 是反方向。'],['w_rep2','藍色牌子「Sortie 2 r. du Temple」','跟 2 號出口出站，住宿在這一側，走約 5 分鐘。']],[['巴黎機場官網：航廈接駁','https://www.parisaeroport.fr/en/passengers/transport-parking/shuttles-between-terminals/cdg'],['巴黎機場官網：RER B','https://www.parisaeroport.fr/en/passengers/transport-parking/public-transport-paris/rer-b/cdg'],['小氣少年：CDGVAL 圖文','https://nicklee.tw/1109/paris-cdgval/'],['小氣少年：RER B 圖文','https://nicklee.tw/1110/cdg-to-city-rerb/']]],
+['手機買不到週票，在 Gare du Nord 辦卡',[['w_gnfoto','大頭照機「Photomaton」','沒帶照片就在這裡拍。卡片要貼一張約 2.5 × 3 公分的照片。'],['w_gnsell','藍綠色招牌「Tickets」的櫃台','跟櫃台說「Navigo Découverte, semaine, toutes zones」。卡 €5，週票 €33.40。旁邊的售票機買不到這張卡。']],[['Île-de-France Mobilités：卡片哪裡買','https://www.iledefrance-mobilites.fr/en/aide-et-contacts/passe-navigo-decouverte/ou-puis-je-me-procurer-un-passe-navigo-decouverte-a-quel-prix']]]]},
+4:{2:[['Saint-Lazare 搭火車到魯昂',[['x_lup','螢幕上的「Rouen Rive Droite」','從地鐵上來會看到這排螢幕。找 08:40 往 Rouen Rive Droite，再搭手扶梯到最上層的月台。'],['x_lnor','「Départs Grandes Lignes」，22 到 27 號月台','諾曼第線幾乎都在 22 到 27 號月台，在車站最右邊。現在上月台前要先刷票過閘門。']],[['Show Me The Journey 車站指南','https://showmethejourney.com/train-travel-info/countries/france/cities/paris/rail-stations/paris-saint-lazare/'],['Seat61 車站指南','https://www.seat61.com/stations/paris-gare-st-lazare.htm'],['SNCF：諾曼第線','https://garesetconnexions.sncf/en/stations-services/paris-saint-lazare/services-shops/lignes-normandes-ticket-office']]]],
+10:[['Saint-Lazare 轉 12 號線',[['x_lmetro','綠色圓圈 12，箭頭往下','跟著 12 往下走，搭往 Mairie d’Issy 的車，坐到 Solférino。右邊的 3、9、14 是別條線。']],[['RATP：12 號線','https://www.ratp.fr/en/vos-lignes/metro/12']]]]},
+5:{2:[['Montparnasse 地鐵到月台',[['x_mhalls','「Halls 1, 2 &amp; 3 Grandes lignes」','從 4 號線出來，跟著 Grandes lignes（長途火車）搭手扶梯往上。不要走到寫 Île-de-France 的 Hall 4。'],['x_mboard','藍色螢幕「Départs」和「Hall 1」','找 06:45 往 Rennes 的車，看它在哪個 Hall、幾號月台（Voie）。'],['x_mh2','黑色立牌「Hall 2」','OUIGO 常從 Hall 2 上車。螢幕寫 Hall 2 的話，沿 24 號月台旁邊的通道走過去，帶行李也好走。']],[['SNCF：怎麼到 Hall 2','https://www.garesetconnexions.sncf/fr/gares-services/actualites/comment-vous-rendre-au-hall-2-gare-montparnasse?language=en'],['OUIGO 官網','https://www.ouigo.com/en/paris-montparnasse-station-fr'],['SNCF 車站資訊','https://www.garesetconnexions.sncf/en/stations-services/paris-montparnasse/pratical-info']]]],
+3:[['雷恩車站到巴士站',[['w_rennes','北側出口外的廣場','下火車後走北側出口（Sortie Nord），出站右轉，跟著「Gare Routière」指標走到長途巴士站。站台號碼看現場螢幕。']],[['Keolis 巴士手冊','https://www.saint-malo-tourisme.com/app/uploads/saint-malo-tourisme/2025/11/Brochure-DMSM-9-NOV-25-MARS-26-page.pdf']]]],
+12:[['Montparnasse 走回地鐵',[['x_mmetro','大大的 Ⓜ 和紫色圓圈 4','跟箭頭往下走，搭 4 號線往 Porte de Clignancourt，坐到 Strasbourg–Saint-Denis。']],[['RATP：4 號線','https://www.ratp.fr/en/vos-lignes/metro/4']]]]},
+7:{3:[['Gare du Nord 到第 1 航廈',[...WO,...WT],[['巴黎機場官網：RER B','https://www.parisaeroport.fr/en/passengers/transport-parking/public-transport-paris/rer-b/cdg'],['巴黎機場官網：航廈接駁','https://www.parisaeroport.fr/en/passengers/transport-parking/shuttles-between-terminals/cdg']]]]},
+13:{0:[['Saint-Lazare 搭 L 線到凡爾賽',[['x_ll','L 線的火車','L 線通常在 1 到 4 號月台，以螢幕為準。選往 Versailles Rive Droite 的車，不要搭到往 Saint-Nom-la-Bretèche 的。']],[['凡爾賽宮官網：交通','https://en.chateauversailles.fr/plan-your-visit/practical-information'],['Transilien：L 線','https://www.transilien.com/fr/lignes/rer-trains/ligne-L'],['Evous：月台分配','https://www.evous.fr/paris/Transports/Trains-Transiliens-Gares-SNCF-a-Paris-et-en-Ile-de-France/La-Gare-Saint-Lazare-a-Paris-acces-stationnement-services-hebergement,1188597/']]]],
+5:[['凡爾賽搭 RER C 到鐵塔',[['w_versg','站名「Versailles Château Rive Gauche」','凡爾賽有三個車站，認明這個名字，離宮殿最近，走約 10 分鐘。'],['w_versgate','驗票閘門','這裡是起點站，每班都往巴黎。在 Champ de Mars – Tour Eiffel 下車。']],[['凡爾賽宮官網：車站','https://bienvenue.chateauversailles.fr/en/overview/train-stations/15_versailles-chateau-rive-gauche-station']]]]},
+14:{2:[['在 Gare du Nord 找 Eurostar',[['w_gnhall','大廳上方的二樓陽台','Eurostar 在二樓。手扶梯在 17 號月台對面，電梯在 9、10 號月台對面。'],['w_london','英國國旗','上樓後沿著陽台走過半個車站，入口大約在 3 號月台上方。照片比較舊，現在官網寫的名稱是 Hall 2。']],[['Eurostar 官網','https://www.eurostar.com/rw-en/travel-info/your-trip/stations/paris-gare-du-nord'],['Seat61 車站指南','https://www.seat61.com/stations/paris-gare-du-nord.htm']]]],
+5:[['St Pancras 走到 Euston 搭車',[['w_wayout','黃字「Way out」','跟著 Way out 出站，走到 Euston Road 大馬路，右轉直走約 15 分鐘。'],['w_euston','「Euston」車站','進大廳看發車螢幕，找 Lioness 線往 Watford Junction 的車。'],['w_reader','黃色圓形感應器','進站、出站都要感應，每人固定用同一張卡。坐到 Harlesden 下車。']],[['Show Me The Journey：站間走法','https://showmethejourney.com/travel-info-and-tips/how-to-travel-between-king-s-cross-and-other-london-stations/'],['TfL：感應付款','https://tfl.gov.uk/fares/how-to-pay-and-where-to-buy-tickets-and-oyster/pay-as-you-go/contactless-and-mobile-pay-as-you-go']]]]},
+17:{2:[['King’s Cross 搭火車到劍橋',[['x_kx','弧形的白色屋頂','這是車站西側的大廳，出發都從這裡走。'],['x_kxb','橘字的發車螢幕','找 09:54 往 Cambridge 的車。Great Northern 用 9 到 11 號月台，閘門在大廳最北邊，和 0 到 8 號月台分開。']],[['Show Me The Journey 車站指南','https://showmethejourney.com/train-travel-info/countries/great-britain/cities/london/rail-stations/london-kings-cross/'],['Network Rail 車站資訊','https://www.networkrail.co.uk/rail-travel/our-stations/london-kings-cross/']]]],
+10:[['劍橋車站搭車回倫敦',[['x_cam','螢幕上的「London Kings X」','找 19:13 往 London Kings X 的車，看 Plat 後面的月台號碼。去 Liverpool Street 的是別的車站，不要搭錯。']],[['Show Me The Journey：劍橋車站','https://showmethejourney.com/train-travel-info/countries/great-britain/cities/cambridge/rail-stations/cambridge/']]]]},
+18:{7:[['在 St Pancras 找 Eurostar',[['w_spdep','「International Departures」','在下層商店街的中段，從地鐵那頭走過來在右手邊。過票閘後是安檢和護照檢查。照片比較舊，招牌樣式可能不同。']],[['Eurostar 官網','https://www.eurostar.com/uk-en/travel-info/your-trip/stations/london-st-pancras-international'],['Seat61 車站指南','https://www.seat61.com/stations/london-st-pancras.htm']]]],
+10:[['Gare du Nord 到機場飯店',WO,[['巴黎機場官網：RER B','https://www.parisaeroport.fr/en/passengers/transport-parking/public-transport-paris/rer-b/cdg']]]]},
+19:{0:[['機場飯店到第 1 航廈',WT,[['巴黎機場官網：航廈接駁','https://www.parisaeroport.fr/en/passengers/transport-parking/shuttles-between-terminals/cdg']]]]}};
 const city=d=>({'feb-4':'','feb-5':'','feb-11':'Reykjavik','feb-13':'','feb-14':'London','feb-15':'London','feb-16':'London','feb-17':'','feb-18':'London'}[d]??'Paris');
 const K={
 cart:'ls:M3 5h4l3.500 14h14|m:M8.300 8.500H28.500l-3 9H10.600z|l:c12.500,25,2.600|l:c22.500,25,2.600',
@@ -998,6 +1005,28 @@ const PH={"w_t1gate":["第 1 航廈的 CDGVAL 入口","50% 40%",820,615],
 "s_fortnum":["Fortnum &amp; Mason 本店","50% 30%",663,820],
 "s_hamleys":["Hamleys 玩具店","50% 50%",820,615],
 "s_jsmith":["James Smith &amp; Sons 雨傘店","50% 50%",820,615],
+"r_as":["L'As du Fallafel 門口","50% 50%",820,615],
+"r_cochon":["Au Pied de Cochon 外觀","20% 60%",820,548],
+"r_dishoomk":["Dishoom King's Cross 的咖哩和香料飯","50% 60%",461,820],
+"r_dishoom":["Dishoom 的烤印度起司","50% 50%",820,615],
+"r_gg":["German Gymnasium 外觀","50% 50%",820,461],
+"r_regency":["Regency Café 外觀","50% 50%",820,461],
+"r_eagle":["The Eagle 的庭院座位","50% 50%",820,615],
+"s_nyd":["Neal's Yard Dairy 的起司","50% 50%",820,460],
+"s_cmarket":["劍橋市集","50% 50%",820,547],
+"s_marche":["凡爾賽 Notre-Dame 市場","50% 50%",820,615],
+"x_mhalls":["Montparnasse 地下層的「Halls 1, 2 et 3」牌子","50% 40%",820,615],
+"x_mboard":["Montparnasse 二樓月台前的發車螢幕","50% 50%",787,504],
+"x_mmetro":["Montparnasse 的地鐵指標","50% 50%",820,615],
+"x_lup":["Saint-Lazare 地下層入口","50% 50%",820,544],
+"x_lnor":["Saint-Lazare 的諾曼第線月台（2017 年拍）","50% 40%",820,615],
+"x_lmetro":["Saint-Lazare 的地鐵指標","30% 50%",768,497],
+"x_mh2":["Montparnasse 的 Hall 2","50% 45%",820,615],
+"x_kx":["King's Cross 的弧形屋頂大廳","50% 50%",820,461],
+"x_kxb":["King's Cross 的發車螢幕","60% 55%",604,820],
+"x_cam":["劍橋車站的發車螢幕（2014 年拍）","50% 35%",559,820],
+"x_ll":["Saint-Lazare 的 L 線月台（2017 年拍）","50% 55%",820,615],
+"r_museumt":["Museum Tavern 外觀","50% 50%",820,549],
 "vosges":["孚日廣場的紅磚樓與噴泉","50% 45%",820,547],
 "vosges2":["孚日廣場的草坪與步道","50% 40%",820,547],
 "cityhall":["巴黎市政廳正面","50% 45%",820,653],
@@ -1161,7 +1190,7 @@ let want=null;$('hits').addEventListener('click',e=>{const a=e.target.closest('a
 const CT={2:'Paris',3:'Paris',4:'Rouen',5:'',6:'Paris',7:'Paris',8:'Iceland',9:'Iceland',10:'Iceland',11:'Reykjavik',12:'Paris',13:'Versailles',14:'London',15:'London',16:'London',17:'Cambridge',18:'London',19:''},
 AT={'Gare Saint-Lazare':'Paris',"Musée d'Orsay":'Paris','Gare Montparnasse':'Paris','Gare du Nord':'Paris','Remparts':'Le Mont-Saint-Michel','Grande Rue':'Le Mont-Saint-Michel','Barrage':'Le Mont-Saint-Michel',"King's Cross Station":'London','Aéroport Charles de Gaulle':'','CDG Terminal 1':'','Galeries Lafayette Haussmann':'Paris','Palais Garnier':'Paris','Tour Eiffel':'Paris','Bateaux Parisiens':'Paris','Trocadéro':'Paris','Keflavíkurflugvöllur':'Iceland','Bláa lónið':'Iceland'},
 NOMAP=['Consignes','Aurora','Norðurljós','Blue Lagoon','Détaxe','PABLO','Choral Evensong','Punting on the River Cam','Blue Ice Cave'];
-const way=g=>g?g.map(([t,st,lk])=>`<details class="way"><summary>${ic('cam')}<span>看照片走<b>${t}</b></span><small>${st.length} 步</small></summary><ol>${st.map(([k,a,b])=>`<li><figure class="st">${img(k)}</figure><p class="see"><b>看到</b><span>${a}</span></p><p class="see"><b>怎麼走</b><span>${b}</span></p></li>`).join('')}</ol>${lk.length?`<p class="gn">想看更多步驟：${lk.map(([a,u])=>`<a href="${u}">${a}</a>`).join('、')}</p>`:''}</details>`).join(''):'';
+const way=g=>g?g.map(([t,st,lk])=>`<details class="way"><summary>${ic('cam')}<span>看照片走<b>${t}</b></span><small>${st.length} 步</small></summary><ol>${st.map(([k,a,b])=>`<li><figure class="st">${img(k)}</figure><p class="see"><b>看到</b><span>${a}</span></p><p class="see"><b>怎麼走</b><span>${b}</span></p></li>`).join('')}</ol>${lk.length?`<p class="gn">依據：${lk.map(([a,u])=>`<a href="${u}">${a}</a>`).join('、')}</p>`:''}</details>`).join(''):'';
 const spots=(n,s)=>s?`<div class="pl" translate="no">${s.split('・').map(x=>NOMAP.includes(x)?(x==='Blue Lagoon'?'':`<span>${x}</span>`):`<a href="${map((x+' '+(AT[x]??CT[n])).trim())}" aria-label="在地圖打開 ${x}">${ic('pin')}${x}</a>`).join('')}</div>`:'';
 const pics=a=>a?`<div class="ph n${a.length}">${a.map(k=>`<figure class="st">${img(k)}<figcaption>${PH[k][0]}</figcaption></figure>`).join('')}</div>`:'';
 // 店家照片：店名對應照片
@@ -1174,7 +1203,19 @@ const RP={'Stohrer':'s_stohrer',
 'Fortnum & Mason':'s_fortnum',
 'Fitzbillies':'s_fitzb',
 'Hamleys':'s_hamleys',
-'James Smith & Sons':'s_jsmith'};
+'James Smith & Sons':'s_jsmith',
+'Neal\u0027s Yard Dairy':'s_nyd',
+'Cambridge Market':'s_cmarket',
+'Marché Notre-Dame':'s_marche',
+'L\u0027As du Fallafel':'r_as',
+'Au Pied de Cochon':'r_cochon',
+'Dishoom King\u0027s Cross':'r_dishoomk',
+'Dishoom Covent Garden':'r_dishoom',
+'Dishoom Carnaby':'r_dishoom',
+'German Gymnasium':'r_gg',
+'Regency Café':'r_regency',
+'Museum Tavern':'r_museumt',
+'The Eagle':'r_eagle'};
 const VIEW={
 tl:d=>{const n=num(d),on=live(d);return `<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<span>${GO[n][i-1].replace(/^\S+ /,'')}</span></li>`:''}<li class="s${i===on?' on':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><time>${x[0]}${x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1]}</h3>${x[2]?`<p>${x[2]}</p>`:''}${way((WAY[n]||{})[i])}${spots(n,(LN[n]||[])[i])}${pics((TP[n]||{})[i])}</li>`).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
 eat:d=>Object.entries(d.f).map(([m,a],j)=>`<section class="meal"><h2>${m}<small>左右滑，共 ${a.length} 間</small></h2><div class="row" tabindex="0" aria-label="${m}的餐廳">${a.map((r,i)=>`<article class="r" id="eat-${j}-${i}">${r[8]?'<span class="pick">首選</span>':''}<header><div><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${r[2]}</b>${r[3]}</div>`:''}</header>${RP[r[0]]?pics([RP[r[0]]]):''}${rec(r[4])}<p class="k"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]||r[1]&&r[1]!=='車上餐車'?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`).join('')}</div></section>`).join(''),
