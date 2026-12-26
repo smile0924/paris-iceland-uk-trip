@@ -182,8 +182,8 @@ button,input{font:inherit;color:inherit}
 </div>
 <div class="view" id="info" hidden>
 <header class="ttl"><h1>費用和交通</h1><p>每人的票價，非歐盟成人價。</p></header>
-<div class="pad"><h2 class="t">票券與固定交通</h2><div class="cd"><div class="sum"><div>法國合計約<b>€260</b></div><div>英國合計約<b>£189.90</b></div></div><h3>法國</h3><ul class="cost"><li><span>羅浮宮</span><b>€32</b></li><li><span>聖禮拜堂（有網站稱 2027 年為 €23）</span><b>€22</b></li><li><span>加尼葉歌劇院</span><b>€25</b></li>
-<li><span>奧賽週四晚間票（各站寫 €10 或 €12）</span><b>€12</b></li><li><span>凡爾賽宮全區票</span><b>€27</b></li><li><span>艾菲爾鐵塔登頂電梯票</span><b>€37.70</b></li><li><span>橘園美術館，線上價</span><b>€12.50</b></li><li><span>萬神殿，冬季價</span><b>€13</b></li><li><span>聖米歇爾山修道院</span><b>€13</b></li>
+<div class="pad"><h2 class="t">票券與固定交通</h2><div class="cd"><div class="sum"><div>法國合計約<b>€235</b></div><div>英國合計約<b>£189.90</b></div></div><h3>法國</h3><ul class="cost"><li><span>羅浮宮</span><b>€32</b></li><li><span>聖禮拜堂（有網站稱 2027 年為 €23）</span><b>€22</b></li><li><span>加尼葉歌劇院</span><b>€25</b></li>
+<li><span>奧賽週四晚間票（各站寫 €10 或 €12）</span><b>€12</b></li><li><span>凡爾賽宮全區票</span><b>€27</b></li><li><span>艾菲爾鐵塔登頂電梯票</span><b>€37.70</b></li><li><span>聖米歇爾山修道院</span><b>€13</b></li>
 <li><span>雷恩到聖米歇爾山巴士來回，起價</span><b>€25</b></li><li><span>魯昂大鐘樓</span><b>€7.85</b></li><li><span>Navigo 週票（2/1 到 2/7）</span><b>€33.40</b></li></ul><h3>英國</h3><ul class="cost"><li><span>英國 ETA</span><b>£20</b></li><li><span>倫敦塔</span><b>£38</b></li><li><span>西敏寺</span><b>£32</b></li><li><span>倫敦交通，5 天都用到 1 到 3 區上限</span><b>£52.50</b></li><li><span>劍橋來回火車，提早訂</span><b>£30.40</b></li><li><span>國王學院禮拜堂（提早訂 £15.75 起）</span><b>£17</b></li></ul><p class="note">未含：巴黎到雷恩火車（12/25 查到來回每人 €68 起）、魯昂火車（12/25 查到來回 €24）、遊船（約 €15 到 €20）、Eurostar（12/25 查到來回 £130.50）、2/13 之後的巴黎車票、寄行李、住宿、自理的餐費。雪橇犬自費 €300。博物館通行證要連續天數使用，這份行程不划算。</p></div>
 <h2 class="t">交通怎麼買</h2><div class="cd"><ul class="dots"><li><b>第一週買 Navigo 週票。</b>€33.40，週一到週日有效，含機場。實體 Navigo Découverte 卡另付 €5，帶一張小張大頭照。也可存進手機。照這份行程第一週的搭車次數，比單買划算。</li>
 <li><b>2/13 到 2/14、2/18 到 2/19 買單程票。</b>地鐵、火車、RER 單程 €2.60，機場單程 €14.90。</li>
@@ -210,10 +210,8 @@ const todo=[
 ['e3','2/18 戴高樂機場旁飯店','選 Roissypôle 區，走路就到 RER 和 CDGVAL。',''],
 ['t2','2/3 羅浮宮 16:00','只在官網買。','https://ticket.louvre.fr/en'],
 ['t3','2/3 聖禮拜堂 09:00','選第一個時段。','https://www.sainte-chapelle.fr/en/visit/practical-information'],
-['t12','2/3 橘園美術館 14:45','看莫內《睡蓮》。線上 €12.50，每個人都要先訂時段。','https://www.musee-orangerie.fr/fr/visite'],
 ['t4','2/3 歌劇院 11:00 左右','官網只開放未來 30 天，2/3 的票約 1/4 上架。現場不賣票，買了不能退換。當天可能因排練不開放，先看日曆。','https://www.operadeparis.fr/en/visits/palais-garnier'],
 ['t5','2/4 奧賽 19:00','週四晚間票，整修期間要選時段。','https://www.musee-orsay.fr/en'],
-['t13','2/6 萬神殿 16:45','約 €13。最晚 17:15 入場，先在官網訂，不用排隊買票。','https://www.paris-pantheon.fr/en'],
 ['t6','2/13 凡爾賽宮 09:00','買 €27 的 Passport，宮殿、花園、特里亞農都能進。','https://en.chateauversailles.fr/plan-your-visit/tickets-and-prices'],
 ['t7','2/4 魯昂來回火車','去程 08:40，回程 16:01，12/25 查到各 €12。去程這個價格只剩 3 個位子。','https://www.sncf-connect.com/'],
 ['e4','2/16 倫敦塔 09:00、2/15 西敏寺 13:15','期中假人多，先訂時段。','https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/'],
@@ -234,7 +232,7 @@ tl:[['07:45','BR87 抵達戴高樂機場第 1 航廈','入境加領行李抓 1.5
 ['約 13:45','孚日廣場、瑪黑區巷弄','從孚日廣場往西走到市政廳。經過 14 Rue des Rosiers，可以買 Murciano 的起司蛋糕當點心。'],
 ['約 15:00','市政廳外觀、聖路易島','過橋就到，從島尾看聖母院背面。'],
 ['約 16:00','聖母院入內','週二開到 19:00，最後入場是關門前 30 分鐘。免費。'],
-['約 17:30','莎士比亞書店、聖米歇爾廣場、拉丁區','從聖母院過橋就是莎士比亞書店，想進去可能要排隊。萬神殿 2/6 會入內，今天不用爬坡。'],
+['約 17:30','莎士比亞書店、聖米歇爾廣場、拉丁區','從聖母院過橋就是莎士比亞書店，想進去可能要排隊。'],
 ['約 19:00','拉丁區晚餐','首選和 Maison Cluny 都是 19:00 才開，先訂第一個時段。'],
 ['約 20:30','回住宿','Saint-Michel 搭 4 號線直達 Strasbourg–Saint-Denis，走約 9 分鐘。']],
 tr:['巴黎前五晚住 3 區。最近的是 3 號線 Temple 站，走約 2 分鐘；République 站約 5 分鐘，Strasbourg–Saint-Denis 站約 9 分鐘。','RER B 含在 Navigo 週票內，在機場就買好。','市區這一天幾乎都用走的。'],
@@ -257,15 +255,14 @@ tl:[['約 07:50','出門吃早餐','首選從住宿走約 8 分鐘，07:30 開�
 ['約 11:00','加尼葉歌劇院入內','從 Châtelet 搭 7 號線到 Opéra。看大樓梯和大廳。'],
 ['約 12:10','拉法葉百貨','從歌劇院後面走約 3 分鐘。先看彩繪玻璃圓頂，再上免費屋頂看歌劇院。約 40 分鐘，天氣不好時屋頂會關。'],
 ['約 13:00','歌劇院附近午餐',''],
-['約 14:15','凡登廣場、杜樂麗花園','從歌劇院一路往南走，趁天亮拍照。'],
-['約 14:45','橘園美術館、協和廣場','在花園靠協和廣場那一端。看莫內《睡蓮》，約 45 分鐘，€12.50，要先預約。太累就跳過，在花園慢慢走。'],
-['約 16:00','羅浮宮','Concorde 搭 1 號線到 Palais Royal–Musée du Louvre。抓 3.5 小時，19:30 前離館。'],
+['約 14:15','凡登廣場、杜樂麗花園、協和廣場','從歌劇院一路往南走，趁天亮拍照。'],
+['約 16:00','羅浮宮','從協和廣場走回來，或搭 1 號線到 Palais Royal–Musée du Louvre。抓 3.5 小時，19:30 前離館。'],
 ['約 19:30','皇家宮殿花園、薇薇安拱廊','去晚餐的路上會經過，都免費。花園開到 20:30；拱廊有的寫 20:00 關，晚了就只看花園。'],
 ['約 20:00','羅浮宮附近晚餐',''],
 ['約 21:30','回住宿','走到 Bourse 站，搭 3 號線直達 Temple。']],
 tr:['4 號線 Strasbourg–Saint-Denis 到 Cité，7 號線 Châtelet 到 Opéra，1 號線 Concorde 到 Palais Royal。','全部含在 Navigo 週票內。'],
 tip:['羅浮宮路線：勝利女神、義大利繪畫、711 室蒙娜麗莎，再到米洛的維納斯。','羅浮宮出館後不能再進，先吃點東西再入場。','聖禮拜堂直接上二樓看彩繪玻璃，早上人較少。','歌劇院觀眾席可能因排練關閉，買票也不保證看得到。','百貨同一店家 3 天內滿 €100 以上可以退稅，結帳時帶護照正本。今天和 2/12 買的隔太久，不能合併算。','退稅品不要帶去英國。今天買的 2/7 一起寄放在 Gare du Nord，2/19 在戴高樂機場蓋章。離境時海關可能要看商品，蓋章期限是購買月之後的第三個月底。','必買：百貨食品館的巧克力、奶油餅乾、茶。'],
-bk:'歌劇院 2/3 不開放：改 2/6 約 14:15 去，代替樂蓬馬歇百貨。下雨：花園快步走過，橘園和羅浮宮都在室內，照常去。',
+bk:'歌劇院 2/3 不開放：改 2/6 約 14:15 去，代替樂蓬馬歇百貨。下雨：跳過花園，提早到 15:00 進羅浮宮（訂票時就選好時段）。',
 f:{'早餐':[
 ['BO&MIE Saint-Martin','359 Rue Saint-Martin','4.7','約 120 則','巧克力紐約捲|New York roll、香草布丁塔|Flan vanille、巧克力麵包|Pain au chocolat','07:30 開，走到 4 號線約 2 分鐘，直達聖禮拜堂','評論數不多',TA+'g187147-d19450078-Reviews-BO_MIE_Saint_Martin-Paris_Ile_de_France.html',1],
 ['La Favorite Turbigo','75 Rue de Turbigo','4.3','約 380 則','鬆餅|Pancakes、蛋料理|Œufs、焦糖布里歐吐司|Brioche perdue','離住宿最近，走約 2 分鐘，服務評價好','08:00 才開，要吃快一點；評價有落差',TA+'g187147-d5954432-Reviews-La_Favorite_Turbigo-Paris_Ile_de_France.html'],
@@ -294,7 +291,7 @@ tl:[['約 07:20','出門','Temple 搭 3 號線直達 Saint-Lazare，約 15 分�
 ['約 20:30','回住宿','12 號線到 Saint-Lazare，轉 3 號線到 Temple，約 21:05 到。明天 05:25 要出門，早點睡。']],
 tr:['3 號線 Temple 到 Saint-Lazare 直達，不用轉車。','火車不含在 Navigo 週票內，要另買。','官方施工日曆顯示這條線 2 月只有週末施工，今天不受影響。'],
 tip:['必買：諾曼第蘋果酒、蘋果白蘭地、焦糖。','先看莫內畫過的大教堂正面，晚上到奧賽找同一座教堂的畫。','今晚先買好明天早餐，行李也先收好。'],
-bk:'火車誤點：先看展，晚餐改在館內餐廳吃。奧賽最晚 20:00 前到，否則改 2/6 下午，代替樂蓬馬歇百貨和萬神殿。',
+bk:'火車誤點：先看展，晚餐改在館內餐廳吃。奧賽最晚 20:00 前到，否則改 2/6 下午，代替樂蓬馬歇百貨。',
 f:{'早餐':[
 ['Boulangerie Grand Opéra','13 Rue de Mogador','4.0','約 90 則','杏仁可頌|Croissant aux amandes、巧克力麵包|Pain au chocolat','06:30 開，走到車站 9 分鐘','近幾年的評論很少',TA+'g187147-d5517410-Reviews-Boulangerie_Grand_Opera-Paris_Ile_de_France.html',1],
 ['Bread & Co','Gare Saint-Lazare 車站內，面對 12 號月台','','','~咖啡|Café、可頌|Croissant','06:00 開，最不怕趕不上車','沒查到評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-saint-lazare/services-commerces/bread-co'],
@@ -335,22 +332,21 @@ f:{'早餐':[
 ['Crêperie de Josselin','67 Rue du Montparnasse','4.1','約 1,940 則','雙層鹹可麗餅|Couple、菠菜培根蛋可麗餅|Maraîchère、鹹奶油焦糖可麗餅|Caramel beurre salé','名氣最大','不收訂位、吵，帶現金',TA+'g187147-d718650-Reviews-La_Creperie_de_Josselin-Paris_Ile_de_France.html'],
 ['Le Plomb du Cantal','3 Rue de la Gaîté','3.9','約 2,200 則','拉絲起司薯泥|Aligot、起司煎馬鈴薯|Truffade、奧弗涅香腸|Saucisse','份量大，適合餓了一天','室內很吵',TA+'g187147-d784439-Reviews-Le_Plomb_du_Cantal-Paris_Ile_de_France.html']]}},
 
-{id:'feb-6',n:'2/6',w:'星期六',t:'蒙馬特、聖日耳曼、萬神殿',s:'上午蒙馬特，下午一路往南逛左岸。巴黎寒假從今天開始，人會變多。',
+{id:'feb-6',n:'2/6',w:'星期六',t:'蒙馬特、聖日耳曼',s:'上午蒙馬特，下午一路往南逛左岸。巴黎寒假從今天開始，人會變多。',
 tl:[['約 08:20','出門','Temple 搭 3 號線到 Saint-Lazare，轉 12 號線到 Abbesses，約 35 分鐘。'],
 ['約 09:00','愛牆、Abbesses 早餐','12 號線 Abbesses 站，一出來就是愛牆。'],
 ['約 09:45','聖心堂','走樓梯或搭纜車，纜車可用 Navigo。'],
 ['約 10:45','小丘廣場、蒙馬特巷弄','看畫家作畫，往西側小巷走，人比較少。'],
 ['約 12:00','蒙馬特午餐',''],
 ['約 13:30','紅磨坊外觀','吃完午餐走下山就到。拍照就好，不用買票。'],
-['約 14:15','樂蓬馬歇百貨、美食館','走到 Pigalle 站，搭 12 號線直達 Sèvres–Babylone。美食館 La Grande Épicerie 開到 21:00，買巧克力、餅乾、鹽很方便。'],
-['約 15:15','聖日耳曼德佩、聖許畢斯教堂','往東散步到聖日耳曼德佩教堂，再走約 6 分鐘到聖許畢斯教堂。都免費。'],
-['約 16:00','盧森堡公園','2 月上旬約 17:30 關門。往東邊走出去就是萬神殿。'],
-['約 16:45','萬神殿入內','約 €13。最晚 17:15 入場，18:00 關。看傅科擺和地下墓室，約 1 小時。'],
+['約 14:15','樂蓬馬歇百貨、美食館','走到 Pigalle 站，搭 12 號線直達 Sèvres–Babylone。美食館 La Grande Épicerie 開到 21:00，買巧克力、餅乾、鹽很方便。約 1 小時。'],
+['約 15:30','聖日耳曼德佩、聖許畢斯教堂','往東散步到聖日耳曼德佩教堂，再走約 6 分鐘到聖許畢斯教堂。都免費。'],
+['約 16:30','盧森堡公園','2 月上旬約 17:30 關門。逛完離晚餐還有時間，可以在聖日耳曼找間咖啡館休息。'],
 ['約 18:30','聖日耳曼晚餐',''],
 ['約 20:30','回住宿收行李','Saint-Germain-des-Prés 搭 4 號線直達 Strasbourg–Saint-Denis。先確認明天早上怎麼退房。']],
 tr:['去程 3 號線轉 12 號線，下午 12 號線直達，回程 4 號線直達。'],
 tip:['聖心堂階梯下常有人要幫你綁手環或請你簽名，直接走開，手不要伸出去。','蒙馬特早上去，天黑前離開。','請畫家畫像要先講好價錢。','今天買的伴手禮放進要寄放的那一袋，明天早上寄在 Gare du Nord，不要帶去冰島。'],
-bk:'下雨：聖心堂和早午餐照舊，下午跳過公園，百貨和萬神殿都在室內。太累：跳過百貨或萬神殿。明天 06:45 就要出門飛冰島，今晚把託運行李壓到 20 公斤以內，其他的另外裝一袋。',
+bk:'下雨：聖心堂和早午餐照舊，下午跳過公園，在百貨和聖日耳曼的咖啡館待久一點。太累：跳過百貨。明天 06:45 就要出門飛冰島，今晚把託運行李壓到 20 公斤以內，其他的另外裝一袋。',
 f:{'早餐':[['Le Grenier à Pain','38 Rue des Abbesses','4.5','約 190 則','得獎長棍|Baguette tradition、巧克力麵包|Pain au chocolat、葡萄乾麵包捲|Pain aux raisins','長棍麵包得獎店，週六 07:00 開','熱門時段排隊',TA+'g187147-d8020385-Reviews-Le_Grenier_a_Pain_Abbesses-Paris_Ile_de_France.html',1],
 ['Pain Pain','88 Rue des Martyrs','4.4','340 則','可頌|Croissant、得獎長棍|Baguette、洋蔥鹹派|Quiche aux oignons','週六早上 07:30 前就開','座位少，適合外帶',TA+'g187147-d8732441-Reviews-Pain_Pain-Paris_Ile_de_France.html'],
 ['Boulangerie Alexine','40 Rue Lepic','4.6','約 260 則','長棍|Baguette、香草鑽石餅乾|Diamant vanille、鹹派|Quiche','三間裡評分最高，週六 06:45 開','只能外帶，從 Abbesses 站走 5 分鐘',TA+'g187147-d2201626-Reviews-Boulangerie_Alexine-Paris_Ile_de_France.html']],
@@ -701,7 +697,7 @@ roll:'m:c16,16,14|ds:M16 16.500a2.300 2.300 0 1 1 2-2.500 5 5 0 1 1-8.500 1 8.30
 cone:'l:c16,11,8|m:M7 15h18l-9 15.500z|ds:M11.500 16.500l7 8M20.500 16.500l-7 8|y:c16,3.500,2.300',
 dog:'l:M5.500 14h21a5 5 0 0 1 5 5q0 7-7 7h-17q-7 0-7-7a5 5 0 0 1 5-5z|m:M4 9.500h24a4.500 4.500 0 0 1 0 9H4a4.500 4.500 0 0 1 0-9z|ds:M5 14q2-3 4.400 0t4.400 0 4.400 0 4.400 0 4.400 0'};
 const ic=(k,c)=>`<svg class="ic${c?' '+c:''}" viewBox="0 0 32 32" aria-hidden="true">${K[k].split('|').map(p=>{const i=p.indexOf(':'),a=p.slice(0,i),v=p.slice(i+1);if(v[0]!=='c')return `<path class="${a}" d="${v}"/>`;const q=v.slice(1).split(',');return `<circle class="${a}" cx="${q[0]}" cy="${q[1]}" r="${q[2]}"/>`}).join('')}</svg>`;
-const T={2:'plane train bag cup fork lamp palace church dome wine moon',3:'cup church mask shop fork tree paint pyramid lamp wine moon',4:'door cup train church village fork paint clock church train wine museum2 moon',5:'door cup train bus pin castle lamp fork cam bus train wine moon',6:'door heart dome paint fork music shop church tree dome wine bag',7:'door bag cup train people pass plane hot wine aur',8:'mount geyser fall wave bed',9:'mount fork ice jeep bed',10:'gem fork fall fall bed',11:'paw hot village wine',12:'door tax plane fork tower ramen bed',13:'door palace tree fork crown train tower wine boat moon',14:'cup bag pass train fork home ben wine moon',15:'door cup guard tree fork church crown museum wine music moon',16:'door cup castle bridge fork museum dome cam spark sun shop wine moon',17:'door cup train bus church book fork punt museum music train wine moon',18:'door bag cup museum fork book shop pass train bag bed',19:'door tax pass cup plane home'};
+const T={2:'plane train bag cup fork lamp palace church dome wine moon',3:'cup church mask shop fork tree pyramid lamp wine moon',4:'door cup train church village fork paint clock church train wine museum2 moon',5:'door cup train bus pin castle lamp fork cam bus train wine moon',6:'door heart dome paint fork music shop church tree wine bag',7:'door bag cup train people pass plane hot wine aur',8:'mount geyser fall wave bed',9:'mount fork ice jeep bed',10:'gem fork fall fall bed',11:'paw hot village wine',12:'door tax plane fork tower ramen bed',13:'door palace tree fork crown train tower wine boat moon',14:'cup bag pass train fork home ben wine moon',15:'door cup guard tree fork church crown museum wine music moon',16:'door cup castle bridge fork museum dome cam spark sun shop wine moon',17:'door cup train bus church book fork punt museum music train wine moon',18:'door bag cup museum fork book shop pass train bag bed',19:'door tax pass cup plane home'};
 const F={2:['pan pan cro','pasta crepe pita','cheese crepe soup'],
 3:['roll egg cro','cake steak bread','leg ramen soup'],
 4:['cro cup cup','soup burger fish','soup leg leaf'],
@@ -716,16 +712,16 @@ const F={2:['pan pan cro','pasta crepe pita','cheese crepe soup'],
 17:['sand egg egg','sand steak chips','pizza cloche chips'],
 18:['egg pan sand','cloche pan chips','sand soup cup'],
 19:['cup cro cloche']};
-const TI={t11:'tower',t12:'paint',t13:'dome',t0:'train',t1:'bus',e1:'pass',e2:'train',t9:'people',h1:'home',b1:'bag',e3:'bed',t2:'pyramid',t3:'church',t4:'mask',t5:'museum2',t6:'palace',t7:'train',e4:'castle',e7:'train',e6:'church',e5:'sun',t8:'fork',t10:'church',x1:'alert'};
-const CI=['pyramid church mask museum2 palace tower paint dome castle bus clock metro','pass castle church metro train church'],QI=['metro ticket train metro train train alert pass','people train home'];
+const TI={t11:'tower',t0:'train',t1:'bus',e1:'pass',e2:'train',t9:'people',h1:'home',b1:'bag',e3:'bed',t2:'pyramid',t3:'church',t4:'mask',t5:'museum2',t6:'palace',t7:'train',e4:'castle',e7:'train',e6:'church',e5:'sun',t8:'fork',t10:'church',x1:'alert'};
+const CI=['pyramid church mask museum2 palace tower castle bus clock metro','pass castle church metro train church'],QI=['metro ticket train metro train train alert pass','people train home'];
 const MI={'早餐':'cup','午餐':'fork','晚餐':'wine','車上晚餐':'train'};
 K.walk='m:M7.500 2.500q4.500-.5 5 5 .3 4-1.500 7.500l-5.500-.8Q3.500 11 4 7q.4-4 3.500-4.500z|l:M5.300 16.300l5.500.8q.6 4-2.300 4.400-3.300.3-3.200-5.200z|m:M23.500 9.500q3.800.3 4.300 4.500.4 4-1.800 7.300l-5.600.7Q18.500 18 18.900 14q.6-4.700 4.600-4.500z|l:M20.900 24l5.500-.8q.3 5.300-2.800 5.700-3 .2-2.700-4.900z';
 const GO={
 2:['clock 入境、領行李約 2 小時','train 電車＋RER B＋5 號線，約 1 小時 20 分','walk 走路約 8 分','walk 走路約 10 分','walk 走路約 17 分','walk 走路約 20 分','walk 走路約 12 分','walk 走路約 7 分','walk 走路約 10 分','metro 4 號線直達，約 25 分'],
-3:['metro 4 號線直達，約 20 分','metro 7 號線，約 20 分','walk 走路約 3 分','walk 走路約 8 分','walk 走路約 6 分','walk 走路約 11 分','metro 1 號線 2 站，約 15 分','walk 走路約 5 分','walk 走路約 5 分','metro 3 號線直達，約 20 分'],
+3:['metro 4 號線直達，約 20 分','metro 7 號線，約 20 分','walk 走路約 3 分','walk 走路約 8 分','walk 走路約 6 分','walk 走路約 22 分，或 1 號線 2 站','walk 走路約 5 分','walk 走路約 5 分','metro 3 號線直達，約 20 分'],
 4:['metro 3 號線直達，約 15 分','walk 走路約 5 分','train 火車 1 小時 15 分，再走約 17 分','walk 走路約 5 分','walk 走路約 3 分','walk 走路約 10 分','walk 走路約 8 分','walk 走路約 5 分','walk 走路約 16 分到車站','train 火車 1 小時 22 分，再搭地鐵約 15 分','walk 走路約 5 分','metro 12 號線轉 3 號線，約 35 分'],
 5:['metro 走路＋4 號線，約 40 分','walk 就在車站裡','train 火車 1 小時 30 分','bus 巴士 1 小時 15 分','bus 接駁車約 12 分，再走上坡約 20 分','walk 走下山約 10 分','bus 接駁車約 12 分','walk 走路約 10 分','clock 16:25 前到站牌','bus 巴士 1 小時 15 分','train 火車 1 小時 32 分，再走約 6 分','metro 4 號線直達，約 35 分'],
-6:['metro 3 號線轉 12 號線，約 35 分','walk 上坡約 10 分，或搭纜車','walk 走路約 4 分','walk 走路約 8 分','walk 走路約 5 到 12 分','metro 走到 Pigalle，搭 12 號線，約 25 分','walk 走路約 13 分','walk 走路約 8 分','walk 走路約 12 分','walk 走路約 15 分','metro 4 號線直達，約 30 分'],
+6:['metro 3 號線轉 12 號線，約 35 分','walk 上坡約 10 分，或搭纜車','walk 走路約 4 分','walk 走路約 8 分','walk 走路約 5 到 12 分','metro 走到 Pigalle，搭 12 號線，約 25 分','walk 走路約 13 分','walk 走路約 8 分','walk 走路約 13 分','metro 4 號線直達，約 30 分'],
 7:['metro 5 號線 3 站，約 25 分','walk 走路約 4 分','walk 走路約 4 分','train RER B＋接駁電車，約 50 分','walk 同一個航廈','clock 過安檢，先吃午餐','plane 飛 3 小時 40 分，再坐車約 20 分','walk 就在藍湖裡','bus 團體巴士約 45 分到 1 小時'],
 8:['bus 車程約 50 分','bus 車程約 10 分','bus 車程約 2.5 小時','bus 車程約 1 小時'],
 9:['bus 車程約 15 分','bus 車程約 1 小時','jeep 現場換超級吉普車','bus 車程約 20 分，看住哪間飯店'],
@@ -741,10 +737,10 @@ const GO={
 19:['train 接駁電車約 15 分','walk 同一個航廈','clock 過安檢','walk 走到登機門','plane 飛 13 小時']};
 const LN={
 2:['Aéroport Charles de Gaulle','Gare du Nord','','','Le Marais','Place des Vosges','Hôtel de Ville・Île Saint-Louis','Cathédrale Notre-Dame','Shakespeare and Company・Place Saint-Michel','Quartier Latin',''],
-3:['','Sainte-Chapelle','Palais Garnier','Galeries Lafayette Haussmann','','Place Vendôme・Jardin des Tuileries','Musée de l\u0027Orangerie・Place de la Concorde','Musée du Louvre','Jardin du Palais Royal・Galerie Vivienne','',''],
+3:['','Sainte-Chapelle','Palais Garnier','Galeries Lafayette Haussmann','','Place Vendôme・Jardin des Tuileries・Place de la Concorde','Musée du Louvre','Jardin du Palais Royal・Galerie Vivienne','',''],
 4:['','','Gare Saint-Lazare','Cathédrale Notre-Dame de Rouen','Église Saint-Maclou・Aître Saint-Maclou','','Musée des Beaux-Arts de Rouen','Gros-Horloge','Place du Vieux-Marché・Église Sainte-Jeanne-d\u0027Arc','Gare de Rouen Rive Droite','','Musée d\u0027Orsay',''],
 5:['','','Gare Montparnasse','Gare Routière de Rennes','Mont-Saint-Michel','Abbaye du Mont-Saint-Michel','Remparts・Grande Rue','','Barrage','','Gare de Rennes','',''],
-6:['','Le Mur des Je t\u0027aime','Basilique du Sacré-Cœur','Place du Tertre','Montmartre','Moulin Rouge','Le Bon Marché Rive Gauche・La Grande Épicerie de Paris','Saint-Germain-des-Prés・Église Saint-Sulpice','Jardin du Luxembourg','Panthéon','',''],
+6:['','Le Mur des Je t\u0027aime','Basilique du Sacré-Cœur','Place du Tertre','Montmartre','Moulin Rouge','Le Bon Marché Rive Gauche・La Grande Épicerie de Paris','Saint-Germain-des-Prés・Église Saint-Sulpice','Jardin du Luxembourg','',''],
 7:['','Gare du Nord・Consignes','','','CDG Terminal 1','','','Bláa lónið・Blue Lagoon','','Aurora・Norðurljós'],
 8:['Þingvellir','Geysir・Strokkur','Gullfoss','Reynisfjara','Kirkjubæjarklaustur'],
 9:['Vestrahorn','Höfn','Jökulsárlón','Blue Ice Cave',''],
@@ -917,7 +913,7 @@ const PH={"vosges":["孚日廣場的紅磚樓與噴泉","50% 45%",820,547],
 "bl":["大英圖書館廣場","50% 50%",820,615],
 "eva":["長榮航空波音 777 起飛","50% 50%",900,591],
 "eva2":["長榮航空客機在藍天中","50% 50%",820,513]};
-const TP={"2":{"5":["vosges"],"6":["cityhall","stlouis"],"7":["notredame"],"8":["stmichel"]},"3":{"1":["chapelle"],"2":["garnier"],"3":["lafayette"],"5":["tuileries"],"6":["concorde"],"7":["louvre"]},"4":{"3":["rouen"],"4":["maclou","damiette"],"7":["gros2"],"8":["jeanne"],"11":["orsay"]},"5":{"5":["abbaye"],"6":["wall","rue"],"8":["msm2"]},"6":{"1":["jetaime"],"2":["sacre"],"3":["tertre","tertre2"],"7":["germain"],"8":["luxem"],"9":["pantheon"]},"7":{"7":["lagoon"],"9":["aurora"]},"8":{"0":["thing"],"1":["geyser2"],"2":["gullfoss"],"3":["reynis"]},"9":{"0":["vestra"],"1":["hofn"],"2":["jokul"],"3":["cave2"]},"10":{"0":["diamond"],"1":["jokul3"],"2":["skoga"],"3":["selja"]},"11":{"0":["husky"],"1":["sky"],"2":["rainbow","reyk"]},"12":{"4":["arc"]},"13":{"1":["versailles"],"2":["vgarden"],"4":["gtrianon","ptrianon"],"6":["eiffel2"],"8":["boat"]},"14":{"4":["kx"],"6":["ben2","eye"],"7":["soho"]},"15":{"2":["guard2"],"3":["jpark"],"5":["abbey"],"7":["trafalgar","gallery"],"8":["covent"],"9":["palace"]},"16":{"2":["tol"],"3":["tbridge"],"4":["borough"],"6":["mbridge","stpaul"],"9":["skyg"],"10":["liberty"]},"17":{"4":["kings"],"5":["trinity"],"7":["punt"],"8":["fitz"],"9":["kings3"]},"18":{"3":["bm2"],"5":["bl","p934"]},"19":{"4":["eva2"]}},
+const TP={"2":{"5":["vosges"],"6":["cityhall","stlouis"],"7":["notredame"],"8":["stmichel"]},"3":{"1":["chapelle"],"2":["garnier"],"3":["lafayette"],"5":["tuileries","concorde"],"6":["louvre"]},"4":{"3":["rouen"],"4":["maclou","damiette"],"7":["gros2"],"8":["jeanne"],"11":["orsay"]},"5":{"5":["abbaye"],"6":["wall","rue"],"8":["msm2"]},"6":{"1":["jetaime"],"2":["sacre"],"3":["tertre","tertre2"],"7":["germain"],"8":["luxem"]},"7":{"7":["lagoon"],"9":["aurora"]},"8":{"0":["thing"],"1":["geyser2"],"2":["gullfoss"],"3":["reynis"]},"9":{"0":["vestra"],"1":["hofn"],"2":["jokul"],"3":["cave2"]},"10":{"0":["diamond"],"1":["jokul3"],"2":["skoga"],"3":["selja"]},"11":{"0":["husky"],"1":["sky"],"2":["rainbow","reyk"]},"12":{"4":["arc"]},"13":{"1":["versailles"],"2":["vgarden"],"4":["gtrianon","ptrianon"],"6":["eiffel2"],"8":["boat"]},"14":{"4":["kx"],"6":["ben2","eye"],"7":["soho"]},"15":{"2":["guard2"],"3":["jpark"],"5":["abbey"],"7":["trafalgar","gallery"],"8":["covent"],"9":["palace"]},"16":{"2":["tol"],"3":["tbridge"],"4":["borough"],"6":["mbridge","stpaul"],"9":["skyg"],"10":["liberty"]},"17":{"4":["kings"],"5":["trinity"],"7":["punt"],"8":["fitz"],"9":["kings3"]},"18":{"3":["bm2"],"5":["bl","p934"]},"19":{"4":["eva2"]}},
 SP={"2":["vosges2","notredame2"],"3":["chapelle2","garnier2","lafayette2","louvre2"],"4":["rouen2","market","orsay2"],"5":["sheep"],"6":["jetaime2","sacre2","luxem2"],"7":["lagoon2"],"8":["thing2","geysir","reynis2"],"9":["vestra2","jokul2"],"10":["diamond2","skoga2"],"11":["hallgrim"],"12":["arc2","eiffel"],"13":["mirrors"],"14":["ben"],"15":["buck","abbey2"],"16":["raven","tbridge2"],"17":["vault","math"],"18":["rosetta"]},
 HP={"2":"notredame2","3":"louvre2","4":"gros","5":"msm","6":"sacre2","7":"lagoon2","8":"strokkur","9":"cave","10":"selja2","11":"rainbow2","12":"eiffel","13":"mirrors","14":"ben","15":"guard","16":"tbridge2","17":"kings2","18":"bm","19":"eva"};
 const $=i=>document.getElementById(i),map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
