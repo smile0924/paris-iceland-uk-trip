@@ -168,7 +168,6 @@ nav::after{content:"";position:absolute;inset:auto 0 -11px;height:12px;pointer-e
 .hero{position:relative;margin:clamp(34px,4vw,46px) 0 clamp(22px,3vw,34px)}
 .hero>img{display:block;width:100%;height:auto;aspect-ratio:4/4.7;object-fit:cover;background:var(--sky);border:8px solid #fff;border-radius:170px 170px 34px 34px;box-shadow:0 8px 0 var(--ln),0 0 0 3px var(--ln)}
 .bow{position:absolute;left:50%;top:-30px;width:104px;transform:translateX(-50%) rotate(-4deg)}
-.dot{position:absolute;left:-26px;bottom:-12px;width:92px;height:92px;border-radius:50%;overflow:hidden;border:5px solid #fff;background:var(--sky);box-shadow:0 4px 0 var(--ln)}.dot svg{display:block;width:100%;height:100%}
 .side,.todo li,.mside section,.pack li,.r,.story li{border:2.5px solid var(--ln);box-shadow:0 5px 0 var(--ln)}
 .r.top{border-color:var(--ac);box-shadow:0 5px 0 var(--ac)}.fl{box-shadow:0 5px 0 var(--ac)}.fee{border:4px solid #fff;box-shadow:0 5px 0 #ffb3ca}
 .ln a,.dg{transition:transform .15s}.ln a:hover,.dg:hover{transform:translateY(-2px)}
@@ -188,7 +187,7 @@ nav::after{content:"";position:absolute;inset:auto 0 -11px;height:12px;pointer-e
 .story .tx{position:relative;padding:20px 20px 22px}.story .tx>.chip{position:absolute;right:16px;top:-32px;width:60px;height:60px;border:4px solid #fff}.story .tx>.chip .ic{width:36px;height:36px}
 .story h4{padding-right:64px}
 @media(min-width:760px){.story .one li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}.story .one li>img{height:100%;min-height:270px}.story .one .tx{padding:26px 30px}.story .one .tx>.chip{position:static;margin-bottom:10px}.story .one h4{padding:0}}
-@media(max-width:700px){.hd .in{grid-template-columns:minmax(0,1fr)}.hd .tx{padding:26px 0 0}.hero{margin:44px 14px 30px}.hero>img{aspect-ratio:5/4.2;border-radius:180px 180px 30px 30px}.dot{left:-12px;width:84px;height:84px}
+@media(max-width:700px){.hd .in{grid-template-columns:minmax(0,1fr)}.hd .tx{padding:26px 0 0}.hero{margin:44px 14px 30px}.hero>img{aspect-ratio:5/4.2;border-radius:180px 180px 30px 30px}
 .route a{grid-template-columns:30px minmax(0,1fr);gap:0 9px;padding:9px 10px}.route .ic{width:30px;height:30px}
 .snap{grid-column:1/-1;gap:12px;margin:18px 4px 12px}.snap.n1{max-width:none}.ph figcaption{font-size:13.5px}}
 @media(prefers-reduced-motion:no-preference){.hero:hover .bow{animation:wig .5s}}
@@ -279,7 +278,7 @@ nav::after{content:"";position:absolute;inset:auto 0 -11px;height:12px;pointer-e
 <section><h2 class="h" data-i="chat">還缺這些資料</h2>
 <p style="margin-top:14px">補上這幾項，才能把時間寫準：</p>
 <ul class="q">
-<li>冰島團說明會資料：最後搭 FI543 還是 FI545、集合時間、2/12 幾點離開飯店</li><li>Eurostar 訂了沒，實際搭哪一班</li><li>巴黎住宿的入住時間，2/2 早上能不能先放行李</li></ul>
+<li>冰島團說明會資料：最後搭 FI543 還是 FI545、2/7 集合地點、2/12 幾點離開飯店</li><li>Eurostar 訂了沒，實際搭哪一班</li><li>巴黎住宿的入住時間，2/2 早上能不能先放行李</li></ul>
 <p style="margin-top:14px">沒標「固定班次」的時間都是我的建議。餐廳評分是 2026 年各網站的快照，會變動。冬季營業日和價格請訂位時再確認。</p>
 </section></div><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 103 位，取自維基共享資源，已裁切縮小。<a href="credits.html">完整名單</a></p></div>
 
@@ -290,7 +289,7 @@ const todo=[
 ['t1','2/5 Keolis 巴士','火車訂好後馬上訂 08:45 去、16:45 回。','https://keolis-armor.com/en/r2Y-Going-to-Mont-Saint-Michel.html'],
 ['e1','英國 ETA','每人 £20。只在英國政府官網或官方 App 辦。','https://www.gov.uk/eta'],
 ['e2','Eurostar 2/14 去、2/18 回','去程 10:02，回程 16:31。12/25 查到標準艙 £56.50 和 £74，越晚越貴。10:32 那班已經買不到。','https://www.eurostar.com/'],
-['t9','問冰島旅行社','2/7 幾點在第 1 航廈哪裡集合，最後搭 FI543 還是 FI545。2/14 離團要不要辦手續。冰洞取消怎麼退費。',''],
+['t9','問冰島旅行社','2/7 09:00 前在第 1 航廈哪裡集合，最後搭 FI543 還是 FI545。2/14 離團要不要辦手續。冰洞取消怎麼退費。',''],
 ['b1','2/7 寄行李','用 Gare du Nord 站內的寄物處，每天 06:15 到 23:15，最多放 15 天。每件前 24 小時 €9.50，之後每 24 小時 €6。官網說有時會額滿。','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/consignes-conciergerie'],
 ['e3','2/18 戴高樂機場旁飯店','選 Roissypôle 區，走路就到 RER 和 CDGVAL。',''],
 ['t2','2/3 羅浮宮 16:00','只在官網買。','https://ticket.louvre.fr/en'],
@@ -426,7 +425,7 @@ tl:[['約 08:20','出門','Temple 搭 3 號線到 Saint-Lazare，轉 12 號線�
 ['約 20:30','回住宿收行李','Saint-Germain-des-Prés 搭 4 號線直達 Strasbourg–Saint-Denis。先確認明天早上怎麼退房。']],
 tr:['去程 3 號線轉 12 號線，回程 4 號線直達。'],
 tip:['聖心堂階梯下常有人要幫你綁手環或請你簽名，直接走開，手不要伸出去。','蒙馬特早上去，天黑前離開。','請畫家畫像要先講好價錢。'],
-bk:'下雨：聖心堂和早午餐照舊，下午改去聖日耳曼的咖啡館和小店。明天飛冰島，今晚把託運行李壓到 20 公斤以內，其他的另外裝一袋。',
+bk:'下雨：聖心堂和早午餐照舊，下午改去聖日耳曼的咖啡館和小店。明天 06:45 就要出門飛冰島，今晚把託運行李壓到 20 公斤以內，其他的另外裝一袋。',
 f:{'早餐':[['Le Grenier à Pain','38 Rue des Abbesses','4.5','約 190 則','得獎長棍|Baguette tradition、巧克力麵包|Pain au chocolat、葡萄乾麵包捲|Pain aux raisins','長棍麵包得獎店，週六 07:00 開','熱門時段排隊',TA+'g187147-d8020385-Reviews-Le_Grenier_a_Pain_Abbesses-Paris_Ile_de_France.html',1],
 ['Pain Pain','88 Rue des Martyrs','4.4','340 則','可頌|Croissant、得獎長棍|Baguette、洋蔥鹹派|Quiche aux oignons','週六早上 07:30 前就開','座位少，適合外帶',TA+'g187147-d8732441-Reviews-Pain_Pain-Paris_Ile_de_France.html'],
 ['Boulangerie Alexine','40 Rue Lepic','4.6','約 260 則','長棍|Baguette、香草鑽石餅乾|Diamant vanille、鹹派|Quiche','三間裡評分最高，週六 06:45 開','只能外帶，從 Abbesses 站走 5 分鐘',TA+'g187147-d2201626-Reviews-Boulangerie_Alexine-Paris_Ile_de_France.html']],
@@ -437,25 +436,25 @@ f:{'早餐':[['Le Grenier à Pain','38 Rue des Abbesses','4.5','約 190 則','�
 ['Le Relais de l\u0027Entrecôte','20 Rue Saint-Benoît','3.9','2,743 則','牛排薯條配祕製醬|Steak frites、冰淇淋泡芙|Profiteroles、覆盆子蛋白霜冰淇淋|Vacherin','不用選菜，價位約 €21 到 €40','主菜只有一種','https://www.relaisdelentrecote.com/en/addresses'],
 ['Didon','8 Rue du Dragon','4.7','約 600 則','香料烤羊肩|Épaule d\u0027agneau、鮮蝦塔可|Tacos、香蕉巧克力甜點|Banoffee','適合慶祝，週六 19:00 開','加酒每人約 €130，空間小',TA+'g187147-d23683593-Reviews-Didon-Paris_Ile_de_France.html']]}},
 
-{id:'feb-7',n:'2/7',w:'星期日，跟團第 2 天',t:'巴黎飛冰島、藍湖溫泉',s:'13:00 從戴高樂機場第 1 航廈起飛，下飛機直接去泡藍湖。泳衣一定要放隨身行李。',
+{id:'feb-7',n:'2/7',w:'星期日，跟團第 2 天',t:'巴黎飛冰島、藍湖溫泉',s:'09:00 前要到戴高樂機場第 1 航廈跟團會合，13:00 起飛。下飛機直接去泡藍湖，泳衣一定要放隨身行李。',
 warn:'冰島來回每人只含一件 20 公斤託運，比長榮的兩件 23 公斤少很多。用不到的東西今天先寄放在巴黎。',
-tl:[['約 07:50','退房出發','走約 5 分鐘到 République，搭 5 號線 3 站到 Gare du Nord。行李多就搭計程車。'],
-['約 08:15','寄放多的行李','Gare du Nord 站內寄物處在地下 1 樓，靠 3 號月台、計程車那一側，每天 06:15 開。'],
-['約 08:30','Gare du Nord 早餐','寄完行李再吃，首選走到車站 4 分鐘。'],
-['約 09:00','RER B 到戴高樂機場','坐到 Aéroport Charles de Gaulle 1 站，再搭免費的 CDGVAL 到第 1 航廈。週票今天還能用。'],
-['約 10:00','第 1 航廈跟團會合','團員搭新航 SQ336，07:30 到同一個航廈。集合時間和地點以說明會資料為準。'],
+tl:[['約 06:45','退房出發','走約 5 分鐘到 République，搭 5 號線 3 站到 Gare du Nord。行李多就搭計程車。'],
+['約 07:10','寄放多的行李','Gare du Nord 站內寄物處在地下 1 樓，靠 3 號月台、計程車那一側，每天 06:15 開。'],
+['約 07:25','Gare du Nord 外帶早餐','寄完行李買了就走，首選走到車站 4 分鐘。來不及就在車站裡買。'],
+['約 07:40','RER B 到戴高樂機場','坐到 Aéroport Charles de Gaulle 1 站，再搭免費的 CDGVAL 到第 1 航廈。週票今天還能用。'],
+['09:00 前','第 1 航廈跟團會合','照這樣走約 08:30 到，留半小時緩衝。團員搭新航 SQ336，07:30 到同一個航廈。集合地點以說明會資料為準。'],
 ['約 10:30','冰島航空報到','起飛前 2.5 小時開櫃。查到的關櫃時間有 45 和 60 分鐘兩種，最晚 12:00 前辦完。'],
 ['13:00','FI543 起飛','飛 3 小時 40 分，15:40 到凱夫拉維克機場，冰島慢 1 小時。行程表寫也可能改搭 FI545，2026 年是 13:10 起飛。',1],
 ['約 17:00','藍湖溫泉','進場前要脫泳衣淋浴。頭髮先抹潤髮乳再綁高，水裡的矽會讓頭髮變硬。'],
 ['晚上','藍湖景觀餐廳晚餐','三道式，含一杯酒水。'],
 ['深夜','河口小鎮看極光','飯店光害少，天氣好在門口就能看。']],
 inc:['早餐、午餐自理，晚餐由旅行團安排。午餐在機場吃飽再上機','住 Hotel Kríunes、Hotel Kvika 或同級'],
-tr:['市區到第 1 航廈抓 1 小時。週日早上班次少，寧可早到。','冰島端都是團體巴士。'],
-tip:['隨身行李放：泳衣、毛帽、手套、厚外套、相機。','寄物處最多放 15 天，可以一次放到 2/18 晚上，每件約 €75.50。中間要換東西，2/14 早上搭 Eurostar 也在這一站。','寄物處額滿時，改去 1 Rue de Compiègne 的 Drop & Go，走 2 分鐘，每天 09:00 到 20:00，大件每天 €5.90。','首飾留在行李箱，不要戴下水。','查到的最新狀況是藍湖 12/17 正常開放，附近上一次噴發在 2025 年 8 月結束。出發前一週再看一次。'],
-bk:'RER B 停駛：改搭計程車，當天 08:30 前就要決定。藍湖臨時關閉：問旅行社會換哪個溫泉、差額怎麼處理。',f:{'早餐':[
-['Maison Bayat','112 Boulevard de Magenta','4.5','約 70 則','芒果紐約捲|New York roll、焦糖蝴蝶酥|Palmier、香草布丁塔|Flan vanille','週日 06:30 開，走到 Gare du Nord 4 分鐘','評論數不多，店面窄',TA+'g187147-d17794889-Reviews-Maison_Bayat-Paris_Ile_de_France.html',1],
-['La Maison Bleue','7 Place Franz Liszt','4.2','約 760 則','起司蛋糕|Cheesecake、提拉米蘇|Tiramisu','氣氛分數 4.6，走到車站 6 分鐘','週日 08:00 才開，評論多半在講正餐',TA+'g187147-d8027293-Reviews-La_Maison_Bleue-Paris_Ile_de_France.html'],
-['Terminus Nord','23 Rue de Dunkerque','3.8','約 2,490 則','~咖啡加麵包|Petit déjeuner','車站正對面，週日 07:30 開，裝潢漂亮','性價比 3.4，10 月有早餐服務差的負評',TA+'g187147-d719935-Reviews-Terminus_Nord-Paris_Ile_de_France.html']]}},
+tr:['市區到第 1 航廈抓 1 小時。週日早上班次少，最晚 07:55 要搭上 RER B。','冰島端都是團體巴士。'],
+tip:['隨身行李放：泳衣、毛帽、手套、厚外套、相機。','寄物處最多放 15 天，可以一次放到 2/18 晚上，每件約 €75.50。中間要換東西，2/14 早上搭 Eurostar 也在這一站。','怕寄物處早上額滿，可以 2/6 晚上先拿去寄，開到 23:15，每件多約 €6。附近的 Drop & Go 09:00 才開，今天趕不上。','首飾留在行李箱，不要戴下水。','查到的最新狀況是藍湖 12/17 正常開放，附近上一次噴發在 2025 年 8 月結束。出發前一週再看一次。'],
+bk:'RER B 停駛：改搭計程車，07:30 前就要決定，從住宿到機場固定價 €56（2026 年價格）。藍湖臨時關閉：問旅行社會換哪個溫泉、差額怎麼處理。',f:{'早餐':[
+['Maison Bayat','112 Boulevard de Magenta','4.5','約 70 則','芒果紐約捲|New York roll、焦糖蝴蝶酥|Palmier、香草布丁塔|Flan vanille','週日 06:30 開，走到 Gare du Nord 4 分鐘，適合外帶','評論數不多，店面窄',TA+'g187147-d17794889-Reviews-Maison_Bayat-Paris_Ile_de_France.html',1],
+['Bara de Thierry Breton','Gare du Nord 車站內，面對 12 號月台','','','~布列塔尼風三明治|Sandwich breton','週日 06:00 開，不用出站，趕時間選這間','沒查到評分','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/bara-thierry-breton'],
+['Brioche Dorée','CDG Terminal 1，機場第 1 航廈 5 樓，安檢前','','','~可頌|Croissant、咖啡|Café','跟團會合後再吃','官網沒寫清楚幾點開；沒查到評分','https://www.parisaeroport.fr/en/passengers/at-the-airport/bars-restaurants/restaurant/cdg?brandId=37']]}},
 
 {id:'feb-8',n:'2/8',w:'星期一，跟團第 3 天',t:'金環、黑沙灘',s:'今天車程長，白天約 8 小時，景點順序由導遊看天氣調整。',
 warn:'黑沙灘目前只能在觀景台看，不能走下沙灘，也到不了玄武岩柱。這是冰島官方 SafeTravel 在 2026/12/25 的公告，原因是海岸侵蝕和大浪。2 月可能有變，前一晚再查，現場聽導遊的。',
@@ -858,7 +857,7 @@ const PACK=[
 ['bed','盥洗和睡眠','牙刷牙膏、保養品、眼罩、耳塞、拖鞋、睡衣']];
 const FLY=[
 ['去程','2/1 星期一','台北','桃園機場第 2 航廈','23:05','巴黎','戴高樂機場第 1 航廈','2/2 07:45','長榮航空','BR87','2 件，每件 23 公斤','20:00 前到機場','feb-2'],
-['去冰島','2/7 星期日','巴黎','戴高樂機場第 1 航廈','13:00','冰島','凱夫拉維克機場','15:40','冰島航空','FI543','1 件，20 公斤','10:00 跟團會合','feb-7'],
+['去冰島','2/7 星期日','巴黎','戴高樂機場第 1 航廈','13:00','冰島','凱夫拉維克機場','15:40','冰島航空','FI543','1 件，20 公斤','09:00 前跟團會合','feb-7'],
 ['回巴黎','2/12 星期五','冰島','凱夫拉維克機場','07:30','巴黎','戴高樂機場第 1 航廈','12:00','冰島航空','FI542','1 件，20 公斤','05:00 到機場','feb-12'],
 ['回家','2/19 星期五','巴黎','戴高樂機場第 1 航廈','11:20','台北','桃園機場第 2 航廈','2/20 07:20','長榮航空','BR88','2 件，每件 23 公斤','08:30 櫃台報到','feb-19']];
 const RAIL=[['2/4','巴黎到魯昂','08:40','09:55','NOMAD','train'],['2/4','魯昂回巴黎','16:01','17:23','NOMAD','train'],['2/5','巴黎到雷恩','06:45','08:15','OUIGO','train'],['2/5','雷恩到聖米歇爾山','08:45','10:00','Keolis 巴士','bus'],['2/5','聖米歇爾山回雷恩','16:45','18:00','Keolis 巴士','bus'],['2/5','雷恩回巴黎','18:35','20:07','TGV INOUI','train'],['2/14','巴黎到倫敦','10:02','11:30','Eurostar','train'],['2/17','倫敦到劍橋','09:54','10:43','Great Northern','train'],['2/17','劍橋回倫敦','19:13','20:04','Great Northern','train'],['2/18','倫敦回巴黎','16:31','19:59','Eurostar','train']];
@@ -1072,33 +1071,10 @@ flag:[[72,14,'START','2/1 台北','23:05 起飛'],[74,1530,'GOAL','2/20 台北',
 wv:[[270,40],[150,70],[330,900],[60,1476],[330,1484],[120,1666],[300,1072]]};
 const $=i=>document.getElementById(i),map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const leg=d=>{const n=+d.id.slice(4);return n>6&&n<12?'i':n>13&&n<19?'u':'p'};
-const P=(c,d)=>`<path class="${c}" d="${d}"/>`,C=(c,x,y,r)=>`<circle class="${c}" cx="${x}" cy="${y}" r="${r}"/>`,G=P('c','M0 232h240v30H0z');
-const cloud=(x,y)=>P('w',`M${x} ${y}q2-18 22-16 8-18 28-10 20-8 26 12 18 0 18 14z`),wave=(c,y)=>P(c,`M0 ${y}q20-12 40 0t40 0 40 0 40 0 40 0 40 0v60H0z`);
-const plane=`<g transform="rotate(-14 120 130)">${P('a','M118 122L88 84h16l46 38z')+P('w','M52 118L34 78h19l28 34zM44 128q0-16 28-16h104q30 2 38 16-8 13-38 13H72q-28 0-28-13z')+P('b','M112 134l-40 46h19l58-46z')}<path class="lc" stroke-dasharray="1 10" d="M82 124h88"/></g>`;
-const V={
-2:P('b','M50 232V104h46v34h48v-34h46v128z')+P('c','M45 96h56v10H45zM139 96h56v10h-56zM50 154h140v7H50zM120 38l5 100h-10zM62 232v-24q11-18 22 0v24zM109 232v-18q11-14 22 0v18zM156 232v-24q11-18 22 0v24z')+C('c',120,182,20)+C('y',120,182,13)+P('y','M58 146v-24q6-9 12 0v24zM76 146v-24q6-9 12 0v24zM152 146v-24q6-9 12 0v24zM170 146v-24q6-9 12 0v24z')+G,
-3:P('a','M0 232V142h240v90z')+P('b','M0 142l10-22h52l10 22zM168 142l10-22h52l10 22z')+P('b','M12 156h10v18H12zM32 156h10v18H32zM52 156h10v18H52zM178 156h10v18h-10zM198 156h10v18h-10zM218 156h10v18h-10z')+P('w','M120 84l88 148H32z')+P('a','M120 84l88 148h-88z')+'<path class="lb" d="M91 133h58M61 183h118M120 84v148M91 133l58 99M149 133l-58 99M61 183l30 49M179 183l-30 49"/>'+G,
-4:P('b','M0 232v-60q20-90 120-126 100 36 120 126v60z')+C('c',120,146,78)+C('w',120,146,67)+'<circle cx="120" cy="146" r="56" fill="none" stroke="var(--c)" stroke-width="11" stroke-dasharray="4 25.320"/><path class="lb" style="stroke-width:7" d="M120 146v-38M120 146l28 20"/>'+C('c',120,146,7)+G,
-5:P('b','M14 236q22-54 64-62h84q42 8 64 62z')+P('w','M56 212v-28h24v-18h22v-22h38v20h22v20h24v28z')+P('c','M97 144l7-18h32l7 18zM120 28l9 72h-18zM52 184l16-12 16 12zM76 166l15-12 15 12zM138 164l12-11 14 11zM158 184l14-12 18 12z')+P('w','M110 126v-28h20v28z')+P('y','M66 192h8v11h-8zM90 176h8v11h-8zM112 154h7v12h-7zM125 154h7v12h-7zM146 176h8v11h-8zM170 192h8v11h-8z')+wave('a',232),
-6:P('w','M58 236v-70h124v70zM90 168v-34q0-52 30-68 30 16 30 68v34zM46 186v-22q0-26 16-34 16 8 16 34v22zM162 186v-22q0-26 16-34 16 8 16 34v22z')+P('b','M90 134h60v7H90zM114 66V50h12v16zM58 130v-10h8v10zM174 130v-10h8v10zM74 232v-26q10-15 20 0v26zM109 232v-28q11-16 22 0v28zM146 232v-26q10-15 20 0v26z')+P('a','M134 80q16 18 16 54v34h-12v-34q0-34-4-54z')+P('c','M20 262l26-32h148l26 32z'),
-7:plane+wave('y',206)+wave('a',226)+'<path class="lw" opacity=".7" d="M50 198q-10-12 0-22t0-20M196 196q-10-12 0-22t0-20"/>',
-8:[56,82,108,134,162,186,170,192,150,122,92,66,44].map((h,i)=>P(i%3==1?'b':i%3?'a':'c',`M${-10+i*20} 262v${-h}l10-6 10 6v${h}z`)).join('')+wave('w',236),
-9:P('c','M0 218l34-66 16 22 26-66 20 34 26-66 30 68 18-28 28 46 16-14 26 70z')+P('w','M76 108l-12 30 10-5 9 9 7-13zM122 76l-16 36 13-6 9 11 9-12 5 2zM170 116l-10 15 10-1 7 9 5-7z')+P('b','M0 208h240v54H0z')+P('w','M24 236l14-32 28-9 16 20 10 21zM134 242l20-42 34 5 24 37z')+P('a','M66 195l16 20 10 21H66zM188 205l24 37h-28z'),
-10:P('c','M0 262V116q40-22 92-14h56q52-10 92 12v148z')+P('a','M0 116q40-22 92-14v9Q42 104 0 128zM148 102q52-10 92 12v12q-46-22-92-14z')+P('w','M92 100h56v150H92z')+P('a','M102 100h5v130h-5zM119 100h4v140h-4zM134 100h5v124h-5z')+'<ellipse class="w" cx="120" cy="250" rx="86" ry="18"/>'+P('y','M16 244l14-18 16 12-9 16zM194 246l10-20 18 8-6 18z'),
-11:'<g opacity=".75">'+P('y','M-10 96q60-54 120-22t140-34v24q-70 2-130 28T-10 124z')+'</g>'+[-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6].map(k=>P(k>0?'a':'w',`M${115+k*13} 236v${-[182,164,138,112,90,74,60][k<0?-k:k]}l5-8 6 8v${[182,164,138,112,90,74,60][k<0?-k:k]}z`)).join('')+P('c','M113 236v-34q7-12 15 0v34z')+P('w','M0 234h240v28H0z'),
-12:P('w','M42 232V94h156v138h-43v-56q0-35-35-35t-35 35v56z')+P('b','M36 84h168v12H36zM42 120h156v6H42z')+P('a','M50 70h140v14H50zM52 142h22v38H52zM166 142h22v38h-22zM184 126h14v106h-14z')+P('y','M60 101h10v12H60zM84 101h10v12H84zM115 101h10v12h-10zM146 101h10v12h-10zM170 101h10v12h-10z')+G,
-13:P('w','M0 236v-78h240v78zM72 236V138h96v98z')+P('b','M0 158l8-20h56l8 20zM168 158l8-20h56l8 20zM66 138l12-26h84l12 26z')+P('b','M10 176h12v30H10zM32 176h12v30H32zM54 176h12v30H54zM84 158h13v30H84zM143 158h13v30h-13zM174 176h12v30h-12zM196 176h12v30h-12zM218 176h12v30h-12zM108 236v-52q12-18 24 0v52z')+C('y',120,126,9)+P('c','M0 236h240v26H0zM10 240l14-42 14 42zM46 242l10-30 10 30zM174 242l10-30 10 30zM202 240l14-42 14 42z'),
-14:P('b','M0 236v-52h8v-14l5-8 5 8v14h28v-14l5-8 5 8v14h38v52zM146 236v-52h38v-14l5-8 5 8v14h28v-14l5-8 5 8v14h8v52z')+P('w','M92 236V104h56v132z')+P('a','M136 104h12v132h-12z')+P('c','M86 104l10-26h48l10 26zM102 78l18-46 18 46zM92 156h56v5H92z')+C('c',120,130,21)+C('w',120,130,15.5)+'<path class="lc" d="M120 130v-10M120 130l7 5"/>'+P('y','M14 196h9v22h-9zM36 196h9v22h-9zM60 196h9v22h-9zM170 196h9v22h-9zM194 196h9v22h-9zM216 196h9v22h-9z')+G,
-15:P('b','M62 262V96l58-40 58 40v166z')+P('w','M56 98l64-46 64 46-6 8-58-42-58 42z')+P('c','M88 134q-6-66 32-66t32 66z')+'<path fill="#e4d7c3" d="M98 130h44v18q-6 18-22 18t-22-18z"/>'+C('c',111,140,2.6)+C('c',129,140,2.6)+'<path class="lc" style="stroke-width:2.500" d="M114 152q6 5 12 0"/>'+P('a','M74 262v-66q0-24 28-26h36q28 2 28 26v66z')+P('w','M74 222h92v11H74z')+P('c','M104 168h32v9h-32z')+C('y',120,188,4)+C('y',120,204,4)+P('y','M112 220h16v15h-16z'),
-16:'<path class="lb" style="stroke-width:5" d="M0 158q36 28 58-44M240 158q-36 28-58-44"/>'+P('b','M84 122h72v11H84zM84 142h72v6H84zM0 198h240v12H0z')+P('w','M50 240V108h38v132zM152 240V108h38v132z')+P('a','M78 108h10v132H78zM180 108h10v132h-10z')+P('c','M45 108l24-50 24 50zM147 108l24-50 24 50zM60 150v-18q6-9 12 0v18zM162 150v-18q6-9 12 0v18zM58 198v-26q9-14 18 0v26zM160 198v-26q9-14 18 0v26z')+wave('b',240),
-17:P('w','M48 220V114h144v106zM82 114l38-28 38 28zM40 220V92h17v128zM183 220V92h17v128z')+P('b','M40 92l8-26 9 26zM183 92l8-26 9 26zM86 212v-60q34-48 68 0v60z')+'<path class="lw" d="M103 142v70M120 128v84M137 142v70M86 176h68"/>'+wave('a',224)+P('c','M52 240h136l-12 11H64zM150 214h13v28h-13z')+C('c',156,206,7)+'<path class="lc" d="M170 182l-5 72"/>',
-18:P('b','M0 232v-60l30-18 40 14 60-26 110 40v50z')+P('w','M-4 136h118q66 4 104 66 6 17-14 21H-4z')+P('c','M144 150q30 12 46 36h-44q-9 0-9-9v-20q0-8 7-7zM8 154h22v18H8zM42 154h22v18H42zM76 154h22v18H76z')+P('a','M-4 190h214l6 12H-4z')+G+P('w','M0 238h240v3H0z'),
-19:plane+cloud(8,226)+cloud(128,244)+cloud(150,84)};
-const pic=d=>`<svg viewBox="0 0 240 262" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${C('s',120,136,96)}${V[+d.id.slice(4)]||''}</svg>`;
 const img=k=>{const [t,pos,w,h]=PH[k];return `<img src="img/${k}.webp" width="${w}" height="${h}" alt="${t}" loading="lazy" decoding="async" style="object-position:${pos}">`};
 const snap=a=>a?`<div class="snap n${a.length}">${a.map(k=>`<figure class="ph">${img(k)}<figcaption aria-hidden="true">${PH[k][0]}</figcaption></figure>`).join('')}</div>`:'';
 const bow='<svg class="bow" viewBox="0 0 120 76" aria-hidden="true"><path fill="var(--b)" d="M52 38L34 72l14-3 8 7 8-34zM68 38l18 34-14-3-8 7-8-34z"/><path fill="var(--l)" d="M60 34C44 6 12-2 7 12c-5 15-3 32 5 41 9 9 36-3 48-19zM60 34C76 6 108-2 113 12c5 15 3 32-5 41-9 9-36-3-48-19z"/><path fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" opacity=".75" d="M20 18q12 2 22 11M100 18q-12 2-22 11"/><rect x="47" y="21" width="26" height="27" rx="10" fill="var(--b)"/></svg>';
-const hero=d=>`<div class="hero">${img(HP[+d.id.slice(4)])}${bow}<span class="dot">${pic(d)}</span></div>`;
+const hero=d=>`<div class="hero">${img(HP[+d.id.slice(4)])}${bow}</div>`;
 const li=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
 const box=(k,t,h)=>`<section><h3>${ic(k)}${t}</h3>${h}</section>`;
 const OFF=/marksandspencer|stpancras-|eurostar|relaisdelentrecote|garesetconnexions|sncf-connect|parisaeroport/,
