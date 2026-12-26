@@ -99,6 +99,16 @@ button,input{font:inherit;color:inherit}
 .way ol{list-style:none;margin:0;padding:4px 15px 6px;counter-reset:w}.way li{counter-increment:w;padding:14px 0;position:relative}.way li+li{border-top:2px dotted var(--line)}.way li::before{content:counter(w);position:absolute;z-index:1;left:-5px;top:8px;width:34px;height:34px;border-radius:50%;background:var(--ac);color:#fff;font-weight:900;font-size:18px;display:grid;place-items:center}.way .st{background:var(--soft);margin:0}.way .st img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .see{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;margin-top:9px;font-size:16px;line-height:1.5}.see b{color:var(--ac);font-weight:900}.see:not(:last-child) span{font-weight:900}.way .gn{margin:0;padding:0 15px 15px}
 .go{position:relative;padding:13px 0 13px 26px;display:flex;gap:9px;align-items:center;font-size:15px;line-height:1.45;font-weight:700;color:var(--sub)}.go .ic{width:22px;height:22px}
+.mt,.nr{margin-top:10px;background:var(--card);border-radius:20px;overflow:clip}
+.mt>div{padding:13px 15px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px}.mt>div>*{grid-column:1/-1}.mt h4{grid-column:1!important;font-size:19px;line-height:1.3;font-weight:900;overflow-wrap:anywhere}.mt .pt{grid-column:2!important;font-size:22px;line-height:1.15;font-weight:900;color:var(--ac)}.mt .pick{margin-bottom:3px}.mt p{font-size:15px;line-height:1.5}.mt .ad{font-size:14px;color:var(--sub)}
+.mt .ln{margin-top:7px}.mt .ln button{flex:1;min-height:46px;border:0;border-radius:99px;background:var(--soft);font-weight:900;cursor:pointer;padding:4px 10px}
+.mt summary,.nr summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 15px;line-height:1.4}.mt summary::-webkit-details-marker,.nr summary::-webkit-details-marker{display:none}.mt summary::after,.nr summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 4px 0 auto;border:solid var(--ac);border-width:0 3px 3px 0;transform:rotate(45deg)}[open]>summary::after{margin-top:5px!important;transform:rotate(225deg)!important}
+.mt details{border-top:2px dotted var(--line)}.mt summary{font-weight:900;font-size:15px}
+.mt ol{list-style:none;margin:0;padding:0 15px 9px;counter-reset:o 1}.mt ol li{counter-increment:o}.mt ol a{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:2px 8px;padding:9px 0;min-height:48px;color:var(--ink);text-decoration:none;line-height:1.4;font-weight:900}.mt ol li+li{border-top:2px dotted var(--line)}.mt ol a::before{content:counter(o);color:var(--sub)}.mt ol small{grid-column:2;font-size:14px;font-weight:500;color:var(--sub)}.mt ol b{grid-column:3;grid-row:1;color:var(--ac)}
+.nr>h4{font-size:15px;font-weight:900;color:var(--ac);display:flex;align-items:center;gap:8px;padding:12px 15px 3px}.nr>h4 .ic{width:22px;height:22px}.nr details+details{border-top:2px dotted var(--line)}
+.nr summary span{min-width:0}.nr summary b{display:block;font-size:17px;font-weight:900;overflow-wrap:anywhere}.nr summary i{display:inline-block;font-style:normal;font-size:13px;line-height:22px;font-weight:900;background:var(--lemon);border-radius:99px;padding:0 10px;margin-bottom:2px}.nr summary small{display:block;font-size:14px;line-height:1.45;color:var(--sub)}
+.nr .in{padding:0 15px 14px;display:grid;gap:6px;font-size:15px;line-height:1.55}.nr .in .ad{font-size:14px;color:var(--sub)}.nr .in .ln{margin-top:4px}
+.rt{margin-top:10px;display:flex;align-items:center;gap:11px;min-height:56px;border:2px solid var(--ac);border-radius:20px;padding:9px 14px;text-decoration:none;color:var(--ink);font-weight:900;line-height:1.35}.rt .ic{flex:none;width:28px;height:28px}.rt small{display:block;font-size:14px;line-height:1.45;font-weight:700;color:var(--sub);margin-top:2px;overflow-wrap:anywhere}
 .s.on::before{box-shadow:0 0 0 5px var(--lemon)}
 .gn{margin-top:18px;font-size:15px;color:var(--sub)}
 .meal h2{font-size:22px;padding:24px 20px 11px;display:flex;justify-content:space-between;align-items:baseline}.meal h2 small{font-size:14px;font-weight:700;color:var(--sub)}
@@ -264,7 +274,7 @@ f:{'早餐':[
 {id:'feb-3',n:'2/3',w:'星期三',t:'聖禮拜堂、歌劇院、羅浮宮夜間',s:'羅浮宮週三開到 21:00，所以白天先走戶外，天黑後再進館。',
 tl:[['約 07:50','出門吃早餐','首選從住宿走約 8 分鐘，07:30 開。吃完 08:35 前上車。'],
 ['09:00','聖禮拜堂','Strasbourg–Saint-Denis 搭 4 號線，5 站直達 Cité。準時到就好，早到也不能先進。約 1 小時。'],
-['約 11:00','加尼葉歌劇院入內','從 Châtelet 搭 7 號線到 Opéra。看大樓梯和大廳。'],
+['約 11:00','加尼葉歌劇院入內','有去 Stohrer 就從 Sentier 搭 3 號線到 Opéra，沒去就從 Châtelet 搭 7 號線。看大樓梯和大廳。'],
 ['約 12:10','拉法葉百貨','從歌劇院後面走約 3 分鐘。先看彩繪玻璃圓頂，再上免費屋頂看歌劇院。約 40 分鐘，天氣不好時屋頂會關。'],
 ['約 13:00','歌劇院附近午餐',''],
 ['約 14:15','凡登廣場、杜樂麗花園、協和廣場','從歌劇院一路往南走，趁天亮拍照。'],
@@ -696,7 +706,7 @@ const SH={
 ['Merci','111 Boulevard Beaumarchais','週二 10:30 到 19:30','大型選物店，衣服、餐具、文具都有，中庭很好拍。','Paris'],
 ['Shakespeare and Company','37 Rue de la Bûcherie','週二 10:00 到 20:00','行程本來就會到。買書可以請店員蓋章，店內不能拍照。','Paris']]],
 3:[[['Monoprix Opéra','23 Avenue de l\u0027Opéra','週三 08:00 到 22:00','歌劇院走到羅浮宮的路上。餅乾、巧克力、鹽之花、購物袋都便宜，伴手禮在這裡補。','Paris']],
-[['Stohrer','51 Rue Montorgueil','週三 08:00 到 20:30','1730 年開的甜點店，蘭姆巴巴是招牌。晚餐前先繞過去買。','Paris'],
+[['Stohrer','51 Rue Montorgueil','週三 08:00 到 20:30','1730 年開的甜點店，蘭姆巴巴是招牌。看完聖禮拜堂先繞過去，買一份當點心。','Paris'],
 ['Legrand Filles et Fils','1 Rue de la Banque','沒查到時間','薇薇安拱廊旁的老酒舖，也賣糖果。19:30 才走到，可能只能看櫥窗。','Paris'],
 ['E. Dehillerin','18 Rue Coquillière','週三 09:00 到 18:00','1820 年開的廚具店，銅鍋、烤模都有。要去就排在聖禮拜堂和歌劇院中間，約看 20 分鐘。','Paris']]],
 4:[[['Monoprix Rouen','73 Rue du Gros-Horloge','週四約 08:30 到 21:00','在大鐘樓那條街上，買水和諾曼第餅乾、蘋果汁。','Rouen'],
@@ -886,7 +896,7 @@ const MI={'早餐':'cup','午餐':'fork','晚餐':'wine','車上晚餐':'train'}
 K.walk='m:M7.500 2.500q4.500-.5 5 5 .3 4-1.500 7.500l-5.500-.8Q3.500 11 4 7q.4-4 3.500-4.500z|l:M5.300 16.300l5.500.8q.6 4-2.300 4.400-3.300.3-3.200-5.200z|m:M23.500 9.500q3.800.3 4.300 4.500.4 4-1.800 7.300l-5.600.7Q18.500 18 18.900 14q.6-4.700 4.600-4.500z|l:M20.900 24l5.500-.8q.3 5.300-2.800 5.700-3 .2-2.700-4.900z';
 const GO={
 2:['clock 入境、領行李約 2 小時','train 電車＋RER B＋5 號線，約 1 小時 20 分','walk 走路約 8 分','walk 走路約 10 分','walk 走路約 17 分','walk 走路約 20 分','walk 走路約 12 分','walk 走路約 7 分','walk 走路約 10 分','metro 4 號線直達，約 25 分'],
-3:['metro 4 號線直達，約 20 分','metro 7 號線，約 20 分','walk 走路約 3 分','walk 走路約 8 分','walk 走路約 6 分','walk 走路約 22 分，或 1 號線 2 站','walk 走路約 5 分','walk 走路約 5 分','metro 3 號線直達，約 20 分'],
+3:['metro 4 號線直達，約 20 分','metro 地鐵約 20 分','walk 走路約 3 分','walk 走路約 8 分','walk 走路約 6 分','walk 走路約 22 分，或 1 號線 2 站','walk 走路約 5 分','walk 走路約 5 分','metro 3 號線直達，約 20 分'],
 4:['metro 3 號線直達，約 15 分','walk 走路約 5 分','train 火車 1 小時 15 分，再走約 17 分','walk 走路約 5 分','walk 走路約 3 分','walk 走路約 10 分','walk 走路約 8 分','walk 走路約 5 分','walk 走路約 16 分到車站','train 火車 1 小時 22 分，再搭地鐵約 15 分','walk 走路約 5 分','metro 12 號線轉 3 號線，約 35 分'],
 5:['metro 走路＋4 號線，約 40 分','walk 就在車站裡','train 火車 1 小時 30 分','bus 巴士 1 小時 15 分','bus 接駁車約 12 分，再走上坡約 20 分','walk 走下山約 10 分','bus 接駁車約 12 分','walk 走路約 10 分','clock 16:25 前到站牌','bus 巴士 1 小時 15 分','train 火車 1 小時 32 分，再走約 6 分','metro 4 號線直達，約 35 分'],
 6:['metro 3 號線轉 12 號線，約 35 分','walk 上坡約 10 分，或搭纜車','walk 走路約 4 分','walk 走路約 8 分','walk 走路約 5 到 12 分','metro 走到 Pigalle，搭 12 號線，約 25 分','walk 走路約 13 分','walk 走路約 8 分','walk 走路約 13 分','metro 4 號線直達，約 30 分'],
@@ -1158,7 +1168,7 @@ const num=d=>+d.id.slice(4),leg=d=>{const n=num(d);return n>6&&n<12?'i':n>13&&n<
 const img=(k,small)=>{const [t,pos,w,h]=PH[k];return `<img src="../img/${small?'s/':''}${k}.webp" width="${w}" height="${h}" alt="${t}" loading="lazy" decoding="async" style="object-position:${pos}">`};
 const OFF=/chateauversailles|marksandspencer|stpancras-|eurostar|relaisdelentrecote|garesetconnexions|sncf-connect|parisaeroport/,
 town=(d,m)=>({'feb-4':m==='午餐'?'Rouen':'Paris','feb-5':m==='午餐'?'Le Mont-Saint-Michel':'Paris','feb-13':m==='晚餐'?'Paris':'Versailles','feb-14':m==='早餐'?'Paris':'London','feb-19':'CDG Airport Terminal 1'}[d]??city(d)),
-place=(r,d,m)=>[r[0],r[1].split('，')[0].replace('瑪黑區','Le Marais').replace(/\s*\d*\s*[\u3400-\u9fff].*$/,'').trim(),town(d,m)].filter(Boolean).join(' ');
+place=(r,{id:d},m)=>[r[0],r[1].split('，')[0].replace('瑪黑區','Le Marais').replace(/\s*\d*\s*[\u3400-\u9fff].*$/,'').trim(),town(d,m)].filter(Boolean).join(' ');
 const rec=t=>{const own=t[0]==='~';if(!t.includes('|'))return `<p class="rec">${t}</p>`;return `<div class="rec"><b>${ic(own?'fork':'heart')}${own?'可以點':'網路推薦點'}</b><ul>${t.replace('~','').split('、').map(x=>{const [z,o]=x.split('|');return `<li>${z}${o?` <small translate="no">${o}</small>`:''}</li>`}).join('')}</ul></div>`};
 
 // 現在的日期和時間，用手機的時鐘（出國後手機會自動換成當地時間）
@@ -1216,8 +1226,51 @@ const RP={'Stohrer':'s_stohrer',
 'Regency Café':'r_regency',
 'Museum Tavern':'r_museumt',
 'The Eagle':'r_eagle'};
+// 每一餐、每家店排在時間表的哪一站
+const MSTEP={2:[3,4,9],3:[0,4,8],4:[1,5,10],5:[1,7,11],6:[1,4,9],7:[2],11:[2],13:[0,3,7],14:[0,4,7],15:[1,4,8],16:[1,4,11],17:[1,6,11],18:[2,4,6],19:[3]};
+const SI={
+2:[[[2,'放完行李、吃早餐前先去，走約 4 分鐘',10],[4,'就在午餐旁邊，走約 2 分鐘'],[5,'離孚日廣場約 6 分鐘']],[[5,'往市政廳的路上',10],[3,'早餐後有空再去，會多走約 20 分鐘'],[4,'午餐後往孚日廣場的路上，14:00 前到',10],[4,'午餐後有空再去，會多走約 10 分鐘'],[8,'就在這一站，點開看營業時間']]],
+3:[[[4,'午餐後往凡登廣場，多繞約 8 分鐘']],[[1,'走約 20 分鐘。買完到 Sentier 站搭 3 號線，3 站就到 Opéra',10],[7,'就在薇薇安拱廊旁邊'],[1,'離 Stohrer 約 5 分鐘。兩家都逛，11:00 會趕不到歌劇院']]],
+4:[[[7,'就在大鐘樓這條街上'],[9,'17:23 回到巴黎，下車後在站內買']],[[7,'下大鐘樓後，往舊市集廣場的路上',10],[3,'往聖馬克盧教堂的路上']]],
+5:[[[7,'午餐後、去水壩前先買',10]],[[6,'逛大街時會經過']]],
+6:[[[6,'就在這一站，點開看營業時間'],[4,'午餐後往紅磨坊，多繞約 7 分鐘']],[[7,'聖許畢斯教堂旁，走約 3 分鐘',10],[7,'從樂蓬馬歇走來，快到聖日耳曼德佩教堂前'],[8,'公園出來走約 18 分鐘，再走 7 分鐘到晚餐。週六關門時間各網站寫的不同，先查地圖']]],
+7:[[[2,'在車站裡，搭 RER B 前買'],[2,'在車站裡，搭 RER B 前買']],[]],
+8:[[[3,'看完黑沙灘，看導遊停不停']],[[3,'和超市在同一區']]],
+9:[[[1,'午餐前後，看導遊停不停']],[]],
+10:[[[1,'往斯科加爾瀑布會經過，看導遊停不停'],[4,'到飯店後，18:30 前']],[]],
+11:[[[2,'離彩虹街約 5 分鐘，伴手禮在這裡買',20]],[[2,'就在彩虹街上'],[2,'就在彩虹街上']]],
+12:[[[6,'回飯店後走過去',15]],[]],
+13:[[[7,'離晚餐約 3 分鐘，搭船前買']],[[6,'19:00 前下塔才繞過去，再走 5 分鐘到晚餐'],[0,'從車站走到宮殿的路上，08:15 前到才逛得到']]],
+14:[[[4,'離 Dishoom 約 2 分鐘'],[8,'回到朋友家附近再買'],[5,'到朋友家附近時，17:00 前']],[[4,'午餐後走回車站'],[4,'離 Dishoom 約 3 分鐘，走回車站時會經過']]],
+15:[[[8,'離晚餐約 1 分鐘，看音樂劇前買']],[[8,'晚餐後、開演前，走約 3 分鐘',10],[8,'和 Whittard 在同一個市場裡'],[8,'離晚餐約 5 分鐘，19:00 前']]],
+16:[[[4,'離市場約 4 分鐘'],[11,'晚餐後，走約 5 分鐘']],[[4,'吃完午餐走約 2 分鐘，再去泰特現代',10],[10,'離 Liberty 約 12 分鐘，會壓縮晚餐時間'],[11,'晚餐後，往 Piccadilly Circus 的方向'],[10,'離 Liberty 約 2 分鐘']]],
+17:[[[8,'16:45 離開博物館先來買，再走 6 分鐘到國王學院'],[11,'晚餐前後都可以']],[[5,'就在國王學院對面，往三一學院會經過'],[7,'撐篙上岸後，往博物館的路上'],[5,'就在這一站，點開看營業時間']]],
+18:[[[4,'午餐後往大英圖書館的路上',10],[-1]],[[4,'離午餐約 3 分鐘，和大英圖書館反方向'],[4,'大英博物館旁邊'],[6,'在車站裡，報到前買']]],
+19:[[],[[3,'過安檢後就會看到']]]};
+// 步行路線用的名稱
+const RN={"Le Mur des Je t'aime":'愛牆','Borough Market':'波羅市場','Grand Trianon':'大特里亞農宮','Petit Trianon':'小特里亞農宮','Gare de Versailles Château Rive Gauche':'Rive Gauche 車站','Gare de Rouen Rive Droite':'魯昂車站','Gare Saint-Lazare':'Saint-Lazare 車站','Cambridge Station':'劍橋車站','St Pancras International':'St Pancras 車站','Barrage':'水壩','Punting on the River Cam':'撐篙碼頭','Choral Evensong':'國王學院'},
+RQ={'Punting on the River Cam':'Mill Lane Cambridge','Choral Evensong':"King's College Chapel Cambridge",'South Bank':'Southbank Centre London'},
+RX=['Le Marais','Quartier Latin','Montmartre','Soho','Covent Garden',"King's Cross",'West End'],RY=[...RX,'Grand Canal','Jardins de Versailles','Cambridge','Arc de Triomphe'];
+const meals=(d,i)=>(MSTEP[num(d)]||[]).flatMap((k,j)=>k===i?[[j,...Object.entries(d.f)[j]]]:[]);
+const stops=(d,i)=>(SI[num(d)]||[]).flatMap((g,j)=>g.flatMap((x,k)=>x[0]===i?[{r:SH[num(d)][j][k],j,k,h:x[1],m:x[2]}]:[])).sort((a,b)=>!!b.m-!!a.m);
+const smap=r=>r[0].split('、')[0]+' '+r[1]+' '+r[4];
+const mealCard=(d,i)=>meals(d,i).map(([j,m,a])=>{const p=a.find(r=>r[8]),o=a.filter(r=>r!==p),q=r=>r[1]&&r[1]!=='車上餐車'?map(place(r,d,m)):'',t=p[4].includes('|')?p[4].replace('~','').split('、').map(x=>x.split('|')[0]).slice(0,3).join('、'):'';
+  return `<div class="mt"><div><span class="pick">${m}首選</span><h4 translate="no">${p[0]}</h4>${p[2]?`<b class="pt">${p[2]}</b>`:''}${p[1]?`<p class="ad">${p[1]}</p>`:''}${t?`<p>可以點：${t}</p>`:''}<p class="ln">${q(p)?`<a href="${q(p)}">${ic('pin')}地圖</a>`:''}<button type="button" data-eat="${j}">菜色和評價</button></p></div><details><summary>換別間，還有 ${o.length} 間</summary><ol>${o.map(r=>{const u=q(r);return `<li><a${u?` href="${u}"`:''}>${r[0]}<small>${r[1]}</small>${r[2]?`<b>${r[2]}</b>`:''}</a></li>`}).join('')}</ol></details></div>`}).join('');
+const shopCard=(d,i)=>{const a=stops(d,i);return a.length?`<div class="nr"><h4>${ic('shop')}附近順路逛</h4>${a.map(({r,j,h,m})=>`<details><summary>${ic(j?'shop':'cart')}<span>${m?`<i>建議停 ${m} 分</i>`:''}<b translate="no">${r[0]}</b><small>${h}</small></span></summary><div class="in"><p>${r[3]}</p><p>${r[2]}</p><p class="ad" translate="no">${r[1]}</p>${RP[r[0]]?pics([RP[r[0]]]):''}<p class="ln"><a href="${map(smap(r))}">${ic('pin')}地圖</a></p></div></details>`).join('')}</div>`:''};
+// 步行路線：連續用走的幾站串成一條，Google 地圖在手機上一次最多 5 個點
+const walk=d=>{const n=num(d),out={};if(n>7&&n<11)return out;
+  const pts=d.tl.map((x,i)=>{const t=x[1].split('、').map(z=>z.replace(/(入內|外觀|登頂|看日落)$/,'')),l=((LN[n]||[])[i]||'').split('・').filter(Boolean),meal=meals(d,i);
+    return [...l.map((z,j)=>[RN[z]||(!meal.length&&t[j])||z,RQ[z]||(NOMAP.includes(z)||RY.includes(z)?'':(z+' '+(AT[z]??CT[n])).trim())]),
+      ...(n===11?[]:meal).map(([j,m,a])=>{const p=a.find(r=>r[8]);return [p[0],p[1]&&p[1]!=='車上餐車'?place(p,d,m):'']}),
+      ...stops(d,i).filter(z=>z.m).map(({r})=>[r[0],smap(r)])].filter(z=>z[1]&&!/^(CDG|Aéroport)/.test(z[1]))});
+  const put=(i,c)=>{if(c.length>1)out[i]=[...(out[i]||[]),c]};
+  for(let i=0;i<pts.length;){let e=i;while(e<pts.length-1&&/^walk .*(走路約|下山|上坡)/.test(GO[n][e]))e++;
+    let from=i,c=[];for(let k=i;k<=e;k++){if(c.length&&c.length+pts[k].length>5){put(from,c);c=[c[c.length-1]];from=k-1}if(!c.length)from=k;c=[...c,...pts[k]]}
+    put(from,c);i=e+1}
+  return out};
+const wlink=c=>{const e=encodeURIComponent,m=c.slice(1,-1).map(x=>e(x[1])).join('%7C');return `<a class="rt" href="https://www.google.com/maps/dir/?api=1&amp;origin=${e(c[0][1])}&amp;destination=${e(c[c.length-1][1])}${m?'&amp;waypoints='+m:''}&amp;travelmode=walking">${ic('walk')}<span>打開步行路線<small>${c.map(x=>x[0]).join(' → ')}</small></span></a>`};
 const VIEW={
-tl:d=>{const n=num(d),on=live(d);return `<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<span>${GO[n][i-1].replace(/^\S+ /,'')}</span></li>`:''}<li class="s${i===on?' on':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><time>${x[0]}${x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1]}</h3>${x[2]?`<p>${x[2]}</p>`:''}${way((WAY[n]||{})[i])}${spots(n,(LN[n]||[])[i])}${pics((TP[n]||{})[i])}</li>`).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
+tl:d=>{const n=num(d),on=live(d),W=walk(d);return `<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<span>${GO[n][i-1].replace(/^\S+ /,'')}</span></li>`:''}<li class="s${i===on?' on':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><time>${x[0]}${x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1]}</h3>${x[2]?`<p>${x[2]}</p>`:''}${way((WAY[n]||{})[i])}${spots(n,((LN[n]||[])[i]||'').split('・').filter(z=>!(meals(d,i).length&&RX.includes(z))).join('・'))}${pics((TP[n]||{})[i])}${mealCard(d,i)}${shopCard(d,i)}${(W[i]||[]).map(wlink).join('')}</li>`).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
 eat:d=>Object.entries(d.f).map(([m,a],j)=>`<section class="meal"><h2>${m}<small>左右滑，共 ${a.length} 間</small></h2><div class="row" tabindex="0" aria-label="${m}的餐廳">${a.map((r,i)=>`<article class="r" id="eat-${j}-${i}">${r[8]?'<span class="pick">首選</span>':''}<header><div><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${r[2]}</b>${r[3]}</div>`:''}</header>${RP[r[0]]?pics([RP[r[0]]]):''}${rec(r[4])}<p class="k"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]||r[1]&&r[1]!=='車上餐車'?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`).join('')}</div></section>`).join(''),
 shop:d=>{const g=SH[num(d)],card=(r,k)=>`<article class="sh" id="shop-${k}"><h3 translate="no">${r[0]}</h3><p class="ad" translate="no">${r[1]}</p><p class="hr">${ic('clock')}${r[2]}</p><p>${r[3]}</p>${RP[r[0]]?pics([RP[r[0]]]):''}<a href="${map(r[0].split('、')[0]+' '+r[1]+' '+r[4])}" aria-label="在地圖打開 ${r[0]}">${ic('pin')}地圖</a></article>`;
 return [['附近超市',0,'cart'],['必逛小店',1,'shop']].map(([t,j,k])=>g[j].length?`<section class="shs"><h2>${ic(k)}${t}</h2>${g[j].map((r,i)=>card(r,j+'-'+i)).join('')}</section>`:'').join('')+'<p class="gn pad">時間是 2026 年 12 月底從網路查的，出發前用地圖再看一次。</p>'},
@@ -1239,6 +1292,7 @@ const showDay=i=>{cur=i;const d=D[i],n=num(d),a=D[i-1],b=D[i+1],p=$('pills');
   if(Math.round($('deck').scrollLeft/step())!==i)$('deck').scrollTo({left:i*step(),behavior:'instant'});
   document.querySelector('#nav a:nth-child(2)').href='#'+d.id;showSeg('tl')};
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showSeg(b.dataset.s)});
+$('body').addEventListener('click',e=>{const b=e.target.closest('[data-eat]');if(b){showSeg('eat');$('eat-'+b.dataset.eat+'-0').closest('.meal').scrollIntoView({block:'start',behavior:'instant'})}});
 let tm,swiped=false;
 $('deck').addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{if($('day').hidden)return;const i=Math.round($('deck').scrollLeft/step());if(i!==cur&&D[i]){swiped=true;location.replace('#'+D[i].id)}},130)},{passive:true});
 $('deck').addEventListener('keydown',e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k&&D[cur+k]){e.preventDefault();location.hash=D[cur+k].id}});
