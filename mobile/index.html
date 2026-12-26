@@ -95,6 +95,9 @@ button,input{font:inherit;color:inherit}
 .pl{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}.pl a,.pl span{display:inline-flex;align-items:center;gap:6px;min-height:44px;background:var(--card);border-radius:99px;padding:5px 15px 5px 11px;font-size:15px;line-height:1.3;font-weight:700;text-decoration:none}.pl .ic{width:19px;height:19px}.pl span{background:none;padding:5px 0;color:var(--sub);min-height:0}
 .ph{display:grid;gap:9px;margin-top:11px}.ph.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.ph img{width:100%;aspect-ratio:3/2}.ph.n2 img{aspect-ratio:1}
 .ph figcaption{font-size:13.5px;line-height:1.35;font-weight:700;margin-top:5px;color:var(--sub)}
+.way{margin-top:10px;background:var(--card);border-radius:20px;overflow:clip}.way summary{display:flex;align-items:center;gap:11px;padding:12px 15px;min-height:60px;cursor:pointer;list-style:none;font-size:14px;line-height:1.35;font-weight:700;color:var(--sub)}.way summary::-webkit-details-marker{display:none}.way summary span{flex:1;min-width:0}.way summary b{display:block;font-size:17px;color:var(--ink)}.way summary small{flex:none;background:var(--ac);color:#fff;border-radius:99px;padding:4px 13px;font-size:14px;font-weight:900}.way summary .ic{width:30px;height:30px}.way[open] summary{border-bottom:2px dotted var(--line)}
+.way ol{list-style:none;margin:0;padding:4px 15px 6px;counter-reset:w}.way li{counter-increment:w;padding:14px 0;position:relative}.way li+li{border-top:2px dotted var(--line)}.way li::before{content:counter(w);position:absolute;z-index:1;left:-5px;top:8px;width:34px;height:34px;border-radius:50%;background:var(--ac);color:#fff;font-weight:900;font-size:18px;display:grid;place-items:center}.way .st{background:var(--soft);margin:0}.way .st img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.see{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;margin-top:9px;font-size:16px;line-height:1.5}.see b{color:var(--ac);font-weight:900}.see:not(:last-child) span{font-weight:900}.way .gn{margin:0;padding:0 15px 15px}
 .go{position:relative;padding:13px 0 13px 26px;display:flex;gap:9px;align-items:center;font-size:15px;line-height:1.45;font-weight:700;color:var(--sub)}.go .ic{width:22px;height:22px}
 .s.on::before{box-shadow:0 0 0 5px var(--lemon)}
 .gn{margin-top:18px;font-size:15px;color:var(--sub)}
@@ -161,7 +164,7 @@ button,input{font:inherit;color:inherit}
 <div class="pad"><div id="next"></div><a class="left" href="#lists" id="left"></a>
 <div class="find"><input type="search" id="q" placeholder="找景點、餐廳或小店" aria-label="找景點、餐廳或小店" autocomplete="off" enterkeyhint="search"></div><div class="hits" id="hits" hidden></div>
 <h2 class="t">每天一張郵票</h2><p>點一張，就會打開那天的行程。</p><div id="alb"></div>
-<h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 103 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
+<h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 113 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
 </div>
 <div class="view" id="day" hidden>
 <nav class="bar" aria-label="日期"><div class="pills" id="pills"></div></nav>
@@ -187,7 +190,7 @@ button,input{font:inherit;color:inherit}
 <div class="pad"><h2 class="t">票券與固定交通</h2><div class="cd"><div class="sum"><div>法國合計約<b>€235</b></div><div>英國合計約<b>£189.90</b></div></div><h3>法國</h3><ul class="cost"><li><span>羅浮宮</span><b>€32</b></li><li><span>聖禮拜堂（有網站稱 2027 年為 €23）</span><b>€22</b></li><li><span>加尼葉歌劇院</span><b>€25</b></li>
 <li><span>奧賽週四晚間票（各站寫 €10 或 €12）</span><b>€12</b></li><li><span>凡爾賽宮全區票</span><b>€27</b></li><li><span>艾菲爾鐵塔登頂電梯票</span><b>€37.70</b></li><li><span>聖米歇爾山修道院</span><b>€13</b></li>
 <li><span>雷恩到聖米歇爾山巴士來回，起價</span><b>€25</b></li><li><span>魯昂大鐘樓</span><b>€7.85</b></li><li><span>Navigo 週票（2/1 到 2/7）</span><b>€33.40</b></li></ul><h3>英國</h3><ul class="cost"><li><span>英國 ETA</span><b>£20</b></li><li><span>倫敦塔</span><b>£38</b></li><li><span>西敏寺</span><b>£32</b></li><li><span>倫敦交通，5 天都用到 1 到 3 區上限</span><b>£52.50</b></li><li><span>劍橋來回火車，提早訂</span><b>£30.40</b></li><li><span>國王學院禮拜堂（提早訂 £15.75 起）</span><b>£17</b></li></ul><p class="note">未含：巴黎到雷恩火車（12/25 查到來回每人 €68 起）、魯昂火車（12/25 查到來回 €24）、遊船（約 €15 到 €20）、Eurostar（12/25 查到來回 £130.50）、2/13 之後的巴黎車票、寄行李、住宿、自理的餐費。雪橇犬自費 €300。博物館通行證要連續天數使用，這份行程不划算。</p></div>
-<h2 class="t">交通怎麼買</h2><div class="cd"><ul class="dots"><li><b>第一週買 Navigo 週票。</b>€33.40，週一到週日有效，含機場。實體 Navigo Découverte 卡另付 €5，帶一張小張大頭照。也可存進手機。照這份行程第一週的搭車次數，比單買划算。</li>
+<h2 class="t">交通怎麼買</h2><div class="cd"><ul class="dots"><li><b>第一週買 Navigo 週票。</b>€33.40，週一到週日有效，含機場。1/29（五）起可以買 2/1 那一週的。最好用 Île-de-France Mobilités App 買，每人用自己的手機，要註冊並上傳照片。手機買不到，就到 Gare du Nord 地鐵站櫃台辦 Navigo Découverte 卡，另付 €5，帶一張大頭照。有網站說機場車站已經不賣這張卡。</li>
 <li><b>2/13 到 2/14、2/18 到 2/19 買單程票。</b>地鐵、火車、RER 單程 €2.60，機場單程 €14.90。</li>
 <li><b>Eurostar</b> 在官網買。一定要有來回，2/18 當晚回到巴黎。</li>
 <li><b>倫敦地鐵和公車</b>直接感應信用卡，不用買票卡。朋友家在 3 區，1 到 3 區每日上限 £10.50。</li>
@@ -210,6 +213,7 @@ const todo=[
 ['t9','問冰島旅行社','2/7 09:00 前在第 1 航廈哪裡集合，最後搭 FI543 還是 FI545。2/14 離團要不要辦手續。冰洞取消怎麼退費。',''],
 ['b1','2/7 寄行李','用 Gare du Nord 站內的寄物處，每天 06:15 到 23:15，最多放 15 天。每件前 24 小時 €9.50，之後每 24 小時 €6。官網說有時會額滿。','https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/consignes-conciergerie'],
 ['e3','2/18 戴高樂機場旁飯店','選 Roissypôle 區，走路就到 RER 和 CDGVAL。',''],
+['nv','1/29 起買 Navigo 週票','用 Île-de-France Mobilités App 買 2/1 到 2/7 的全區週票，每人 €33.40，各用自己的手機。機場車站可能買不到實體卡，先在台灣試一次。App 不能買的話，2/2 照「看照片走」在 Gare du Nord 辦卡。','https://www.iledefrance-mobilites.fr/en'],
 ['t2','2/3 羅浮宮 16:00','只在官網買。','https://ticket.louvre.fr/en'],
 ['t3','2/3 聖禮拜堂 09:00','選第一個時段。','https://www.sainte-chapelle.fr/en/visit/practical-information'],
 ['t4','2/3 歌劇院 11:00 左右','官網只開放未來 30 天，2/3 的票約 1/4 上架。現場不賣票，買了不能退換。當天可能因排練不開放，先看日曆。','https://www.operadeparis.fr/en/visits/palais-garnier'],
@@ -227,7 +231,7 @@ const todo=[
 const D=[
 {id:'feb-2',n:'2/2',w:'星期二',t:'抵達、瑪黑區、聖母院、拉丁區',s:'前一晚 23:05 從桃園第 2 航廈起飛，直飛 15 小時 40 分。全天不排有時段的門票，走不動就從後面開始刪。',
 tl:[['07:45','BR87 抵達戴高樂機場第 1 航廈','入境加領行李抓 1.5 到 2 小時。第一次登記指紋和臉部會比較久。',1],
-['約 09:30','機場進市區','搭免費的 CDGVAL 到 Aéroport Charles de Gaulle 1 站，在站內買 Navigo 週票，再搭 RER B 到 Gare du Nord，轉 5 號線坐 3 站到 République，走約 5 分鐘到住宿。'],
+['約 09:30','機場進市區','搭免費的 CDGVAL 坐 2 站到 Terminal 3 - Roissypole，換 RER B 直達 Gare du Nord，再轉 5 號線坐 3 站到 République，走約 5 分鐘。週票最好出發前用手機買好。'],
 ['約 10:50','到住宿放行李','這個時間通常還不能入住，先確認能不能放。不能放的話，轉車時就寄在 Gare du Nord 站內，4 到 12 小時每件 €7.50。'],
 ['約 11:00','早餐','前兩間從住宿走 8 到 9 分鐘，第三間在往瑪黑區的路上。'],
 ['約 12:30','瑪黑區午餐','首選從住宿走約 11 分鐘，開到 15:00。早餐吃得飽，就改成 13:00 後再吃。'],
@@ -237,7 +241,7 @@ tl:[['07:45','BR87 抵達戴高樂機場第 1 航廈','入境加領行李抓 1.5
 ['約 17:30','莎士比亞書店、聖米歇爾廣場、拉丁區','從聖母院過橋就是莎士比亞書店，想進去可能要排隊。'],
 ['約 19:00','拉丁區晚餐','首選和 Maison Cluny 都是 19:00 才開，先訂第一個時段。'],
 ['約 20:30','回住宿','Saint-Michel 搭 4 號線直達 Strasbourg–Saint-Denis，走約 9 分鐘。']],
-tr:['巴黎前五晚住 3 區。最近的是 3 號線 Temple 站，走約 2 分鐘；République 站約 5 分鐘，Strasbourg–Saint-Denis 站約 9 分鐘。','RER B 含在 Navigo 週票內，在機場就買好。','市區這一天幾乎都用走的。'],
+tr:['巴黎前五晚住 3 區。最近的是 3 號線 Temple 站，走約 2 分鐘；République 站約 5 分鐘，Strasbourg–Saint-Denis 站約 9 分鐘。','RER B 含在 Navigo 週票內。有網站說機場車站 2025 年 8 月起不再賣實體卡，所以 1/29 起先用手機買。買不到的話，機場先買單程票 €14.90，到 Gare du Nord 再辦卡。','市區這一天幾乎都用走的。'],
 tip:['聖母院傍晚去，能看到白天和點燈後兩種樣子。','聖母院沒有付費快速票。有人賣就是假的或轉賣免費票。','晚餐 19:00 一開店就吃，晚上早睡調時差。'],
 bk:'下雨或太累：只留午餐和聖母院，拉丁區改到 2/6。',
 f:{'早餐':[
@@ -393,7 +397,7 @@ warn:'冰島來回每人只含一件 20 公斤託運，比長榮的兩件 23 公
 tl:[['約 06:45','退房出發','走約 5 分鐘到 République，搭 5 號線 3 站到 Gare du Nord。行李多就搭計程車。'],
 ['約 07:10','寄放多的行李','Gare du Nord 站內寄物處在地下 1 樓，靠 3 號月台、計程車那一側，每天 06:15 開。'],
 ['約 07:25','Gare du Nord 外帶早餐','寄完行李買了就走，首選走到車站 4 分鐘。來不及就在車站裡買。'],
-['約 07:40','RER B 到戴高樂機場','坐到 Aéroport Charles de Gaulle 1 站，再搭免費的 CDGVAL 到第 1 航廈。週票今天還能用。'],
+['約 07:40','RER B 到戴高樂機場','坐到 Aéroport Charles de Gaulle 1 站，上樓換免費的 CDGVAL，坐 2 站到第 1 航廈。週票今天還能用。'],
 ['09:00 前','第 1 航廈跟團會合','照這樣走約 08:30 到，留半小時緩衝。團員搭新航 SQ336，07:30 到同一個航廈。集合地點以說明會資料為準。'],
 ['約 10:30','冰島航空報到','起飛前 2.5 小時開櫃。查到的關櫃時間有 45 和 60 分鐘兩種，最晚 12:00 前辦完。'],
 ['13:00','FI543 起飛','飛 3 小時 40 分，15:40 到凱夫拉維克機場，冰島慢 1 小時。行程表寫也可能改搭 FI545，2026 年是 13:10 起飛。',1],
@@ -751,6 +755,19 @@ const SH={
 ['Fortnum & Mason St Pancras','St Pancras International','每天 08:00 到 20:00','報到前最後買茶的機會。','London']]],
 19:[[],
 [['Extime Duty Free','CDG Terminal 1','每天 05:30 到 22:00','安檢後的免稅店，馬卡龍、巧克力、酒在這裡買，不佔託運重量。','CDG Airport']]]};
+// 看照片走：[標題, [[照片, 看到什麼, 怎麼走]], [[參考文章, 網址]]]
+const WO=[['w_gnsign','藍色圓圈 B，旁邊有小飛機','跟著 RER B 走，過閘門。'],['w_rerscr','螢幕「B Nord」','看 Nord（往北）那一塊，選有寫 Aéroport Charles de Gaulle 2 的車。只寫 Mitry-Claye 的不到機場。右邊的數字是月台，照片上是 43。'],['w_gn43','43 號月台','上車前再看一次月台螢幕，確認有 Aéroport CDG 1。'],['w_cdg1p','站名「Aéroport Charles de Gaulle 1」','在這站下車，不要坐到 CDG 2。搭手扶梯上樓。']],
+WT=[['w_t3gate','「Terminals 1, 2」和 CDGVAL 標誌','從火車站大廳走進這個入口，免費。'],['w_t3t1','「CDGVAL Terminal 1」，箭頭往左下','跟 Terminal 1 的箭頭下樓。往 Terminal 2 的月台是反方向。'],['w_t1in','「Terminal 1」','坐 2 站到終點，沿著電動步道往下，走進第 1 航廈。']];
+const WAY={2:{1:[['第 1 航廈到住宿',[['w_t1gate','白色大看板「CDGVAL」，上方牌子寫 Gare（火車站）','領完行李出關後，跟著 CDGVAL 指標搭電梯往下。看到這個入口就走進去，搭斜坡電動步道上月台。免費，不用票。'],['w_t1plat','橘色的路線圖','這裡是起點站，來的車都能搭。坐 2 站，約 5 分鐘。第 1 站是停車場（Parking），先別下車。'],['w_t3wall','綠色的牆，寫著「Terminal 3 - Roissypole」','在這裡下車，不要坐到 Terminal 2。跟著 Sortie（出口）搭手扶梯上樓。'],['w_t3out','一排矮柱，外面是挑高的大廳','穿過矮柱就是火車站，站名叫 Aéroport Charles de Gaulle 1。手機有週票就直接刷進站，沒有就在售票機買機場單程票，每人 €14.90。'],['w_cdg1','藍色牌子「Tous les trains vont à Paris」','意思是這裡每班車都到巴黎。過閘門後下樓到這個月台。螢幕寫 Aéroport Charles de Gaulle 2 的是反方向。車門沒開就按門上的按鈕。'],['w_gn42','月台上方的「RER B」和 42 號','約 35 分鐘後到 Gare du Nord，下車的月台通常是這裡。票收好，轉地鐵還要再刷。'],['w_gnsign','橘色圓圈 5','搭手扶梯上樓，一路跟著橘色 5 走。藍色 2 和紫色 4 不要跟。'],['w_m5gate','箭頭往下的 Ⓜ 5','這就是 5 號線的閘門，刷同一張票進去。'],['w_m5dir','「Bobigny」和「Place d’Italie」兩個方向','走往 Place d’Italie 的月台，坐 3 站到 République。Bobigny 是反方向。'],['w_rep2','藍色牌子「Sortie 2 r. du Temple」','跟 2 號出口出站，住宿在這一側，走約 5 分鐘。']],[['小氣少年：CDGVAL 圖文','https://nicklee.tw/1109/paris-cdgval/'],['小氣少年：RER B 圖文','https://nicklee.tw/1110/cdg-to-city-rerb/']]],
+['手機買不到週票，在 Gare du Nord 辦卡',[['w_gnfoto','大頭照機「Photomaton」','沒帶照片就在這裡拍。卡片要貼一張約 2.5 × 3 公分的照片。'],['w_gnsell','藍綠色招牌「Tickets」的櫃台','跟櫃台說「Navigo Découverte, semaine, toutes zones」。卡 €5，週票 €33.40。旁邊的售票機買不到這張卡。']],[]]]},
+5:{3:[['雷恩車站到巴士站',[['w_rennes','北側出口外的廣場','下火車後走北側出口（Nord），出站右轉，跟著「Gare Routière」指標走到長途巴士站。月台號碼看現場螢幕。']],[]]]},
+7:{3:[['Gare du Nord 到第 1 航廈',[...WO,...WT],[]]]},
+13:{5:[['凡爾賽搭 RER C 到鐵塔',[['w_versg','站名「Versailles Château Rive Gauche」','凡爾賽有三個車站，認明這個名字，離宮殿最近。'],['w_versgate','驗票閘門','這裡是起點站，每班都往巴黎。在 Champ de Mars – Tour Eiffel 下車。']],[]]]},
+14:{2:[['在 Gare du Nord 找 Eurostar',[['w_gnhall','大廳上方的二樓陽台','Eurostar 在二樓。手扶梯在 17 號月台對面，電梯在 9、10 號月台對面。'],['w_london','英國國旗','沿著二樓陽台走到底就是報到入口。照片比較舊，官網說現在的牌子寫「Hall 2」，一樣認英國國旗。']],[]]],
+5:[['St Pancras 走到 Euston 搭車',[['w_wayout','黃字「Way out」','跟著 Way out 出站，走到 Euston Road 大馬路，右轉直走約 15 分鐘。'],['w_euston','「Euston」車站','進大廳看發車螢幕，找 Lioness 線往 Watford Junction 的車。'],['w_reader','黃色圓形感應器','進站、出站都要感應，每人固定用同一張卡。坐到 Harlesden 下車。']],[]]]},
+18:{7:[['在 St Pancras 找 Eurostar',[['w_spdep','「International Departures」','在下層商店街的中段，過票閘後是安檢和護照檢查。照片比較舊，招牌樣式可能不同。']],[]]],
+10:[['Gare du Nord 到機場飯店',WO,[]]]},
+19:{0:[['機場飯店到第 1 航廈',WT,[]]]}};
 const city=d=>({'feb-4':'','feb-5':'','feb-11':'Reykjavik','feb-13':'','feb-14':'London','feb-15':'London','feb-16':'London','feb-17':'','feb-18':'London'}[d]??'Paris');
 const K={
 cart:'ls:M3 5h4l3.500 14h14|m:M8.300 8.500H28.500l-3 9H10.600z|l:c12.500,25,2.600|l:c22.500,25,2.600',
@@ -934,7 +951,34 @@ const RAIL=[['2/4','巴黎到魯昂','08:40','09:55','NOMAD','train'],['2/4','�
 const DRK=[['wave','冰島的冷水，水龍頭打開就能喝','2/7']],
 TIPS=[['umb','巴黎和倫敦約 3 到 9 度，常下小雨，傘和防水鞋都要帶。'],['mount','冰島約零下 2 到 3 度，風很大。約 09:40 才天亮，17:40 就天黑。'],['heart','2/14 是情人節，倫敦的晚餐一定要先訂位。'],['alert','巴黎寒假從 2/6 開始，英國期中假是 2/15 那週，景點人會變多。']];
 // 照片：PH 說明、對焦、尺寸；TP 時間表；SP 小故事；HP 每日大圖
-const PH={"vosges":["孚日廣場的紅磚樓與噴泉","50% 45%",820,547],
+const PH={"w_t1gate":["第 1 航廈的 CDGVAL 入口","50% 40%",820,615],
+"w_t1plat":["第 1 航廈月台的橘色路線圖","50% 40%",820,615],
+"w_t3wall":["Terminal 3 - Roissypole 站的綠色牆","70% 50%",820,615],
+"w_cdg1":["Aéroport Charles de Gaulle 1 站往月台的手扶梯（2007 年拍）","50% 50%",633,447],
+"w_cdg1p":["Aéroport Charles de Gaulle 1 站的月台","50% 50%",820,615],
+"w_gn42":["Gare du Nord 的 42 號月台","50% 50%",710,473],
+"w_gnsign":["Gare du Nord 站內的轉乘指標","50% 50%",748,562],
+"w_gnsell":["Gare du Nord 地鐵站的售票機和售票口","60% 60%",820,615],
+"w_gnfoto":["Gare du Nord 地鐵站的大頭照機","70% 50%",820,615],
+"w_m5gate":["5 號線的驗票閘門","50% 50%",820,616],
+"w_m5dir":["5 號線入口，寫著兩個方向","50% 50%",615,460],
+"w_rep2":["République 站 2 號出口的牌子","50% 50%",820,615],
+"w_rerscr":["Gare du Nord 站內的 RER 發車螢幕","0% 50%",652,454],
+"w_gn43":["Gare du Nord 的 43 號月台","50% 40%",820,615],
+"w_t3gate":["CDGVAL 入口，往第 1、第 2 航廈","50% 40%",820,615],
+"w_t3t1":["往第 1 航廈的 CDGVAL 牌子","50% 20%",615,820],
+"w_t1in":["從月台走回第 1 航廈","50% 60%",820,615],
+"w_london":["往倫敦候車區的牌子（2015 年拍）","50% 60%",820,547],
+"w_gnhall":["Gare du Nord 的大廳","50% 60%",820,615],
+"w_wayout":["St Pancras 站的出口牌子","50% 50%",820,715],
+"w_euston":["Euston 車站正面","40% 50%",820,548],
+"w_reader":["倫敦的黃色感應器（2007 年拍）","45% 40%",820,615],
+"w_spdep":["St Pancras 的 Eurostar 報到入口（2015 年拍）","50% 40%",820,615],
+"w_t3out":["從 CDGVAL 走進火車站大廳","50% 60%",820,615],
+"w_versg":["Versailles Château Rive Gauche 車站","50% 70%",820,615],
+"w_versgate":["凡爾賽車站的驗票閘門","50% 55%",820,615],
+"w_rennes":["雷恩車站北側廣場","50% 45%",820,565],
+"vosges":["孚日廣場的紅磚樓與噴泉","50% 45%",820,547],
 "vosges2":["孚日廣場的草坪與步道","50% 40%",820,547],
 "cityhall":["巴黎市政廳正面","50% 45%",820,653],
 "stlouis":["從塞納河看聖路易島和聖母院","40% 45%",820,615],
@@ -1087,7 +1131,7 @@ $('alb').innerHTML=LEGS.map(([n,r,a,b])=>`<section class="${leg(D[a])}"><div cla
 $('tips').innerHTML=TIPS.map(x=>`<li>${ic(x[0])}<span>${x[1]}</span></li>`).join('')+DRK.map(x=>`<li>${ic(x[0])}<span>${x[1]} <a href="#feb-${x[2].split('/')[1]}">${x[2]}</a></span></li>`).join('');
 
 // 搜尋：景點、餐廳、小店、小故事
-const IDX=D.flatMap(d=>{const n=num(d);return [...d.tl.map((x,i)=>({d,s:'tl',k:i,a:x[1],b:(LN[n]||[])[i]||'',c:x[2]||''})),...Object.entries(d.f).flatMap(([m,a],j)=>a.map((r,i)=>({d,s:'eat',k:j+'-'+i,a:r[0],b:m,c:r[1]+' '+r[4]}))),...(SH[n]||[]).flatMap((g,j)=>g.map((r,i)=>({d,s:'shop',k:j+'-'+i,a:r[0],b:j?'必逛小店':'附近超市',c:r[1]+' '+r[3]}))),...(ST[n]||[]).map((x,i)=>({d,s:'sto',k:i,a:x[0],b:'小故事　'+x[1],c:x[2]}))]});
+const IDX=D.flatMap(d=>{const n=num(d);return [...d.tl.map((x,i)=>({d,s:'tl',k:i,a:x[1],b:(LN[n]||[])[i]||'',c:(x[2]||'')+((WAY[n]||{})[i]||[]).map(w=>' 看照片走 '+w[0]).join('')})),...Object.entries(d.f).flatMap(([m,a],j)=>a.map((r,i)=>({d,s:'eat',k:j+'-'+i,a:r[0],b:m,c:r[1]+' '+r[4]}))),...(SH[n]||[]).flatMap((g,j)=>g.map((r,i)=>({d,s:'shop',k:j+'-'+i,a:r[0],b:j?'必逛小店':'附近超市',c:r[1]+' '+r[3]}))),...(ST[n]||[]).map((x,i)=>({d,s:'sto',k:i,a:x[0],b:'小故事　'+x[1],c:x[2]}))]});
 $('q').addEventListener('input',e=>{const v=e.target.value.trim().toLowerCase(),box=$('hits');box.hidden=!v;if(!v)return;
   const has=(x,...f)=>f.some(k=>x[k].toLowerCase().includes(v)),r=[...IDX.filter(x=>has(x,'a','b')),...IDX.filter(x=>!has(x,'a','b')&&has(x,'c'))].slice(0,12);
   box.innerHTML=r.length?r.map(x=>`<a href="#${x.d.id}" data-s="${x.s}" data-k="${x.k}"><b>${x.d.n}</b><span>${x.a}<small>${x.b}</small></span></a>`).join(''):'<p>找不到，換個關鍵字試試。</p>'});
@@ -1097,12 +1141,13 @@ let want=null;$('hits').addEventListener('click',e=>{const a=e.target.closest('a
 const CT={2:'Paris',3:'Paris',4:'Rouen',5:'',6:'Paris',7:'Paris',8:'Iceland',9:'Iceland',10:'Iceland',11:'Reykjavik',12:'Paris',13:'Versailles',14:'London',15:'London',16:'London',17:'Cambridge',18:'London',19:''},
 AT={'Gare Saint-Lazare':'Paris',"Musée d'Orsay":'Paris','Gare Montparnasse':'Paris','Gare du Nord':'Paris','Remparts':'Le Mont-Saint-Michel','Grande Rue':'Le Mont-Saint-Michel','Barrage':'Le Mont-Saint-Michel',"King's Cross Station":'London','Aéroport Charles de Gaulle':'','CDG Terminal 1':'','Galeries Lafayette Haussmann':'Paris','Palais Garnier':'Paris','Tour Eiffel':'Paris','Bateaux Parisiens':'Paris','Trocadéro':'Paris','Keflavíkurflugvöllur':'Iceland','Bláa lónið':'Iceland'},
 NOMAP=['Consignes','Aurora','Norðurljós','Blue Lagoon','Détaxe','PABLO','Choral Evensong','Punting on the River Cam','Blue Ice Cave'];
+const way=g=>g?g.map(([t,st,lk])=>`<details class="way"><summary>${ic('cam')}<span>看照片走<b>${t}</b></span><small>${st.length} 步</small></summary><ol>${st.map(([k,a,b])=>`<li><figure class="st">${img(k)}</figure><p class="see"><b>看到</b><span>${a}</span></p><p class="see"><b>怎麼走</b><span>${b}</span></p></li>`).join('')}</ol>${lk.length?`<p class="gn">想看更多步驟：${lk.map(([a,u])=>`<a href="${u}">${a}</a>`).join('、')}</p>`:''}</details>`).join(''):'';
 const spots=(n,s)=>s?`<div class="pl" translate="no">${s.split('・').map(x=>NOMAP.includes(x)?(x==='Blue Lagoon'?'':`<span>${x}</span>`):`<a href="${map((x+' '+(AT[x]??CT[n])).trim())}" aria-label="在地圖打開 ${x}">${ic('pin')}${x}</a>`).join('')}</div>`:'';
 const pics=a=>a?`<div class="ph n${a.length}">${a.map(k=>`<figure class="st">${img(k)}<figcaption>${PH[k][0]}</figcaption></figure>`).join('')}</div>`:'';
 // 店家照片：店名對應照片
 const RP={};
 const VIEW={
-tl:d=>{const n=num(d),on=live(d);return `<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<span>${GO[n][i-1].replace(/^\S+ /,'')}</span></li>`:''}<li class="s${i===on?' on':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><time>${x[0]}${x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1]}</h3>${x[2]?`<p>${x[2]}</p>`:''}${spots(n,(LN[n]||[])[i])}${pics((TP[n]||{})[i])}</li>`).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
+tl:d=>{const n=num(d),on=live(d);return `<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<span>${GO[n][i-1].replace(/^\S+ /,'')}</span></li>`:''}<li class="s${i===on?' on':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><time>${x[0]}${x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1]}</h3>${x[2]?`<p>${x[2]}</p>`:''}${way((WAY[n]||{})[i])}${spots(n,(LN[n]||[])[i])}${pics((TP[n]||{})[i])}</li>`).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
 eat:d=>Object.entries(d.f).map(([m,a],j)=>`<section class="meal"><h2>${m}<small>左右滑，共 ${a.length} 間</small></h2><div class="row" tabindex="0" aria-label="${m}的餐廳">${a.map((r,i)=>`<article class="r" id="eat-${j}-${i}">${r[8]?'<span class="pick">首選</span>':''}<header><div><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${r[2]}</b>${r[3]}</div>`:''}</header>${RP[r[0]]?pics([RP[r[0]]]):''}${rec(r[4])}<p class="k"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]||r[1]&&r[1]!=='車上餐車'?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`).join('')}</div></section>`).join(''),
 shop:d=>{const g=SH[num(d)],card=(r,k)=>`<article class="sh" id="shop-${k}"><h3 translate="no">${r[0]}</h3><p class="ad" translate="no">${r[1]}</p><p class="hr">${ic('clock')}${r[2]}</p><p>${r[3]}</p>${RP[r[0]]?pics([RP[r[0]]]):''}<a href="${map(r[0].split('、')[0]+' '+r[1]+' '+r[4])}" aria-label="在地圖打開 ${r[0]}">${ic('pin')}地圖</a></article>`;
 return [['附近超市',0,'cart'],['必逛小店',1,'shop']].map(([t,j,k])=>g[j].length?`<section class="shs"><h2>${ic(k)}${t}</h2>${g[j].map((r,i)=>card(r,j+'-'+i)).join('')}</section>`:'').join('')+'<p class="gn pad">時間是 2026 年 12 月底從網路查的，出發前用地圖再看一次。</p>'},
