@@ -118,7 +118,15 @@ button,input{font:inherit;color:inherit}
 .go>div{flex:1;min-width:0}.md{display:flex;flex-wrap:wrap;gap:5px 7px;align-items:center;margin-top:6px;text-decoration:none;color:var(--sub);font-size:14px;line-height:1.4}.md b{background:var(--ac);color:#fff;border-radius:99px;padding:2px 12px;font-weight:900}.md i{font-style:normal;font-weight:500;margin-left:6px}.md small{font-size:14px;flex-basis:100%}
 .bt{margin-top:10px;background:var(--card);border-radius:20px;padding:14px 15px;display:grid;gap:8px;font-size:15px;line-height:1.55}.bt h4{display:flex;gap:9px;align-items:center;font-size:17px;font-weight:900}.bt h5{margin:4px 0 0;font-size:15px;font-weight:900;color:var(--ac)}.bt table,.sg{width:100%;border-collapse:collapse;line-height:1.35}.bt th{font-size:14px;font-weight:700;color:var(--sub);text-align:left;padding:4px 6px}.bt td{font-size:19px;font-weight:900;padding:8px 6px;border-top:2px dotted var(--line);font-variant-numeric:tabular-nums}.bt .on td{background:var(--lemon);border-top-color:#0000}.bt .on td:first-child{border-radius:12px 0 0 12px}.bt .on td:last-child{border-radius:0 12px 12px 0}
 .li{display:grid;gap:5px}.li li{padding-left:15px;position:relative}.li li::before{content:"";position:absolute;left:1px;top:.66em;width:6px;height:6px;border-radius:50%;background:var(--ac)}
-.wl .ic{flex:none;width:34px;height:34px}.mt12{margin-top:12px}
+.wl .ic{flex:none;width:34px;height:34px}
+/* 一定要搭上的班次 */
+.tl time i.mu{background:var(--ink);color:var(--lemon);font-weight:900}.tl p.lt{margin:6px 0 2px;display:inline-block;background:var(--lemon);border-radius:12px;padding:4px 12px;font-weight:900;line-height:1.45}
+.bs{background:var(--card);border-radius:24px;padding:4px 18px;margin-top:12px}.bs li+li{border-top:2px dotted var(--line)}
+.bs a{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:13px 0;color:var(--ink);text-decoration:none;line-height:1.45}
+.bs .w{font-size:14px;font-weight:700;color:var(--sub)}.bs .w b{display:block;font-size:21px;line-height:1.2;font-weight:900;color:var(--ac)}
+.bs h3{font-size:17px;line-height:1.4;display:flex;flex-wrap:wrap;column-gap:7px;align-items:baseline}.bs h3 small{font-size:14px;font-weight:700;color:var(--sub)}
+.bs .lt{display:inline-block;margin-top:3px;font-weight:900;font-size:15px}.bs.a .lt{background:var(--lemon);border-radius:10px;padding:2px 10px}.bs p{font-size:14.5px;color:var(--sub);margin-top:4px}
+.bs .ov{opacity:.5}.mor{margin-top:12px}.mor>summary{list-style:none;cursor:pointer;min-height:52px;display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:20px;padding:10px 18px;font-weight:900;line-height:1.4}.mor>summary::-webkit-details-marker{display:none}.mor>summary::after{content:"";margin-left:auto;flex:none;width:9px;height:9px;border:solid var(--ac);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-2px,-2px)}.mor[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}.mt12{margin-top:12px}
 .qk h3{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}.qk h3 small{font-size:14px;font-weight:700;color:var(--sub)}.qk ul{list-style:none;margin:0 0 14px;padding:0}.qk li+li{border-top:2px dotted var(--line)}.qk button{display:grid;grid-template-columns:44px minmax(0,1fr);gap:13px;align-items:center;width:100%;padding:10px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}.qk button>span>b{font-size:18px;font-weight:900;margin-right:9px}.qk button small{font-size:14.5px;font-weight:700;color:var(--ac)}.qk button span span{display:block;font-size:15px;line-height:1.5}
 .qs{width:42px;height:42px;display:grid;place-items:center;font-size:21px;font-weight:900;color:#fff;border-radius:12px}.qs.qc{border-radius:50%;background:#a8428f}.qs.qr{background:#2f66b8}.qs.ql{color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}.qs.qi{background:var(--soft)}.qs .ic{width:27px;height:27px}
 .mo{scroll-margin-top:12px;background:var(--card);border-radius:24px;padding:16px 17px;display:grid;gap:10px}.mo+.mo{margin-top:11px}.mo header{display:flex;gap:14px;align-items:center}.mo header img{flex:none;width:118px;height:88px;border-radius:16px}.mo h3{font-size:21px}.mo header p{font-size:15px;line-height:1.5;color:var(--sub);font-weight:700}.tg{display:flex;flex-wrap:wrap;gap:6px}.tg i{font-style:normal;font-size:14px;line-height:1.45;font-weight:900;border-radius:13px;padding:3px 12px;background:#e9edf2}.tg .y{background:var(--lemon)}.tg .g{background:var(--soft)}.mo dl{margin:0;display:grid;gap:6px}.mo dl div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:9px;font-size:15px;line-height:1.55}.mo dt{font-weight:900;color:var(--ac)}.mo dd{margin:0}
@@ -189,6 +197,7 @@ button,input{font:inherit;color:inherit}
 <div class="pad"><div id="next"></div><a class="left" href="#lists" id="left"></a>
 <a class="left wl" href="#ways"></a>
 <div class="find"><input type="search" id="q" placeholder="找景點、餐廳或小店" aria-label="找景點、餐廳或小店" autocomplete="off" enterkeyhint="search"></div><div class="hits" id="hits" hidden></div>
+<h2 class="t">一定要搭上的班次</h2><p>點一班，會打開那天的那一步。實際時間以你們訂到的票為準。</p><div id="must"></div>
 <h2 class="t">每天一張郵票</h2><p>點一張，就會打開那天的行程。</p><div id="alb"></div>
 <h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 184 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
 </div>
@@ -1202,6 +1211,23 @@ place=(r,{id:d},m)=>[r[0],r[1].split('，')[0].replace('瑪黑區','Le Marais').
 const rec=t=>{const own=t[0]==='~';if(!t.includes('|'))return `<p class="rec">${t}</p>`;return `<div class="rec"><b>${ic(own?'fork':'heart')}${own?'可以點':'網路推薦點'}</b><ul class="ds">${t.replace('~','').split('、').map(x=>{const [z,o]=x.split('|');return dish(z,o||'')}).join('')}</ul>${t.split('、').some(x=>dkey(x.split('|')[1]||''))?dnote:''}</div>`};
 
 // 現在的日期和時間，用手機的時鐘（出國後手機會自動換成當地時間）
+// ---- 一定要搭上的班次：[1 一定要、2 有下一班, 日期, 開車或起飛, 路線, 車種或航班, 最晚, 沒搭上會怎樣] ----
+const MUST=[
+[1,'2/1','23:05','桃園飛巴黎','長榮 BR87','20:00 前到桃園第 2 航廈',''],
+[1,'2/5','06:45','巴黎到雷恩','OUIGO','06:15 前到，06:40 關門','錯過的話，06:55 還有一班 TGV，要另外買票。'],
+[1,'2/5','08:45','雷恩到聖米歇爾山','巴士','08:40 前到站牌','下一班 13:00 才開，到了只剩約 2 小時能玩。'],
+[1,'2/5','16:45','聖米歇爾山回雷恩','巴士','16:25 前到站牌','這是末班，後面沒有車。還在島上的話，最晚 15:55 去搭接駁車。'],
+[1,'2/7','13:00','巴黎飛冰島','FI543','09:00 前到第 1 航廈跟團集合','錯過就跟不上冰島團。也可能改搭 FI545，以說明會資料為準。'],
+[1,'2/12','07:30','冰島回巴黎','FI542','05:00 到機場，06:30 關櫃','跟著領隊走，前一晚問清楚幾點出發。'],
+[1,'2/14','10:02','巴黎到倫敦','Eurostar','08:30 前報到，09:32 關閘門','備選是 12:02，能不能換要看票種。'],
+[1,'2/18','16:31','倫敦回巴黎','Eurostar','15:00 前報到，16:01 關閘門','備選是 17:31。末班 20:01 太晚，領不到寄放的行李。'],
+[1,'2/19','11:20','巴黎回台北','長榮 BR88','08:30 前報到，10:20 關櫃','07:45 就從飯店出發，先退稅再託運。'],
+[2,'2/4','08:40','巴黎到魯昂','NOMAD','08:25 前回車站找月台','下一班 10:11，大教堂要改到 14:00 後。'],
+[2,'2/4','16:01','魯昂回巴黎','NOMAD','15:35 前往車站走','下一班 16:12，要另外買票。'],
+[2,'2/5','18:35','雷恩回巴黎','TGV INOUI','巴士 18:00 到，直接去找月台','下一班 19:35，21:18 到巴黎。'],
+[2,'2/17','09:54','倫敦到劍橋','Great Northern','09:35 是慢車，不要搭錯','下一班 10:24。'],
+[2,'2/17','19:13','劍橋回倫敦','Great Northern','晚禱約 18:30 結束，接著去車站','下一班 19:42。']],
+must=(d,x)=>MUST.find(m=>m[0]===1&&m[1]===d.n&&x[3]&&x[0]===m[2]);
 const T0=new Date(),TODAY=T0.getFullYear()===2027&&T0.getMonth()===1?T0.getDate():0,TI0=D.findIndex(d=>num(d)===TODAY),MIN=T0.getHours()*60+T0.getMinutes();
 const at=s=>{const m=/(\d{1,2}):(\d\d)/.exec(s);return m?+m[1]*60+ +m[2]:null};
 const live=d=>num(d)===TODAY?d.tl.reduce((a,x,i)=>at(x[0])!==null&&at(x[0])<=MIN?i:a,-1):-1;
@@ -1435,7 +1461,7 @@ const BSRC='<p class="dn">每天都是這兩班，假日也一樣，2026/11/2 �
 const BT={5:{3:btab('去聖米歇爾山的巴士',['雷恩巴士站','Beauvoir','Le Verger'],[['08:45','09:55','10:00'],['13:00','14:10','14:15']],0)+`<p>黃色那班是你們要搭的。坐到終點 Le Verger，旁邊就是免費接駁車。</p><h5>票怎麼買</h5><ul class="li"><li>來回全票 €25 起，單程 €15 起。未滿 26 歲來回 €20 起，未滿 4 歲免費。</li><li><a href="https://keolis-armor.com/en/mKa-Book-your-ticket.html">Keolis 官網</a>買最便宜，保證有位，只能搭訂的那一班。</li><li>也可以在雷恩巴士站的 Espace KorriGo 櫃台買。車上不賣票。</li><li>發車前 24 小時可以改班次，每張 €2.50。</li></ul>${BSRC}</div>`,
 9:btab('回雷恩的巴士',['Le Verger','Beauvoir','雷恩巴士站'],[['11:35','11:40','12:50'],['16:45','16:50','18:00']],1)+`<p>16:45 是當天最後一班。錯過要找車行或 Keolis 問，電話 ${tel('02 99 26 16 00')}。</p>${BSRC}</div>`}};
 const VIEW={
-tl:d=>{const n=num(d),on=live(d),W=walk(d);return `<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<div>${GO[n][i-1].replace(/^\S+ /,'')}${chips(n,i-1)}</div></li>`:''}<li class="s${i===on?' on':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><time>${x[0]}${x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1]}</h3>${x[2]?`<p>${x[2]}</p>`:''}${(BT[n]||{})[i]||''}${way((WAY[n]||{})[i])}${spots(n,((LN[n]||[])[i]||'').split('・').filter(z=>!(meals(d,i).length&&RX.includes(z))).join('・'))}${pics((TP[n]||{})[i])}${mealCard(d,i)}${shopCard(d,i)}${(W[i]||[]).map(wlink).join('')}</li>`).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
+tl:d=>{const n=num(d),on=live(d),W=walk(d);return `<ol class="tl">${d.tl.map((x,i)=>`${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<div>${GO[n][i-1].replace(/^\S+ /,'')}${chips(n,i-1)}</div></li>`:''}<li class="s${i===on?' on':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><time>${x[0]}${must(d,x)?'<i class="mu">一定要搭上</i>':x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1]}</h3>${must(d,x)?`<p class="lt">${must(d,x)[5]}</p>`:''}${x[2]?`<p>${x[2]}</p>`:''}${(BT[n]||{})[i]||''}${way((WAY[n]||{})[i])}${spots(n,((LN[n]||[])[i]||'').split('・').filter(z=>!(meals(d,i).length&&RX.includes(z))).join('・'))}${pics((TP[n]||{})[i])}${mealCard(d,i)}${shopCard(d,i)}${(W[i]||[]).map(wlink).join('')}</li>`).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
 eat:d=>Object.entries(d.f).map(([m,a],j)=>`<section class="meal"><h2>${m}<small>左右滑，共 ${a.length} 間</small></h2><div class="row" tabindex="0" aria-label="${m}的餐廳">${a.map((r,i)=>`<article class="r" id="eat-${j}-${i}">${r[8]?'<span class="pick">首選</span>':''}<header><div><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${r[2]}</b>${r[3]}</div>`:''}</header>${book(r[0])}${RP[r[0]]?pics([RP[r[0]]]):''}${rec(r[4])}${menuCard(r[0],m)}<p class="k"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]||r[1]&&r[1]!=='車上餐車'?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`).join('')}</div></section>`).join('')+glos(d),
 shop:d=>{const g=SH[num(d)],card=(r,k)=>`<article class="sh" id="shop-${k}"><h3 translate="no">${r[0]}</h3><p class="ad" translate="no">${r[1]}</p><p class="hr">${ic('clock')}${r[2]}</p><p>${r[3]}</p>${RP[r[0]]?pics([RP[r[0]]]):''}<a href="${map(r[0].split('、')[0]+' '+r[1]+' '+r[4])}" aria-label="在地圖打開 ${r[0]}">${ic('pin')}地圖</a></article>`;
 return [['附近超市',0,'cart'],['必逛小店',1,'shop']].map(([t,j,k])=>g[j].length?`<section class="shs"><h2>${ic(k)}${t}</h2>${g[j].map((r,i)=>card(r,j+'-'+i)).join('')}</section>`:'').join('')+'<p class="gn pad">時間是 2026 年 12 月底從網路查的，出發前用地圖再看一次。</p>'},
@@ -1462,6 +1488,11 @@ let tm,swiped=false;
 $('deck').addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{if($('day').hidden)return;const i=Math.round($('deck').scrollLeft/step());if(i!==cur&&D[i]){swiped=true;location.replace('#'+D[i].id)}},130)},{passive:true});
 $('deck').addEventListener('keydown',e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k&&D[cur+k]){e.preventDefault();location.hash=D[cur+k].id}});
 addEventListener('resize',()=>{if(!$('day').hidden)$('deck').scrollTo({left:cur*step(),behavior:'instant'})});
+
+// 首頁：一定要搭上的班次
+const bus=l=>`<ul class="bs ${l===1?'a':''}">${MUST.filter(m=>m[0]===l).map(([,n,t,r,v,z,w])=>{const d=D.find(x=>x.n===n),k=d?d.tl.findIndex(x=>x[0]===t):-1,past=TODAY>+n.slice(2);return `<li${past?' class="ov"':''}><a href="#${d?d.id:'tickets'}"${d?` data-k="${k}"`:''}><span class="w">${n}<b>${t}</b></span><span><h3>${r}<small translate="no">${v}</small></h3><span class="lt">${z}</span>${w?`<p>${w}</p>`:''}</span></a></li>`}).join('')}</ul>`;
+$('must').innerHTML=bus(1)+`<details class="mor"><summary>盡量搭上，但還有下一班<small>${MUST.filter(m=>m[0]===2).length} 班</small></summary>${bus(2)}</details>`;
+$('must').addEventListener('click',e=>{const a=e.target.closest('[data-k]');if(a)want=['tl',+a.dataset.k]});
 
 // 車票
 const CODE={'台北':'TPE','巴黎':'CDG','冰島':'KEF'};
