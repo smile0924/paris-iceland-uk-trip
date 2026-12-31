@@ -178,6 +178,18 @@ button,input{font:inherit;color:inherit}
 .tr{background:var(--card);border-radius:24px;padding:5px 18px;margin-bottom:11px}.tr li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;align-items:center}.tr li+li{border-top:2px dotted var(--line)}.tr b{font-weight:900;line-height:1.35}.tr small{display:block;font-size:14px;color:var(--sub);font-weight:700}.tr .h{font-size:18px;color:var(--ac);white-space:nowrap}.tr .h i{font-style:normal;font-size:14px;color:var(--sub);margin:0 5px}
 .dt{display:flex;justify-content:space-between;align-items:center;margin:18px 2px 7px;font-weight:900;font-size:18px}.dt a{font-size:15px;min-height:44px;display:flex;align-items:center}
 
+/* 所有景點 */
+.fl{display:flex;gap:6px;margin-top:11px}.fl button{flex:1 0 auto;min-height:44px;border:0;border-radius:99px;background:var(--card);font-weight:900;font-size:15px;padding:4px 2px;cursor:pointer;white-space:nowrap}.fl button[aria-pressed=true]{background:var(--ac);color:#fff}
+.vs section{margin-top:18px}.vs h2{font-size:22px;color:var(--ac)}.vs h2 small{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}.vs ul{display:grid;gap:8px;margin-top:8px}
+.vs li{background:var(--card);border-radius:20px;padding:8px 14px;display:grid;grid-template-columns:44px minmax(0,1fr) 84px;gap:0 6px;align-items:center}
+.vs label{display:grid;place-items:center start;width:44px;height:52px;cursor:pointer}
+.vs .nm{color:var(--ink);text-decoration:none;display:block;padding:2px 0}.vs .nm b{display:block;font-weight:900;font-size:17px;line-height:1.35}.vs .nm small{display:block;font-size:14px;line-height:1.35;color:var(--sub);font-weight:700;overflow-wrap:anywhere}
+.vs .im{border-radius:12px;overflow:hidden;display:block}.vs .im img{width:84px;height:63px}
+.vs p{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:15px;line-height:1.4;font-weight:700}.vs p a{font-weight:900;padding:10px 6px;margin:-6px 0}.vs p i{font-style:normal;background:var(--soft);border-radius:99px;padding:3px 11px}.vs p i.tk{background:var(--lemon);color:#3b2f00}
+.vs li:has(:checked){background:#f3f8fd}.vs li:has(:checked) .nm b{text-decoration:line-through;text-decoration-thickness:2px}
+.vs.todo-only li:has(:checked),.vs.todo-only section:not(:has(input:not(:checked))){display:none}
+@media(max-width:350px){.fl{gap:4px}.fl button{font-size:14px;padding:4px 6px}}
+
 /* 存到手機、傳清單 */
 button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disabled{cursor:default}
 .pg #send{grid-column:1/-1;background:var(--ac);color:#fff}.msg{grid-column:1/-1;font-size:15px;line-height:1.5;font-weight:700;overflow-wrap:anywhere}
@@ -186,7 +198,7 @@ button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disab
 .pg{background:var(--card);border-radius:24px;padding:15px 18px;margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px 12px;align-items:center}.pg b{font-weight:900;font-size:18px}.pg div{grid-column:1/-1;height:14px;border-radius:99px;background:var(--soft);overflow:hidden}.pg div i{display:block;height:100%;width:0;border-radius:99px;background:var(--ac)}
 .pg button{min-height:44px;border:0;border-radius:99px;background:var(--soft);font-weight:900;font-size:15px;padding:5px 16px;cursor:pointer}.pg button[aria-pressed=true]{background:var(--ac);color:#fff}
 .ck{display:grid;gap:9px;margin-top:11px}.ck li{background:var(--card);border-radius:20px;overflow:hidden}.ck label{display:grid;grid-template-columns:30px minmax(0,1fr);gap:13px;padding:15px 16px;cursor:pointer}.ck b{display:block;font-weight:900;font-size:17px;line-height:1.4}.ck small{display:block;font-size:15px;line-height:1.6;margin-top:3px}
-.ck input{appearance:none;-webkit-appearance:none;width:30px;height:30px;margin:0;border:3px solid var(--ac);border-radius:10px;background:#fff;cursor:pointer}.ck input:checked{background:var(--ac) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.500l5 5 9-11' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/24px no-repeat}
+.ck input,.vs input{appearance:none;-webkit-appearance:none;width:30px;height:30px;margin:0;border:3px solid var(--ac);border-radius:10px;background:#fff;cursor:pointer}.ck input:checked,.vs input:checked{background:var(--ac) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.500l5 5 9-11' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/24px no-repeat}
 .ck li:has(:checked){background:#f3f8fd}.ck li:has(:checked) b{text-decoration:line-through;text-decoration-thickness:2px}.ck.todo-only li:has(:checked){display:none}
 .ck small a{display:inline-block;font-weight:900;padding:3px 0}
 .all{background:var(--card);border-radius:20px;padding:18px;margin-top:11px;font-weight:700}
@@ -216,7 +228,7 @@ button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disab
 <p class="sub">2 月 1 日晚上出發，2 月 20 日早上回到台北</p>
 <div class="pile"><figure class="st big"><img src="../img/eiffel.webp" width="767" height="1150" alt="戰神廣場前的艾菲爾鐵塔" style="object-position:50% 45%"></figure><figure class="st big"><img src="../img/ben.webp" width="647" height="1150" alt="大笨鐘" style="object-position:50% 30%"></figure><figure class="st big"><img src="../img/lagoon2.webp" width="900" height="600" alt="牛奶藍色的藍湖" style="object-position:50% 50%"></figure></div></header>
 <div class="pad"><div id="next"></div><a class="tz" href="#tz" id="tzc" aria-label="時差，打開說明"></a><a class="left" href="#lists" id="left"></a>
-<a class="left wl" href="#buzz"></a><a class="left wl" href="#ways"></a><button type="button" class="left wl" id="save" hidden></button>
+<a class="left wl" href="#sights"></a><a class="left wl" href="#buzz"></a><a class="left wl" href="#ways"></a><button type="button" class="left wl" id="save" hidden></button>
 <div class="find"><input type="search" id="q" placeholder="找景點、餐廳或小店" aria-label="找景點、餐廳或小店" autocomplete="off" enterkeyhint="search"></div><div class="hits" id="hits" hidden></div>
 <h2 class="t">一定要搭上的班次</h2><p>點一班，會打開那天的那一步。實際時間以你們訂到的票為準。</p><div id="must"></div>
 <h2 class="t">每天一張郵票</h2><p>點一張，就會打開那天的行程。</p><div id="alb"></div>
@@ -235,11 +247,11 @@ button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disab
 <div class="pad"><div class="bps" id="bps"></div><h2 class="t">火車和巴士</h2><p>這是建議搭的班次，訂好以後以車票上的時間為準。</p><div id="rail"></div></div>
 </div>
 <div class="view" id="lists" hidden>
-<header class="ttl"><h1>出發前清單</h1><p>勾選只存在這台手機，可以傳給同行的人。</p></header>
-<div class="seg" id="ltab" role="tablist"><button type="button" role="tab" data-s="book">先訂這些</button><button type="button" role="tab" data-s="pack">行李打包</button></div>
+<header class="ttl"><h1 id="lh">出發前清單</h1><p id="lp"></p></header>
+<div class="seg" id="ltab" role="tablist"><button type="button" role="tab" data-s="book">先訂這些</button><button type="button" role="tab" data-s="pack">行李打包</button><button type="button" role="tab" data-s="see">所有景點</button></div>
 <div class="pad"><div class="pg"><b id="cnt"></b><button type="button" id="only" aria-pressed="false">只看沒做的</button><div><i id="fill"></i></div><button type="button" id="send">傳給同行的人</button><p class="msg" id="msg" role="status" hidden></p></div>
 <p class="warn" id="bagw" hidden><span style="grid-column:1/-1">去冰島來回每人只能託運一件 20 公斤，用不到的先寄放在巴黎車站。液體每瓶 100 毫升以內才能放隨身行李。</span></p>
-<ul class="ck" id="ck"></ul><p class="all" id="all" hidden>這張清單都完成了。</p></div>
+<div class="fl" id="fl" hidden></div><ul class="ck" id="ck"></ul><div class="vs" id="vs" hidden></div><p class="all" id="all" hidden></p></div>
 </div>
 <div class="view" id="info" hidden>
 <header class="ttl"><h1>推薦、票券、交通</h1><p>推薦照行程的日期和時間排。票價和交通在另一頁。</p></header>
@@ -1470,7 +1482,7 @@ const SIGN=[['出口','Exit','Sortie'],['轉乘','Interchange','Correspondance']
 const tag=t=>/^(要|建議)/.test(t)?' y':'';
 const modeCard=(x,u,i)=>`<article class="mo"${u?'':` id="mo-${i}"`}><header>${PH[x[3]]?img(x[3]):''}<div><h3>${x[0]}</h3><p translate="no">${u?x[1]:`英文 ${x[1]}<br>法文 ${x[2]}`}</p></div></header><p class="tg"><i class="${tag(x[6])}">${x[6]}</i><i class="${/^(有|保證)/.test(x[7])?' g':''}">${x[7]}</i></p><dl><div><dt>怎麼認</dt><dd>${x[4]}</dd></div><div><dt>怎麼買</dt><dd>${x[5]}</dd></div><div><dt>哪幾天</dt><dd>${x[8]}</dd></div></dl></article>`;
 // 一張表看懂：[標誌, 中文, 英文, 法文, 怎麼認, 對應下面哪張卡]
-document.querySelectorAll('.wl').forEach(a=>a.innerHTML=a.hash==='#buzz'?`${ic('cam')}<span><b>拍照、好吃、必買、必逛</b>網路上推薦的，對到你們走得到的那一天</span>`:`${ic('metro')}<span><b>巴士、火車、地鐵怎麼分</b>中英法對照、怎麼買、有沒有座位</span>`);
+document.querySelectorAll('.wl').forEach(a=>a.innerHTML=a.hash==='#sights'?`${ic('pin')}<span><b>所有景點</b>一次看完要去哪裡、哪天去、多少錢</span>`:a.hash==='#buzz'?`${ic('cam')}<span><b>拍照、好吃、必買、必逛</b>網路上推薦的，對到你們走得到的那一天</span>`:`${ic('metro')}<span><b>巴士、火車、地鐵怎麼分</b>中英法對照、怎麼買、有沒有座位</span>`);
 const QK=[['不用先買，到站再刷','沒有對號，有空位就坐',[['<b class="qs qc">4</b>','地鐵','Metro','Métro','圓圈裡是<b>數字</b>。主要跑市區'],['<b class="qs qr">B</b>','區域快鐵','RER','RER','方塊裡是<b>字母</b> A 到 E。到機場、鐵塔'],['<b class="qs ql">L</b>','近郊火車','Suburban train','Transilien','<b>L 線</b>，往凡爾賽。在大火車站上車'],['bus','市區公車','Bus','Bus','路邊<b>站牌</b>上車，車頭有號碼',7]]],
 ['要先買票','有位子',[['train','長途火車','Train','Train','往<b>魯昂</b>。票上有座位號'],['train','高鐵','High-speed train','TGV','往<b>雷恩</b>。票上有座位號，越早買越便宜'],['train','跨國高鐵','Eurostar','Eurostar','往<b>倫敦</b>。有座位號，越早買越便宜'],['bus','長途巴士','Coach','Car、Autocar','往<b>聖米歇爾山</b>，像遊覽車。保證有位']]]];
 const quick=`<div class="cd qk">${QK.map(([h,t,a],g)=>`<h3>${h}<small>${t}</small></h3><ul>${a.map((x,i)=>`<li><button type="button" data-mo="${x[5]??g*3+i}">${x[0][0]==='<'?x[0]:`<b class="qs qi">${ic(x[0])}</b>`}<span><b>${x[1]}</b><small translate="no">${x[2]===x[3]?x[2]:`${x[2]} / ${x[3]}`}</small><span>${x[4]}</span></span></button></li>`).join('')}</ul>`).join('')}<p class="note">點一種車，看怎麼買票。倫敦的車在最下面。</p></div>`;
@@ -1572,14 +1584,42 @@ $('rail').innerHTML=RD.map(k=>{const d=D.find(x=>x.n===k);return `<section class
 
 // 清單：勾選記在這台裝置，和每日行程版用同一組名稱
 let S={};try{S=JSON.parse(localStorage.getItem('trip-todo')||'{}')}catch(e){}
-const LIST={book:todo.map(t=>[t[0],t[1],t[2]+(t[3]?` <a href="${t[3]}">官網</a>`:'')]),pack:PACK.map((p,i)=>['pk'+i,p[1],p[2]])};
+// ---- 所有景點：日期:[[時間表第幾步, 名稱, 原文, 照片, 票價或備註, 要不要訂票, 官網]] ----
+const TU=k=>todo.find(x=>x[0]===k)[3],SEE={
+2:[[5,'孚日廣場','Place des Vosges','vosges','免費'],[5,'瑪黑區巷弄','Le Marais','r_as','免費'],[6,'巴黎市政廳外觀','Hôtel de Ville','cityhall','免費'],[6,'聖路易島','Île Saint-Louis','stlouis','免費'],[7,'聖母院','Cathédrale Notre-Dame','notredame2','免費，可以不預約'],[8,'莎士比亞書店','Shakespeare and Company','shakes','免費'],[8,'聖米歇爾廣場、拉丁區','Place Saint-Michel','stmichel','免費']],
+3:[[1,'聖禮拜堂','Sainte-Chapelle','chapelle2','€22',1,TU('t3')],[2,'加尼葉歌劇院','Palais Garnier','garnier','€25',1,TU('t4')],[3,'拉法葉百貨圓頂、屋頂','Galeries Lafayette Haussmann','lafayette2','免費'],[5,'凡登廣場','Place Vendôme','','免費'],[5,'杜樂麗花園','Jardin des Tuileries','tuileries','免費'],[5,'協和廣場','Place de la Concorde','concorde','免費'],[6,'羅浮宮','Musée du Louvre','louvre2','€32',1,TU('t2')],[7,'皇家宮殿花園','Jardin du Palais Royal','palroyal','免費'],[7,'薇薇安拱廊','Galerie Vivienne','vivienne','免費']],
+4:[[3,'魯昂大教堂','Cathédrale Notre-Dame de Rouen','rouen','免費'],[4,'聖馬克盧教堂','Église Saint-Maclou','maclou','免費'],[4,'聖馬克盧墓園庭院','Aître Saint-Maclou','aitre','免費'],[6,'魯昂美術館','Musée des Beaux-Arts de Rouen','mbarouen','免費'],[7,'大鐘樓登頂','Gros-Horloge','gros2','€7.85，現場買'],[8,'舊市集廣場','Place du Vieux-Marché','market','免費'],[8,'聖女貞德教堂','Église Sainte-Jeanne-d\u0027Arc','jeanne','免費'],[11,'奧賽美術館','Musée d\u0027Orsay','orsay2','€12',1,TU('t5')]],
+5:[[5,'聖米歇爾山修道院','Abbaye du Mont-Saint-Michel','abbaye','€13',1,'https://www.abbaye-mont-saint-michel.fr/en'],[6,'聖米歇爾山城牆','Remparts','wall','免費'],[6,'聖米歇爾山大街','Grande Rue','rue','免費'],[8,'水壩拍全景','Barrage','msm2','免費']],
+6:[[1,'愛牆','Le Mur des Je t\u0027aime','jetaime','免費'],[2,'聖心堂','Basilique du Sacré-Cœur','sacre2','免費'],[3,'小丘廣場、蒙馬特巷弄','Place du Tertre','tertre2','免費'],[5,'紅磨坊外觀','Moulin Rouge','moulin','免費'],[6,'凱旋門登頂','Arc de Triomphe','arc2','€18',1,TU('t12')],[7,'夏樂宮拍艾菲爾鐵塔','Esplanade du Trocadéro','troca1','免費'],[8,'樂蓬馬歇百貨、美食館','Le Bon Marché','bonmarche','免費'],[9,'聖日耳曼德佩教堂','Saint-Germain-des-Prés','germain','免費'],[9,'聖許畢斯教堂','Église Saint-Sulpice','sulpice','免費']],
+7:[[7,'藍湖溫泉','Blue Lagoon','lagoon2','跟團'],[9,'極光','Norðurljós','aurora','跟團，看天氣']],
+8:[[0,'辛格維爾國家公園','Þingvellir','thing','跟團'],[1,'間歇泉','Strokkur','strokkur','跟團'],[2,'黃金瀑布','Gullfoss','gullfoss','跟團'],[3,'黑沙灘','Reynisfjara','reynis2','跟團']],
+9:[[0,'蝙蝠山','Vestrahorn','vestra','跟團'],[2,'傑古沙龍冰河湖','Jökulsárlón','jokul2','跟團'],[3,'冰川健行、藍冰洞','Blue Ice Cave','cave','跟團，看天氣']],
+10:[[0,'鑽石沙灘','Diamond Beach','diamond2','跟團'],[2,'斯科加爾瀑布','Skógafoss','skoga2','跟團'],[3,'塞里雅蘭瀑布','Seljalandsfoss','selja2','跟團']],
+11:[[0,'私房景點，或雪橇犬','Husky','husky','跟團，雪橇犬自費 €300'],[1,'天空之湖溫泉','Sky Lagoon','sky','跟團'],[2,'彩虹街','Rainbow Street','rainbow','跟團'],[2,'哈格陵姆教堂','Hallgrímskirkja','hallgrim','跟團']],
+12:[[4,'凱旋門外觀','Arc de Triomphe','arc','跟團'],[4,'艾菲爾鐵塔外觀','Tour Eiffel','eiffel','跟團']],
+13:[[1,'凡爾賽宮、鏡廳','Château de Versailles','mirrors','€27，含特里亞農',1,TU('t6')],[2,'凡爾賽花園','Jardins de Versailles','vgarden','冬天免費'],[3,'大運河','Grand Canal','canal','冬天免費'],[4,'大特里亞農宮','Grand Trianon','gtrianon','含在凡爾賽票裡，有體力再去'],[4,'小特里亞農宮','Petit Trianon','ptrianon','含在凡爾賽票裡，有體力再去'],[6,'艾菲爾鐵塔登頂','Tour Eiffel','eiffel2','€37.70',1,TU('t11')],[8,'塞納河遊船','Bateaux Parisiens','boat','線上 €18',1,'https://www.bateauxparisiens.com/en/cruise-tours/guided-tour.html'],[9,'夏樂宮拍鐵塔夜景','Trocadéro','troca2','免費']],
+14:[[6,'大笨鐘、西敏橋','Big Ben, Westminster Bridge','ben2','免費'],[6,'南岸、倫敦眼外觀','South Bank','eye','免費']],
+15:[[2,'白金漢宮衛兵交接','Buckingham Palace','guard','免費，先查有沒有'],[3,'聖詹姆士公園','St James\u0027s Park','jpark','免費'],[5,'西敏寺','Westminster Abbey','abbey','£32',1,'https://www.westminster-abbey.org/visit-us/prices-and-entry-times'],[6,'唐寧街 10 號','10 Downing Street','','免費，隔著鐵門看'],[6,'騎兵衛隊閱兵場','Horse Guards Parade','horseg','免費'],[7,'特拉法加廣場','Trafalgar Square','trafalgar','免費'],[7,'國家美術館','National Gallery','gallery','免費'],[8,'柯芬園','Covent Garden','covent','免費'],[9,'西區音樂劇','West End','palace','看劇目',1,'https://officiallondontheatre.com/tkts/']],
+16:[[2,'倫敦塔','Tower of London','tol','£38',1,TU('e4')],[3,'倫敦塔橋','Tower Bridge','tbridge2','走過橋免費'],[4,'波羅市場','Borough Market','borough','免費'],[5,'泰特現代美術館','Tate Modern','tate','免費'],[6,'千禧橋','Millennium Bridge','mbridge','免費'],[6,'聖保羅大教堂外觀','St Paul\u0027s Cathedral','stpaul','免費'],[7,'One New Change 屋頂','One New Change','onenew','免費'],[8,'利德賀市場','Leadenhall Market','leaden','免費'],[9,'Sky Garden 看日落','Sky Garden','skyg','免費，要預約',1,TU('e5')],[10,'Liberty 百貨','Liberty London','liberty','免費']],
+17:[[4,'國王學院禮拜堂','King\u0027s College Chapel','vault','£15.75 起',1,TU('e6')],[5,'三一學院大門','Trinity College','trinity','看外觀'],[5,'市集廣場','Market Square','s_cmarket','免費'],[7,'康河撐篙','Punting on the River Cam','punt','£15 起，先比價',1],[8,'菲茨威廉博物館','Fitzwilliam Museum','fitz','免費'],[9,'國王學院晚禱','Choral Evensong','kings3','免費']],
+18:[[3,'大英博物館','British Museum','bm','免費，要預約',1,'https://www.britishmuseum.org/visit'],[5,'大英圖書館','British Library','bl','免費'],[5,'九又四分之三月台','Platform 9¾','p934','免費']]},
+SITE=D.flatMap(d=>{const n=num(d);return (SEE[n]||[]).map(([k,t,o,ph,c,b,u])=>['v'+n+'_'+o.replace(/[^A-Za-z0-9]+/g,'_'),t,o,{d,n,k,ph,c,b,u}])}),
+FL=[['all','全部',()=>1],['p','法國',x=>leg(x.d)==='p'],['i','冰島',x=>leg(x.d)==='i'],['u','英國',x=>leg(x.d)==='u'],['b','要訂票',x=>x.b]];
+let fl='all';
+const LIST={see:SITE,book:todo.map(t=>[t[0],t[1],t[2]+(t[3]?` <a href="${t[3]}">官網</a>`:'')]),pack:PACK.map((p,i)=>['pk'+i,p[1],p[2]])};
 let tab='book',only=false;
-const count=()=>{const a=LIST[tab],n=a.filter(x=>S[x[0]]).length;$('cnt').textContent=`完成 ${n} 項，共 ${a.length} 項`;$('fill').style.width=n/a.length*100+'%';$('all').hidden=!(only&&n===a.length);
+const count=()=>{const a=tab==='see'?SITE.filter(x=>FL.find(f=>f[0]===fl)[2](x[3])):LIST[tab],n=a.filter(x=>S[x[0]]).length;$('cnt').textContent=tab==='see'?`去過 ${n} 個，共 ${a.length} 個`:`完成 ${n} 項，共 ${a.length} 項`;$('fill').style.width=n/a.length*100+'%';$('all').hidden=!(only&&n===a.length);$('all').textContent=tab==='see'?'這些景點都去過了。':'這張清單都完成了。';
   const k=LIST.book.filter(x=>!S[x[0]]);$('left').hidden=goDays<-18;$('left').innerHTML=k.length?`<em>${k.length}</em><span><b>項還沒訂好</b>最急：${k[0][1]}</span>`:'<span><b>票都訂好了</b>接著可以打包行李</span>'};
-const showList=()=>{$('ck').innerHTML=LIST[tab].map(x=>`<li><label for="${x[0]}"><input type="checkbox" id="${x[0]}" ${S[x[0]]?'checked':''}><span><b>${x[1]}</b><small>${x[2]}</small></span></label></li>`).join('');$('ck').className='ck'+(only?' todo-only':'');$('bagw').hidden=tab!=='pack';$('send').hidden=tab!=='book';for(const b of $('ltab').children)b.setAttribute('aria-selected',b.dataset.s===tab);count()};
+const sights=()=>{const f=FL.find(x=>x[0]===fl)[2];$('fl').innerHTML=FL.map(x=>`<button type="button" data-f="${x[0]}" aria-pressed="${x[0]===fl}">${x[1]}</button>`).join('');
+  $('vs').className='vs'+(only?' todo-only':'');$('vs').innerHTML=D.map(d=>[d,SITE.filter(x=>x[3].d===d&&f(x[3]))]).filter(x=>x[1].length).map(([d,a])=>`<section><h2>${d.n}<small>${d.w}</small></h2><ul>${a.map(([id,t,o,x])=>{const go=`href="#${d.id}" data-k="${x.k}"`;
+    return `<li><label for="${id}"><input type="checkbox" id="${id}" aria-label="去過 ${t}" ${S[id]?'checked':''}></label><a class="nm" ${go}><b>${t}</b><small translate="no">${o}</small></a>${x.ph?`<a class="im" ${go} tabindex="-1" aria-hidden="true">${img(x.ph)}</a>`:''}<p><span>${d.tl[x.k][0]}</span><i${x.b?' class="tk"':''}>${x.c}</i>${x.u?`<a href="${x.u}">${x.u.includes('tkts')?'折扣票':'官網'}</a>`:''}</p></li>`}).join('')}</ul></section>`).join('')};
+const showList=()=>{const v=tab==='see';$('lh').textContent=v?'所有景點':'出發前清單';$('lp').textContent=v?'點景點看當天行程，去過就打勾。票價是查到的，付款前再看官網。':'勾選只存在這台手機，可以傳給同行的人。';$('only').textContent=v?'只看沒去的':'只看沒做的';$('ck').hidden=v;$('vs').hidden=$('fl').hidden=!v;if(v)sights();
+  $('ck').innerHTML=v?'':LIST[tab].map(x=>`<li><label for="${x[0]}"><input type="checkbox" id="${x[0]}" ${S[x[0]]?'checked':''}><span><b>${x[1]}</b><small>${x[2]}</small></span></label></li>`).join('');$('ck').className='ck'+(only?' todo-only':'');$('bagw').hidden=tab!=='pack';$('send').hidden=tab!=='book';for(const b of $('ltab').children)b.setAttribute('aria-selected',b.dataset.s===tab);count()};
 $('ltab').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tab=b.dataset.s;$('msg').hidden=true;showList()}});
-$('only').addEventListener('click',()=>{only=!only;$('only').setAttribute('aria-pressed',only);$('ck').classList.toggle('todo-only',only);count()});
-$('ck').addEventListener('change',e=>{S[e.target.id]=e.target.checked;count();try{localStorage.setItem('trip-todo',JSON.stringify(S))}catch(x){}});
+$('only').addEventListener('click',()=>{only=!only;$('only').setAttribute('aria-pressed',only);$('ck').classList.toggle('todo-only',only);$('vs').classList.toggle('todo-only',only);count()});
+$('fl').addEventListener('click',e=>{const b=e.target.closest('button');if(b){fl=b.dataset.f;sights();count()}});
+$('vs').addEventListener('click',e=>{const a=e.target.closest('[data-k]');if(a)want=['tl',+a.dataset.k]});
+for(const w of ['ck','vs'])$(w).addEventListener('change',e=>{S[e.target.id]=e.target.checked;count();try{localStorage.setItem('trip-todo',JSON.stringify(S))}catch(x){}});
 showList();
 // 傳給同行的人：網址只帶「訂好了哪幾項」的代號，對方點開會加進自己的清單
 const say=t=>{$('msg').textContent=t;$('msg').hidden=!t};
@@ -1596,10 +1636,10 @@ $('nav').innerHTML=NAV.map(([h,t,k])=>`<a href="#${h}">${ic(k)}${t}</a>`).join('
 const infoTab=k=>{for(const b of $('itab').children){const y=b.dataset.s===k;b.setAttribute('aria-selected',y);$('i-'+b.dataset.s).hidden=!y}};
 $('itab').addEventListener('click',e=>{const b=e.target.closest('button');if(b)infoTab(b.dataset.s)});infoTab('rec');
 const route=()=>{const sy=/^#sync=([\w.]*)$/.exec(location.hash);if(sy){getSync(sy[1]);history.replaceState(null,'',location.pathname+'#lists')}
-  const sw=swiped,w=['#ways','#buzz','#tz'].includes(location.hash),h=w?'info':location.hash.slice(1),i=D.findIndex(d=>d.id===h),v=i>=0?'day':['tickets','lists','info'].includes(h)?h:'home',same=v==='day'&&!$('day').hidden;
+  const sw=swiped,w=['#ways','#buzz','#tz'].includes(location.hash),h=w?'info':location.hash==='#sights'?'lists':location.hash.slice(1),i=D.findIndex(d=>d.id===h),v=i>=0?'day':['tickets','lists','info'].includes(h)?h:'home',same=v==='day'&&!$('day').hidden;
   for(const x of document.querySelectorAll('.view'))x.hidden=x.id!==v;
   const k={home:0,day:1,tickets:2,lists:3,info:4}[v];[...$('nav').children].forEach((a,j)=>j===k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  if(v==='day')showDay(i);if(w)infoTab(location.hash==='#buzz'?'rec':'fee');
+  if(v==='day')showDay(i);if(location.hash==='#sights'){tab='see';$('msg').hidden=true;showList()}if(w)infoTab(location.hash==='#buzz'?'rec':'fee');
   if(!(same&&swiped))scrollTo({top:0,behavior:'instant'});if(w)$(location.hash.slice(1)).scrollIntoView({behavior:'instant'});swiped=false;
   if(want&&v==='day'){const [s,n]=want;showSeg(s);if(s==='tl')setOp(+n,true);const e=$(s+'-'+n);if(e){e.scrollIntoView({block:s==='tl'?'start':'center',inline:'center',behavior:'instant'})}}
   else if(v==='day'&&!sw&&live(D[i])>0)toNow();
