@@ -7,7 +7,7 @@
 <meta property="og:title" content="巴黎冰島英國集郵冊">
 <meta property="og:description" content="2/2 到 2/19，每天的時間、交通、門票和三餐">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#93c5f3">
+<meta name="theme-color" content="#e6f1fc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@500;700;900&display=swap">
@@ -40,23 +40,11 @@ button,input{font:inherit;color:inherit}
 .st.big{--r:4px;--s:17px;padding:11px}
 
 /* 首頁 */
-.hero{background:var(--hero);padding:30px 18px 34px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:9px;background:radial-gradient(circle at 50% 100%,var(--bg) 7px,#0000 7.5px) 0 0/22px 9px round}
-.hero h1{font-size:clamp(40px,12.4vw,58px);line-height:1.08}
-.hero h1 span{display:block}
-.hero .top{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:10px;align-items:center}
-.hero .top>svg{width:112px;height:112px;color:#17468f}
-.hero .sub{margin-top:12px;font-weight:700}
-.pile{position:relative;height:clamp(236px,66vw,350px);margin-top:18px}
-.pile .st{position:absolute}.pile img{width:100%;height:100%}
-.pile .st:nth-child(1){width:47%;height:80%;left:0;top:5%;transform:rotate(-5deg)}
-.pile .st:nth-child(2){width:47%;height:64%;right:0;top:0;transform:rotate(4deg)}
-.pile .st:nth-child(3){width:50%;height:56%;right:10%;bottom:0;transform:rotate(-2deg)}
-.next{background:var(--card);border-radius:24px;padding:18px;margin-top:16px}
+.next{background:var(--card);border-radius:24px;padding:18px;margin-top:18px}
 .next .n{display:inline-block;background:var(--lemon);border-radius:99px;padding:2px 14px;font-weight:900;margin-bottom:9px}
 .next h2{font-size:22px}.next p{margin-top:5px}.next dl{margin:12px 0 0;display:grid;gap:8px}.next dl div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px}.next dt{color:var(--ac);font-weight:900}.next dd{margin:0;font-weight:700}
 .btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:8px 18px;border:0;border-radius:99px;background:var(--ac);color:#fff;font-weight:900;text-decoration:none;margin-top:14px;cursor:pointer}
-.left{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:24px;padding:14px 18px;margin-top:12px;color:var(--ink);text-decoration:none}.left b{display:block}.left span{flex:1;font-size:15px;line-height:1.5}.left em{font:900 30px/1 "Chiron GoRound TC","Huninn",sans-serif;color:var(--ac)}
+.left{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:24px;padding:14px 18px;margin-top:12px;color:var(--ink);text-decoration:none}.left b{display:block}.left span{flex:1;font-size:15px;line-height:1.5}
 .find{position:relative;margin-top:12px}.find input{width:100%;min-height:52px;border:3px solid #fff;background:#fff;border-radius:99px;padding:8px 22px;font-size:16px}.find input::placeholder{color:var(--sub);opacity:1}.find input:focus{outline:0;border-color:var(--ac)}
 .hits{display:grid;gap:2px;background:var(--card);border-radius:22px;padding:8px;margin-top:8px}.hits a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;padding:9px 10px;border-radius:14px;color:var(--ink);text-decoration:none;line-height:1.4}.hits a b{color:var(--ac)}.hits small{display:block;font-size:14px;color:var(--sub)}.hits p{padding:9px 12px}
 .leg{display:flex;align-items:baseline;gap:10px;margin:26px 0 11px}.leg h3{font-size:20px;color:var(--ac)}.leg span{font-weight:700;color:var(--sub);font-size:15px}
@@ -152,7 +140,7 @@ button,input{font:inherit;color:inherit}
 .mo{scroll-margin-top:12px;background:var(--card);border-radius:24px;padding:16px 17px;display:grid;gap:10px}.mo+.mo{margin-top:11px}.mo header{display:flex;gap:14px;align-items:center}.mo header img{flex:none;width:118px;height:88px;border-radius:16px}.mo h3{font-size:21px}.mo header p{font-size:15px;line-height:1.5;color:var(--sub);font-weight:700}.tg{display:flex;flex-wrap:wrap;gap:6px}.tg i{font-style:normal;font-size:14px;line-height:1.45;font-weight:900;border-radius:13px;padding:3px 12px;background:#e9edf2}.tg .y{background:var(--lemon)}.tg .g{background:var(--soft)}.mo dl{margin:0;display:grid;gap:6px}.mo dl div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:9px;font-size:15px;line-height:1.55}.mo dt{font-weight:900;color:var(--ac)}.mo dd{margin:0}
 .sg th{text-align:left;font-size:14px;color:var(--sub);padding:0 6px 6px 0}.sg td{padding:9px 6px 9px 0;border-top:2px dotted var(--line);font-size:15px;overflow-wrap:anywhere;vertical-align:top}.sg td:first-child{font-weight:900}.rw{color:var(--ac)!important}
 #ways,#tz{scroll-margin-top:14px}#tz h3{margin-top:18px}
-.tz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--card);border-radius:24px;padding:13px 8px;margin-top:12px;color:var(--ink);text-decoration:none;text-align:center;line-height:1.35}.tz span{display:block;font-size:14px;color:var(--sub);font-weight:700}.tz b{display:block;font-size:20px;font-weight:900;color:var(--ac);font-variant-numeric:tabular-nums}.tz i{display:block;font-style:normal;font-size:14px;font-weight:700}.tz>div+div{border-left:2px dotted var(--line)}
+
 .s.on::before{box-shadow:0 0 0 5px var(--lemon)}
 .gn{margin-top:18px;font-size:15px;color:var(--sub)}
 .meal h2{font-size:22px;padding:24px 20px 11px;display:flex;justify-content:space-between;align-items:baseline}.meal h2 small{font-size:14px;font-weight:700;color:var(--sub)}
@@ -206,25 +194,20 @@ button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disab
 #nav{position:fixed;z-index:9;left:50%;bottom:calc(10px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(calc(100% - 20px),500px);display:grid;grid-template-columns:repeat(5,1fr);gap:2px;background:var(--ink);border-radius:26px;padding:6px}
 #nav a{min-height:56px;border-radius:20px;color:#dceafb;text-decoration:none;font-weight:700;font-size:13.5px;line-height:1.2;display:grid;place-content:center;justify-items:center;gap:4px;--m:#93c5f3;--l:#dceafb;--d:#17294a}
 #nav a[aria-current]{background:var(--hero);color:var(--ink);--m:#17468f;--l:#fff;--d:#fff}
-@media(min-width:600px){.view{box-shadow:0 0 0 1px var(--line)}.pile{height:320px}.sum b{font-size:27px}}
+@media(min-width:600px){.view{box-shadow:0 0 0 1px var(--line)}.sum b{font-size:27px}}
 @media(max-width:350px){.alb{gap:9px 6px}.alb .st{padding:6px}.pills a{width:46px}.seg button{font-size:15px}}
-@media(prefers-reduced-motion:no-preference){.pg div i{transition:width .3s}.pile .st{animation:drop .5s both cubic-bezier(.2,1.3,.5,1)}.pile .st:nth-child(2){animation-delay:.08s}.pile .st:nth-child(3){animation-delay:.16s}@keyframes drop{from{translate:0 -16px}}}
+@media(prefers-reduced-motion:no-preference){.pg div i{transition:width .3s}}
 .credit{margin-top:26px;font-size:14px;line-height:1.6;color:var(--sub);text-align:center}
 </style>
 </head>
 <body>
 <main>
 <div class="view" id="home">
-<header class="hero"><div class="top"><div><h1><span>巴黎</span><span>冰島</span><span>英國</span></h1></div>
-<svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="35" stroke-width="2"/></g><path id="arc" d="M60 60m-42.500 0a42.500 42.500 0 1 1 85 0a42.500 42.500 0 1 1-85 0" fill="none"/><g fill="currentColor" font-weight="900" font-family="Chiron GoRound TC,Huninn,sans-serif"><text font-size="12"><textPath href="#arc" textLength="258">PARIS ・ ICELAND ・ LONDON ・ </textPath></text><text x="60" y="57" font-size="17" text-anchor="middle">2027</text><text x="60" y="76" font-size="17" text-anchor="middle">2 月</text></g></svg></div>
-<p class="sub">2 月 1 日晚上出發，2 月 20 日早上回到台北</p>
-<div class="pile"><figure class="st big"><img src="../img/eiffel.webp" width="767" height="1150" alt="戰神廣場前的艾菲爾鐵塔" style="object-position:50% 45%"></figure><figure class="st big"><img src="../img/ben.webp" width="647" height="1150" alt="大笨鐘" style="object-position:50% 30%"></figure><figure class="st big"><img src="../img/lagoon2.webp" width="900" height="600" alt="牛奶藍色的藍湖" style="object-position:50% 50%"></figure></div></header>
-<div class="pad"><div id="next"></div><a class="tz" href="#tz" id="tzc" aria-label="時差，打開說明"></a><a class="left" href="#lists" id="left"></a>
-<a class="left wl" href="#buzz"></a><a class="left wl" href="#ways"></a><button type="button" class="left wl" id="save" hidden></button>
-<div class="find"><input type="search" id="q" placeholder="找景點、餐廳或小店" aria-label="找景點、餐廳或小店" autocomplete="off" enterkeyhint="search"></div><div class="hits" id="hits" hidden></div>
+<h1 class="sro">巴黎、冰島、英國行程</h1>
+<div class="pad"><div id="next"></div>
 <h2 class="t">一定要搭上的班次</h2><p>點一班，會打開那天的那一步。實際時間以你們訂到的票為準。</p><div id="must"></div>
 <h2 class="t">每天一張郵票</h2><p>點一張，就會打開那天的行程。</p><div id="alb"></div>
-<h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 184 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
+<h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 186 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
 </div>
 <div class="view" id="day" hidden>
 <nav class="bar" aria-label="日期"><div class="pills" id="pills"></div></nav>
@@ -247,9 +230,10 @@ button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disab
 </div>
 <div class="view" id="info" hidden>
 <header class="ttl"><h1>推薦、票券、交通</h1><p>推薦照行程的日期和時間排。票價和交通在另一頁。</p></header>
+<div class="pad"><div class="find"><input type="search" id="q" placeholder="找景點、餐廳或小店" aria-label="找景點、餐廳或小店" autocomplete="off" enterkeyhint="search"></div><div class="hits" id="hits" hidden></div></div>
 <div class="seg" id="itab" role="tablist"><button type="button" role="tab" data-s="rec">大家推薦</button><button type="button" role="tab" data-s="fee">票券、交通、時差</button></div>
 <div class="pad" id="i-rec"><div id="buzz"></div></div>
-<div class="pad" id="i-fee" hidden><h2 class="t">票券與固定交通</h2><div class="cd"><div class="sum"><div>法國合計約<b>€265</b></div><div>英國合計約<b>£189.90</b></div></div><h3>法國</h3><ul class="cost"><li><span>羅浮宮</span><b>€32</b></li><li><span>聖禮拜堂（有網站稱 2027 年為 €23）</span><b>€22</b></li><li><span>巴黎歌劇院</span><b>€25</b></li><li><span>橘園美術館</span><b>€12.50</b></li>
+<div class="pad" id="i-fee" hidden><button type="button" class="left wl" id="save" hidden></button><h2 class="t">票券與固定交通</h2><div class="cd"><div class="sum"><div>法國合計約<b>€265</b></div><div>英國合計約<b>£189.90</b></div></div><h3>法國</h3><ul class="cost"><li><span>羅浮宮</span><b>€32</b></li><li><span>聖禮拜堂（有網站稱 2027 年為 €23）</span><b>€22</b></li><li><span>巴黎歌劇院</span><b>€25</b></li><li><span>橘園美術館</span><b>€12.50</b></li>
 <li><span>奧賽週四晚間票（各站寫 €10 或 €12）</span><b>€12</b></li><li><span>凡爾賽宮全區票</span><b>€27</b></li><li><span>凱旋門登頂</span><b>€18</b></li><li><span>艾菲爾鐵塔登頂電梯票</span><b>€37.70</b></li><li><span>聖米歇爾山修道院</span><b>€13</b></li>
 <li><span>雷恩到聖米歇爾山巴士來回，起價</span><b>€25</b></li><li><span>盧昂大鐘樓</span><b>€7.85</b></li><li><span>Navigo 週票（2/1 到 2/7）</span><b>€33.40</b></li></ul><h3>英國</h3><ul class="cost"><li><span>英國 ETA</span><b>£20</b></li><li><span>倫敦塔</span><b>£38</b></li><li><span>西敏寺</span><b>£32</b></li><li><span>倫敦交通，5 天都用到 1 到 3 區上限</span><b>£52.50</b></li><li><span>劍橋來回火車，提早訂</span><b>£30.40</b></li><li><span>國王學院禮拜堂（提早訂 £15.75 起）</span><b>£17</b></li></ul><p class="note">未含：巴黎到雷恩火車（12/25 查到來回每人 €68 起）、盧昂火車（12/25 查到來回 €24）、遊船（約 €15 到 €20）、Eurostar（12/25 查到來回 £130.50）、2/13 之後的巴黎車票、寄行李、住宿、自理的餐費。雪橇犬自費 €300。博物館通行證要連續天數使用，這份行程不划算。</p></div>
 <div id="ways"></div>
@@ -1274,10 +1258,6 @@ const nextCard=()=>{
   if(goDays<-18)return '<div class="next"><span class="n">旅程結束</span><h2>平安回到台北了</h2><p>點下面的郵票，可以回去看每一天。</p></div>';
   const f=FLY[0];return `<div class="next"><span class="n">${goDays>0?`再 ${goDays} 天出發`:'今天晚上出發'}</span><h2>第一站：桃園機場飛巴黎</h2><dl><div><dt>${f[1].split(' ')[0]} 20:00</dt><dd>最晚到桃園機場第 2 航廈</dd></div><div><dt>${f[4]}</dt><dd>${f[8]} ${f[9]} 起飛</dd></div></dl><a class="btn" href="#tickets">看登機證</a></div>`};
 $('next').innerHTML=nextCard();
-// 時差：四個地方現在幾點，2 月都是冬令時間
-const TZ=[['台灣','Asia/Taipei','現在'],['巴黎','Europe/Paris','慢 7 小時'],['冰島','Atlantic/Reykjavik','慢 8 小時'],['倫敦','Europe/London','慢 8 小時']];
-const clocks=()=>{$('tzc').innerHTML=TZ.map(([n,z,t])=>`<div><span>${n}</span><b>${new Intl.DateTimeFormat('en-GB',{timeZone:z,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date())}</b><i>${t}</i></div>`).join('')};
-clocks();setInterval(clocks,20000);
 const WIDE={2:'notredame',12:'arc',14:'ben2'}; // 每一段的第一張郵票比較寬，換成橫的照片
 const LEGS=[['巴黎','2/2 到 2/6',0,5],['冰島','2/7 到 2/11',5,10],['再回巴黎','2/12 到 2/13',10,12],['英國','2/14 到 2/18',12,17],['回家','2/19',17,18]];
 $('alb').innerHTML=LEGS.map(([n,r,a,b])=>`<section class="${leg(D[a])}"><div class="leg"><h3>${n}</h3><span>${r}</span></div><div class="alb">${D.slice(a,b).map((d,j)=>`<a class="st${num(d)===TODAY?' now':''}${j?'':b-a===1?' w3':' w2'}" href="#${d.id}">${j?img(HP[num(d)],1):img(WIDE[num(d)]||HP[num(d)])}<b>${d.n}<i>${wk(d)}</i></b><span>${d.t}</span></a>`).join('')}</div></section>`).join('');
@@ -1479,7 +1459,7 @@ const SIGN=[['出口','Exit','Sortie'],['轉乘','Interchange','Correspondance']
 const tag=t=>/^(要|建議)/.test(t)?' y':'';
 const modeCard=(x,u,i)=>`<article class="mo"${u?'':` id="mo-${i}"`}><header>${PH[x[3]]?img(x[3]):''}<div><h3>${x[0]}</h3><p translate="no">${u?x[1]:`英文 ${x[1]}<br>法文 ${x[2]}`}</p></div></header><p class="tg"><i class="${tag(x[6])}">${x[6]}</i><i class="${/^(有|保證)/.test(x[7])?' g':''}">${x[7]}</i></p><dl><div><dt>怎麼認</dt><dd>${x[4]}</dd></div><div><dt>怎麼買</dt><dd>${x[5]}</dd></div><div><dt>哪幾天</dt><dd>${x[8]}</dd></div></dl></article>`;
 // 一張表看懂：[標誌, 中文, 英文, 法文, 怎麼認, 對應下面哪張卡]
-document.querySelectorAll('.wl').forEach(a=>a.innerHTML=a.hash==='#buzz'?`${ic('cam')}<span><b>拍照、好吃、必買、必逛</b>網路上推薦的，對到你們走得到的那一天</span>`:`${ic('metro')}<span><b>巴士、火車、地鐵怎麼分</b>中英法對照、怎麼買、有沒有座位</span>`);
+
 const QK=[['不用先買，到站再刷','沒有對號，有空位就坐',[['<b class="qs qc">4</b>','地鐵','Metro','Métro','圓圈裡是<b>數字</b>。主要跑市區'],['<b class="qs qr">B</b>','區域快鐵','RER','RER','方塊裡是<b>字母</b> A 到 E。到機場、鐵塔'],['<b class="qs ql">L</b>','近郊火車','Suburban train','Transilien','<b>L 線</b>，往凡爾賽。在大火車站上車'],['bus','市區公車','Bus','Bus','路邊<b>站牌</b>上車，車頭有號碼',7]]],
 ['要先買票','有位子',[['train','長途火車','Train','Train','往<b>盧昂</b>。票上有座位號'],['train','高鐵','High-speed train','TGV','往<b>雷恩</b>。票上有座位號，越早買越便宜'],['train','跨國高鐵','Eurostar','Eurostar','往<b>倫敦</b>。有座位號，越早買越便宜'],['bus','長途巴士','Coach','Car、Autocar','往<b>聖米歇爾山</b>，像遊覽車。保證有位']]]];
 const quick=`<div class="cd qk">${QK.map(([h,t,a],g)=>`<h3>${h}<small>${t}</small></h3><ul>${a.map((x,i)=>`<li><button type="button" data-mo="${x[5]??g*3+i}">${x[0][0]==='<'?x[0]:`<b class="qs qi">${ic(x[0])}</b>`}<span><b>${x[1]}</b><small translate="no">${x[2]===x[3]?x[2]:`${x[2]} / ${x[3]}`}</small><span>${x[4]}</span></span></button></li>`).join('')}</ul>`).join('')}<p class="note">點一種車，看怎麼買票。倫敦的車在最下面。</p></div>`;
@@ -1568,7 +1548,7 @@ const toNow=()=>$('tl-'+live(D[cur])).scrollIntoView({block:'start',behavior:'in
 const mark=()=>{if($('day').hidden||seg!=='tl')return;const on=live(D[cur]);document.querySelectorAll('#body .tl .s').forEach((e,i)=>{const t=e.querySelector('time'),b=t.querySelector('.on');e.classList.toggle('on',i===on);if(i!==on)b?.remove();else if(!b)t.insertAdjacentHTML('beforeend','<i class="on">現在</i>')})};
 const tick=()=>{const t=new Date();if(t.toDateString()!==T0.toDateString()){if(navigator.onLine||navigator.serviceWorker?.controller)location.reload();return}
   const m=t.getHours()*60+t.getMinutes();if(m===MIN)return;MIN=m;if(TODAY){$('next').innerHTML=nextCard();mark()}};
-setInterval(tick,20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){clocks();tick()}});
+setInterval(tick,20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-eat]');if(b){showSeg('eat');$('eat-'+b.dataset.eat+'-0').closest('.meal').scrollIntoView({block:'start',behavior:'instant'})}});
 let tm,swiped=false;
 $('deck').addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{if($('day').hidden)return;const i=Math.round($('deck').scrollLeft/step());if(i!==cur&&D[i]){swiped=true;location.replace('#'+D[i].id)}},130)},{passive:true});
@@ -1612,8 +1592,7 @@ $('rail').innerHTML=RD.map(k=>{const d=D.find(x=>x.n===k);return `<section class
 let S={};try{S=JSON.parse(localStorage.getItem('trip-todo')||'{}')}catch(e){}
 const LIST={book:todo.map(t=>[t[0],t[1],t[2]+(t[3]?` <a href="${t[3]}">官網</a>`:'')]),pack:PACK.map((p,i)=>['pk'+i,p[1],p[2]])};
 let tab='book',only=false;
-const count=()=>{const a=LIST[tab],n=a.filter(x=>S[x[0]]).length;$('cnt').textContent=`完成 ${n} 項，共 ${a.length} 項`;$('fill').style.width=n/a.length*100+'%';$('all').hidden=!(only&&n===a.length);
-  const k=LIST.book.filter(x=>!S[x[0]]);$('left').hidden=goDays<-18;$('left').innerHTML=k.length?`<em>${k.length}</em><span><b>項還沒訂好</b>最急：${k[0][1]}</span>`:'<span><b>票都訂好了</b>接著可以打包行李</span>'};
+const count=()=>{const a=LIST[tab],n=a.filter(x=>S[x[0]]).length;$('cnt').textContent=`完成 ${n} 項，共 ${a.length} 項`;$('fill').style.width=n/a.length*100+'%';$('all').hidden=!(only&&n===a.length);};
 const showList=()=>{$('ck').innerHTML=LIST[tab].map(x=>`<li><label for="${x[0]}"><input type="checkbox" id="${x[0]}" ${S[x[0]]?'checked':''}><span><b>${x[1]}</b><small>${x[2]}</small></span></label></li>`).join('');$('ck').className='ck'+(only?' todo-only':'');$('bagw').hidden=tab!=='pack';$('send').hidden=tab!=='book';for(const b of $('ltab').children)b.setAttribute('aria-selected',b.dataset.s===tab);count()};
 $('ltab').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tab=b.dataset.s;$('msg').hidden=true;showList()}});
 $('only').addEventListener('click',()=>{only=!only;$('only').setAttribute('aria-pressed',only);$('ck').classList.toggle('todo-only',only);count()});
@@ -1635,7 +1614,7 @@ const infoTab=k=>{for(const b of $('itab').children){const y=b.dataset.s===k;b.s
 $('itab').addEventListener('click',e=>{const b=e.target.closest('button');if(b)infoTab(b.dataset.s)});infoTab('rec');
 const route=()=>{const sy=/^#sync=([\w.]*)$/.exec(location.hash);if(sy){getSync(sy[1]);history.replaceState(null,'',location.pathname+'#lists')}
   const sw=swiped,w=['#ways','#buzz','#tz'].includes(location.hash),h=w?'info':location.hash.slice(1),i=D.findIndex(d=>d.id===h),v=i>=0?'day':['tickets','lists','info'].includes(h)?h:'home',same=v==='day'&&!$('day').hidden;
-  for(const x of document.querySelectorAll('.view'))x.hidden=x.id!==v;
+  for(const x of document.querySelectorAll('.view'))x.hidden=x.id!==v;document.querySelector('meta[name=theme-color]').content=v==='home'||v==='day'?'#e6f1fc':'#93c5f3';
   const k={home:0,day:1,tickets:2,lists:3,info:4}[v];[...$('nav').children].forEach((a,j)=>j===k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   if(v==='day')showDay(i);if(w)infoTab(location.hash==='#buzz'?'rec':'fee');
   if(!(same&&swiped))scrollTo({top:0,behavior:'instant'});if(w)$(location.hash.slice(1)).scrollIntoView({behavior:'instant'});swiped=false;
