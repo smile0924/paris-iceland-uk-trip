@@ -93,7 +93,7 @@ button,input{font:inherit;color:inherit}
 .tl .s::after,.tl .go::before{content:"";position:absolute;left:6px;top:21px;bottom:-5px;width:4px;background:var(--soft)}
 .tl .go::before{top:0;bottom:0}.tl .s.z::after{display:none}
 .tl time{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:20px;line-height:26px;font-weight:900;color:var(--ac)}
-.tl time i{font-style:normal;font-size:13px;line-height:22px;background:var(--ac);color:#fff;border-radius:99px;padding:0 10px}.tl time i.on{background:var(--lemon);color:var(--ink)}
+.tl time i{font-style:normal;font-size:13px;line-height:22px;background:var(--ac);color:#fff;border-radius:99px;padding:0 10px}.tl time i.on{background:var(--lemon);color:var(--ink)}.tl time i.fr{background:#d3f0d8;color:#14532d}
 .tl h3{font-size:19px;margin-top:2px}.tl .s>p{margin-top:4px}
 .pl{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}.pl a,.pl span{display:inline-flex;align-items:center;gap:6px;min-height:44px;background:var(--card);border-radius:99px;padding:5px 15px 5px 11px;font-size:15px;line-height:1.3;font-weight:700;text-decoration:none}.pl .ic{width:19px;height:19px}.nb{font-weight:700}.pl span{background:none;padding:5px 0;color:var(--sub);min-height:0}
 .ph{display:grid;gap:9px;margin-top:11px}.ph.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.ph img{width:100%;aspect-ratio:3/2}.ph.n2 img{aspect-ratio:1}
@@ -250,6 +250,7 @@ button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disab
 <div class="pad" id="i-fee" hidden><button type="button" class="left wl" id="save" hidden></button><h2 class="t">票券與固定交通</h2><div class="cd"><div class="sum"><div>法國合計約<b>€262</b></div><div>英國合計約<b>£189.90</b></div></div><h3>法國</h3><ul class="cost"><li><span>羅浮宮</span><b>€32</b></li><li><span>聖禮拜堂（有網站稱 2027 年為 €23）</span><b>€22</b></li><li><span>巴黎歌劇院</span><b>€25</b></li><li><span>橘園美術館</span><b>€12.50</b></li>
 <li><span>奧賽美術館（線上，白天）</span><b>€16</b></li><li><span>凡爾賽宮全區票</span><b>€27</b></li><li><span>凱旋門登頂</span><b>€18</b></li><li><span>艾菲爾鐵塔登頂電梯票</span><b>€37.70</b></li><li><span>聖米歇爾山修道院</span><b>€13</b></li>
 <li><span>雷恩到聖米歇爾山巴士來回，起價</span><b>€25</b></li><li><span>Navigo 週票（2/1 到 2/7）</span><b>€33.40</b></li></ul><h3>英國</h3><ul class="cost"><li><span>英國 ETA</span><b>£20</b></li><li><span>倫敦塔</span><b>£38</b></li><li><span>西敏寺</span><b>£32</b></li><li><span>倫敦交通，5 天都用到 1 到 3 區上限</span><b>£52.50</b></li><li><span>劍橋來回火車，提早訂</span><b>£30.40</b></li><li><span>國王學院禮拜堂（提早訂 £15.75 起）</span><b>£17</b></li></ul><p class="note">未含：巴黎到雷恩火車（12/25 查到來回每人 €68 起）、遊船（官網 €18）、Eurostar（12/25 查到來回 £130.50）、2/13 之後的巴黎車票、寄行李、住宿、自理的餐費。雪橇犬自費 €300。博物館通行證要連續天數使用，這份行程不划算。</p></div>
+<div id="free"></div>
 <div id="ways"></div>
 <h2 class="t">你們的票怎麼買</h2><div class="cd"><ul class="dots"><li><b>第一週買 Navigo 週票。</b>€33.40，週一到週日有效，含機場。1/29（五）起可以買 2/1 那一週的。最好用 Île-de-France Mobilités App 買，每人用自己的手機，要註冊並上傳照片。手機買不到，就到 Gare du Nord 地鐵站櫃台辦 Navigo Découverte 卡，另付 €5，帶一張大頭照。有網站說機場車站已經不賣這張卡。</li>
 <li><b>2/13 到 2/14、2/18 到 2/19 買單程票。</b>地鐵、火車、RER 單程 €2.60，機場單程 €14.90。</li>
@@ -303,7 +304,7 @@ tl:[['07:45','BR87 抵達戴高樂機場第 1 航廈','巴黎比台灣慢 7 小�
 ['約 12:45','北瑪黑巧克力店、選物店','往南走到孚日廣場，路上先後經過 Jacques Genin 和 Merci。累了就跳過，直接去孚日廣場。'],
 ['約 13:45','孚日廣場、瑪黑區巷弄','從孚日廣場往西走到市政廳。離晚餐還久，餓了就在 Rue des Rosiers 吃點心：Murciano 的起司蛋糕，或 L\u0027As du Fallafel 的外帶口袋餅。'],
 ['約 15:00','市政廳外觀、聖路易島','過橋就到，從島尾看聖母院背面。'],
-['約 16:00','巴黎聖母院入內','週二開到 19:00，最後入場是關門前 30 分鐘。免費。'],
+['約 16:00','巴黎聖母院入內','週二開到 19:00，最後入場是關門前 30 分鐘。'],
 ['約 17:30','莎士比亞書店、聖米歇爾廣場、拉丁區','從聖母院過橋就是莎士比亞書店，想進去可能要排隊。'],
 ['約 19:00','拉丁區晚餐','首選和 Maison Cluny 都是 19:00 才開，先訂第一個時段。'],
 ['約 20:20','回住宿','Saint-Michel 搭 4 號線直達 Strasbourg–Saint-Denis，走約 9 分鐘，約 20:45 到。先看廚房有沒有爐子、鍋子和平底鍋，2/4 和 2/6 要煮晚餐。']],
@@ -355,10 +356,10 @@ f:{'早餐':[
 {id:'feb-4',n:'2/4',w:'星期四',t:'羅浮宮、奧賽美術館、左岸漫步',s:'上午羅浮宮，下午奧賽，再從左岸漫步到藝術橋看夕陽。買完菜約 19:00 回到住宿煮飯。明天 05:25 要出門，21:30 前睡。',
 tl:[['約 07:55','出門吃早餐','首選從住宿走約 2 分鐘，08:00 開。吃完 08:35 前上車。'],
 ['09:00','羅浮宮','Temple 搭 3 號線到 Opéra，轉 7 號線 2 站到 Palais Royal–Musée du Louvre。訂第一個時段。週四只開到 18:00。'],
-['約 12:30','皇家宮殿花園、薇薇安拱廊街','從羅浮宮往北走就到，都免費。拱廊街的老店中午都開著，比晚上好逛。'],
+['約 12:30','皇家宮殿花園、薇薇安拱廊街','從羅浮宮往北走就到。拱廊街的老店中午都開著，比晚上好逛。'],
 ['約 13:30','午餐','往南走過塞納河，首選就在去奧賽的路上。廚房中午到晚上不休息，晚一點到也吃得到。'],
 ['約 14:45','奧賽美術館','先上頂樓看印象派和大時鐘，再往下逛。16:30 前離館。'],
-['約 16:30','左岸漫步、藝術橋看夕陽','從奧賽走到花神咖啡館，穿過小廣場和老巷子，喝杯咖啡，再到藝術橋。日落約 17:50。總共走約 45 分鐘，都免費。約 18:05 到 Saint-Michel 搭車。'],
+['約 16:30','左岸漫步、藝術橋看夕陽','從奧賽走到花神咖啡館，穿過小廣場和老巷子，喝杯咖啡，再到藝術橋。日落約 17:50。總共走約 45 分鐘。約 18:05 到 Saint-Michel 搭車。'],
 ['約 18:30','買菜','Saint-Michel 搭 4 號線直達 Strasbourg–Saint-Denis，走約 10 分鐘到超市。連明天的早餐一起買。'],
 ['約 19:00','在住宿煮晚餐','約 30 分鐘上桌。吃完先收好明天的背包，早點睡。']],
 tr:['去程 3 號線轉 7 號線，回程 4 號線直達，都刷週票。','羅浮宮到奧賽用走的，中間在河邊吃午餐。奧賽到藝術橋也用走的。'],
@@ -418,12 +419,12 @@ f:{'早餐':[
 {id:'feb-6',n:'2/6',w:'星期六',t:'蒙馬特、凱旋門、夏樂宮、樂蓬馬歇',s:'上午蒙馬特，下午上凱旋門、到夏樂宮拍鐵塔，最後逛樂蓬馬歇買菜。約 18:35 回到住宿煮飯、收行李。巴黎寒假從今天開始，人會變多。',
 tl:[['約 08:20','出門','Temple 搭 3 號線到 Saint-Lazare，轉 12 號線到 Abbesses，約 35 分鐘。'],
 ['約 09:00','愛牆、Abbesses 早餐','12 號線 Abbesses 站，一出來就是愛牆。'],
-['約 10:00','聖心堂','走樓梯或搭纜車，纜車可用 Navigo。'],
+['約 10:00','聖心堂','走樓梯或搭纜車，纜車可用 Navigo。想登圓頂要在現場另外買票，約 €8。'],
 ['約 11:00','小丘廣場（畫家村）、蒙馬特巷弄','看畫家作畫，往西側小巷走，人比較少。'],
 ['約 12:15','蒙馬特午餐',''],
 ['約 13:45','紅磨坊外觀','吃完午餐走下山就到。拍照就好，不用買票。'],
 ['約 14:15','凱旋門登頂','走到 Blanche 站搭 2 號線直達 Charles de Gaulle–Étoile，從地下道走到凱旋門。€18，今天 10:00 到 22:30 都開。電梯整修中，要自己爬 284 階。上面看得到鐵塔和香榭麗舍大道。'],
-['約 15:45','夏樂宮（夏佑宮）觀景台拍艾菲爾鐵塔','6 號線坐 3 站到 Trocadéro，出站走到兩棟弧形建築中間的平台，鐵塔就在正對面。免費。早上拍會逆光，下午比較好拍。'],
+['約 15:45','夏樂宮（夏佑宮）觀景台拍艾菲爾鐵塔','6 號線坐 3 站到 Trocadéro，出站走到兩棟弧形建築中間的平台，鐵塔就在正對面。早上拍會逆光，下午比較好拍。'],
 ['約 17:00','樂蓬馬歇百貨、美食館','6 號線過塞納河時坐左邊，看得到鐵塔。到 La Motte-Picquet–Grenelle 轉 10 號線，到 Sèvres–Babylone。今晚的菜在美食館買好，也能買巧克力、餅乾、鹽。'],
 ['約 18:35','在住宿煮晚餐、收行李','Sèvres–Babylone 搭 10 號線 2 站到 Odéon，轉 4 號線直達 Strasbourg–Saint-Denis。約 30 分鐘上桌，冰箱順便清空。先確認明天早上怎麼退房。']],
 tr:['去程 3 號線轉 12 號線。下午 2 號線到凱旋門，6 號線到夏樂宮，再轉 10 號線到樂蓬馬歇。回程 10 號線轉 4 號線。全部刷週票。'],
@@ -534,7 +535,7 @@ bk:'班機延誤，或改成較晚的 FI544：市區觀光會壓縮。今天晚�
 warn:'鐵塔 17:00 的票不能遲到，最晚 14:40 離開特里亞農。宮殿 09:00 開，特里亞農 12:00 才開，順序不要對調。',
 tl:[['約 07:15','出發','飯店在歌劇院區，走到 Saint-Lazare 搭 L 線到 Versailles Rive Droite 最順，下車走約 20 分鐘。08:30 前到宮殿排安檢。'],
 ['09:00','宮殿、鏡廳','先直走到鏡廳，再回頭看國王寢宮。'],
-['約 11:00','花園','一路往大運河走。冬天免費，部分樹叢區關閉，沒有噴泉。'],
+['約 11:00','花園','一路往大運河走。冬天部分樹叢區關閉，沒有噴泉。'],
 ['約 11:45','大運河旁午餐','餐廳就在花園裡，不用走回市區，可以少走約 30 分鐘。'],
 ['約 13:00','大小特里亞農宮（有體力再去）','12:00 才開。瑪麗安東尼展到 3/7。腳痠就跳過：午餐後直接去搭 RER C，回飯店休息約 1 小時，15:50 再出發去鐵塔。'],
 ['約 14:40','搭 RER C 直達鐵塔','走到 Versailles Château Rive Gauche 站約 40 分鐘，再搭約 40 分鐘到 Champ de Mars–Tour Eiffel。到鐵塔只剩約 15 分鐘緩衝，不要晚走。Champ de Mars 站還沒重開的話，14:30 就走，多坐一站到 Pont de l\u0027Alma，沿河往回走約 15 分鐘。'],
@@ -599,7 +600,7 @@ tl:[['約 08:00','從朋友家出門','公車到 North Acton，搭 Central 線�
 ['約 12:15','午餐','吃完走到西敏寺，三間都是 7 到 13 分鐘。'],
 ['約 13:15','西敏寺入內','£32。平日 09:30 到 15:30 可入場。'],
 ['約 15:15','唐寧街 10 號、騎兵衛隊閱兵場','沿 Whitehall 往北走就會經過。唐寧街只能隔著鐵門看。'],
-['約 15:45','特拉法加廣場、國家美術館','美術館常設展免費。'],
+['約 15:45','特拉法加廣場、國家美術館','美術館不用先訂票，直接排隊進場。'],
 ['約 17:30','柯芬園晚餐',''],
 ['約 19:30','西區音樂劇','想看就先訂票。《獅子王》週一不演，想看要改排 2/16 19:30。'],
 ['約 22:15','回朋友家','Piccadilly Circus 搭 Bakerloo 線直達 Harlesden，再轉公車，約 40 分鐘。']],
@@ -628,11 +629,11 @@ tl:[['約 07:15','從朋友家出門','公車到 North Acton，搭 Central 線�
 ['09:00','倫敦塔','£38。冬天週二到週六 09:00 到 16:30。一開門先去看皇冠珠寶。'],
 ['約 11:45','倫敦塔橋','走過橋到南岸，回頭拍倫敦塔。'],
 ['約 12:30','波羅市場午餐','週二有開，約 10:00 到 17:00。週一休市。'],
-['約 13:45','泰特現代美術館','從市場沿河走過去。常設展免費，週二開到 18:00。樓上的觀景層也免費，開不開放看現場。'],
+['約 13:45','泰特現代美術館','從市場沿河走過去。不用先訂票，週二開到 18:00。樓上的觀景層也免費，開不開放看現場。'],
 ['約 15:00','千禧橋、聖保羅大教堂外觀','出美術館就是千禧橋，直走到大教堂。'],
-['約 15:30','One New Change 屋頂','大教堂東邊的商場，搭電梯到頂樓，免費近看大圓頂。'],
-['約 16:10','利德賀市場','《哈利波特》第一集斜角巷的取景地，免費。Bull\u0027s Head Passage 有當時破釜酒吧的門口。'],
-['約 16:45','Sky Garden 看日落','免費，要預約時段，選 16:30 或 16:45。每張票限停留 1 小時。平日 10:00 到 18:00，日落約 17:15。'],
+['約 15:30','One New Change 屋頂','大教堂東邊的商場，搭電梯到頂樓，近看大圓頂。'],
+['約 16:10','利德賀市場','《哈利波特》第一集斜角巷的取景地。Bull\u0027s Head Passage 有當時破釜酒吧的門口。'],
+['約 16:45','Sky Garden 看日落','選 16:30 或 16:45 的時段。每張票限停留 1 小時。平日 10:00 到 18:00，日落約 17:15。'],
 ['約 18:15','Liberty 百貨、Regent Street','Bank 站搭 Central 線直達 Oxford Circus。Liberty 週二開到 20:00。'],
 ['約 19:30','Soho 晚餐','從 Liberty 走過去約 10 分鐘。'],
 ['約 21:15','回朋友家','Oxford Circus 搭 Central 線到 North Acton，再轉公車，約 35 分鐘。']],
@@ -665,8 +666,8 @@ tl:[['約 08:30','從朋友家出門','公車 5 分鐘到 Harlesden，搭 Liones
 ['約 12:30','三一學院大門、市集廣場','從禮拜堂往北走約 5 分鐘，逛小店，再繞回來吃午餐。'],
 ['約 13:00','午餐','餐廳都在 King\u0027s Parade 和 Bene\u0027t Street，走路 5 分鐘內。'],
 ['約 14:00','康河撐篙','Mill Lane 碼頭上船。會經過數學橋、國王學院背面、嘆息橋。'],
-['約 15:00','費茲威廉博物館','離碼頭走約 5 分鐘。常設展免費，週三開到 17:00。看莫內、雷諾瓦和埃及館。'],
-['約 17:30','國王學院晚禱','免費，學期中的週三通常有。提早 15 分鐘到，開始後不能進場。'],
+['約 15:00','費茲威廉博物館','離碼頭走約 5 分鐘。不用先訂票，週三開到 17:00。看莫內、雷諾瓦和埃及館。'],
+['約 17:30','國王學院晚禱','學期中的週三通常有。提早 15 分鐘到，開始後不能進場。'],
 ['19:13','搭快車回 King\u0027s Cross','20:04 到，單程 £15.20 起。想早點走有 18:42，晚一點有 19:42。',1],
 ['約 20:15','King\u0027s Cross 晚餐',''],
 ['約 21:30','回朋友家','走到 Euston 搭 Lioness 線到 Harlesden，再轉公車。約 50 分鐘，22:00 前離開比較保險。']],
@@ -694,7 +695,7 @@ warn:'不要留到 2/19 早上才從倫敦出發。長榮 10:20 就關櫃，火�
 tl:[['約 08:00','帶行李離開朋友家','公車到 Harlesden，搭 Lioness 線到 Euston，再轉一班公車到 King\u0027s Cross。約 45 分鐘，不用搭地鐵。'],
 ['約 08:50','St Pancras 寄放行李','查到的時間是 07:00 到 23:00，每件 24 小時約 £15。只收現場，不能先訂。'],
 ['約 09:05','早餐','前兩間離車站 5 到 6 分鐘，第三間離博物館 5 分鐘。'],
-['約 10:00','大英博物館','從車站走路約 28 分鐘，10:00 開門。免費，先訂時段。先看羅塞塔石碑，再看帕德嫩石雕和埃及木乃伊。'],
+['約 10:00','大英博物館','從車站走路約 28 分鐘，10:00 開門。先看羅塞塔石碑，再看帕德嫩石雕和埃及木乃伊。'],
 ['約 12:00','博物館旁午餐','三間都在 5 分鐘內，12:00 後都有開。'],
 ['約 13:20','大英圖書館、九又四分之三月台','都在 St Pancras 旁邊。圖書館珍品展廳免費。趕不及就只拍月台。'],
 ['約 13:55','領行李、買車上晚餐','都在車站裡。過安檢前買好，裡面選擇少。'],
@@ -1013,6 +1014,21 @@ const STAY={
 18:{3:'=120',5:'大英圖書館=15|九又四分之三月台=10'}};
 const mins=m=>isNaN(m)?m:m<60?m+' 分':m%60===0?m/60+' 小時':m%60===30?m/60+' 小時':`${Math.floor(m/60)} 小時 ${m%60} 分`;
 const stay=(n,i)=>{const x=(STAY[n]||{})[i];return x?`<p class="fst sty"><b>建議停留</b><span>${x.split('|').map(z=>{const [a,m]=z.split('=');return `<span>${a?a+' ':''}${mins(m)}</span>`}).join('、')}</span>${n>6&&n<13&&!(n===12&&i===7)?'<small>以導遊為準</small>':''}</p>`:''};
+// 免費的景點：{日:{步:'標籤|資訊頁清單上的名字'}}，標籤空白就寫「免費」，名字空白就用那一站的標題
+const FREE={
+2:{5:'',6:'',7:'免費，可直接排隊|巴黎聖母院（可先預約，也能直接排隊）',8:''},
+3:{5:''},
+4:{2:'',5:'|左岸漫步、藝術橋'},
+5:{6:'',8:'|水壩拍全景'},
+6:{1:'愛牆免費|愛牆',2:'教堂免費|聖心堂（圓頂另外收費）',3:'|小丘廣場、蒙馬特巷弄',5:'',7:'|夏樂宮觀景台'},
+12:{4:'外觀免費|凱旋門、艾菲爾鐵塔外觀',7:'屋頂、圓頂免費|老佛爺百貨屋頂、圓頂'},
+13:{2:'冬天免費|凡爾賽花園（冬天免費）'},
+14:{6:'|大笨鐘、西敏橋、南岸'},
+15:{2:'|白金漢宮衛兵交接',3:'',6:'',7:'常設展免費|特拉法加廣場、國家美術館（常設展）'},
+16:{3:'走上橋免費|倫敦塔橋（走上橋，不含橋塔展覽）',4:'逛市場免費|波羅市場',5:'常設展免費|泰特現代美術館（常設展）',6:'外觀免費|千禧橋、聖保羅大教堂外觀',7:'',8:'',9:'免費，要先訂時段|Sky Garden（要先訂時段）'},
+17:{5:'',8:'常設展免費|費茲威廉博物館（常設展）',9:''},
+18:{3:'免費，要先訂時段|大英博物館（要先訂時段）',5:''}};
+const free=(n,i)=>{const x=(FREE[n]||{})[i];return x==null?'':x.split('|')[0]||'免費'};
 // 百貨裡的 Longchamp 專櫃：{日:{步:[在哪裡, 補充]}}
 const LC={
 6:{8:['一樓皮件區（法國寫 0 樓）','開到 19:45']},
@@ -1317,7 +1333,7 @@ const COOK={
 s:['湯倒進小鍋，小火加熱。','另一鍋水煮滾，麵照包裝上的時間煮，多半 3 到 4 分鐘。','培根丁直接下平底鍋，不用放油，煎到金黃再放蘑菇炒軟。','倒進鮮奶油煮 1 分鐘，把麵拌進去，撒起司絲。','培根本身很鹹，先試味道再決定要不要加鹽。'],n:'走回住宿 8 到 15 分鐘，Louisette 就是 2/3 晚餐那間。'},
 6:{b:8,t:'奶油煎牛排、焗烤馬鈴薯、起司和麵包',l:[['牛排：腹肉或肋眼','Bavette、Entrecôte','每人約 180 克'],['含鹽奶油，煎牛排和抹麵包都用它','Beurre demi-sel','1 小塊'],['焗烤馬鈴薯，熟食櫃買現成的','Gratin dauphinois','每人 1 份'],['康堤起司','Comté','1 小塊'],['長棍麵包','Baguette tradition','1 條'],['甜點','Dessert','每人 1 個']],
 s:['牛排先拿出來放 15 分鐘，用紙巾擦乾。','焗烤馬鈴薯用烤箱或微波爐加熱。','平底鍋燒熱，放奶油，牛排每面煎 2 到 3 分鐘。','夾起來放 5 分鐘再切，肉汁才不會流光。','煎的時候開窗或開抽油煙機，油煙會讓警報器響。'],n:'18:30 在聖日耳曼吃完再回去，約 20:45 到住宿。'}};
-const IDX=D.flatMap(d=>{const n=num(d);return [...d.tl.map((x,i)=>({d,s:'tl',k:i,a:x[1],b:(LN[n]||[])[i]||'',c:(x[2]||'')+((LC[n]||{})[i]?' 買 Longchamp '+LC[n][i][0]:'')+((WAY[n]||{})[i]||[]).map(w=>' 看照片走 '+w[0]).join('')+((WR[n]||{})[i]?' 漫步路線 '+WR[n][i][2].map(z=>z[0]+' '+z[2]).join(' '):'')})),...Object.entries(d.f).flatMap(([m,a],j)=>a.map((r,i)=>({d,s:'eat',k:j+'-'+i,a:r[0],b:m,c:r[1]+' '+r[4]}))),...(CF[n]||[]).map((c,i)=>({d,s:'eat',k:'c-'+i,a:c[1],b:'咖啡廳',c:c[2]+' '+c[6]+' '+c[7]})),...(SH[n]||[]).flatMap((g,j)=>g.map((r,i)=>({d,s:'shop',k:j+'-'+i,a:r[0],b:j?'必逛小店':'附近超市',c:r[1]+' '+r[3]}))),...(COOK[n]?[{d,s:'tl',k:d.tl.length-1,a:'在住宿煮飯：'+COOK[n].t,b:'買菜清單',c:COOK[n].l.map(x=>x[0]+' '+x[1]).join(' ')}]:[]),...(ST[n]||[]).map((x,i)=>({d,s:'sto',k:i,a:x[0],b:'小故事　'+x[1],c:x[2]}))]});
+const IDX=D.flatMap(d=>{const n=num(d);return [...d.tl.map((x,i)=>({d,s:'tl',k:i,a:x[1],b:(LN[n]||[])[i]||'',c:(x[2]||'')+' '+free(n,i)+((LC[n]||{})[i]?' 買 Longchamp '+LC[n][i][0]:'')+((WAY[n]||{})[i]||[]).map(w=>' 看照片走 '+w[0]).join('')+((WR[n]||{})[i]?' 漫步路線 '+WR[n][i][2].map(z=>z[0]+' '+z[2]).join(' '):'')})),...Object.entries(d.f).flatMap(([m,a],j)=>a.map((r,i)=>({d,s:'eat',k:j+'-'+i,a:r[0],b:m,c:r[1]+' '+r[4]}))),...(CF[n]||[]).map((c,i)=>({d,s:'eat',k:'c-'+i,a:c[1],b:'咖啡廳',c:c[2]+' '+c[6]+' '+c[7]})),...(SH[n]||[]).flatMap((g,j)=>g.map((r,i)=>({d,s:'shop',k:j+'-'+i,a:r[0],b:j?'必逛小店':'附近超市',c:r[1]+' '+r[3]}))),...(COOK[n]?[{d,s:'tl',k:d.tl.length-1,a:'在住宿煮飯：'+COOK[n].t,b:'買菜清單',c:COOK[n].l.map(x=>x[0]+' '+x[1]).join(' ')}]:[]),...(ST[n]||[]).map((x,i)=>({d,s:'sto',k:i,a:x[0],b:'小故事　'+x[1],c:x[2]}))]});
 $('q').addEventListener('input',e=>{const v=e.target.value.trim().toLowerCase(),box=$('hits');box.hidden=!v;if(!v)return;
   const has=(x,...f)=>f.some(k=>x[k].toLowerCase().includes(v)),r=[...IDX.filter(x=>has(x,'a','b')),...IDX.filter(x=>!has(x,'a','b')&&has(x,'c'))].slice(0,12);
   box.innerHTML=r.length?r.map(x=>`<a href="#${x.d.id}" data-s="${x.s}" data-k="${x.k}"><b>${x.d.n}</b><span>${x.a}<small>${x.b}</small></span></a>`).join(''):'<p>找不到，換個關鍵字試試。</p>'});
@@ -1521,6 +1537,7 @@ const modeCard=(x,u,i)=>`<article class="mo"${u?'':` id="mo-${i}"`}><header>${PH
 const QK=[['不用先買，到站再刷','沒有對號，有空位就坐',[['<b class="qs qc">4</b>','地鐵','Metro','Métro','圓圈裡是<b>數字</b>。主要跑市區'],['<b class="qs qr">B</b>','區域快鐵','RER','RER','方塊裡是<b>字母</b> A 到 E。到機場、鐵塔'],['<b class="qs ql">L</b>','近郊火車','Suburban train','Transilien','<b>L 線</b>，往凡爾賽。在大火車站上車'],['bus','市區公車','Bus','Bus','路邊<b>站牌</b>上車，車頭有號碼',6]]],
 ['要先買票','有位子',[['train','高鐵','High-speed train','TGV','往<b>雷恩</b>。票上有座位號，越早買越便宜'],['train','跨國高鐵','Eurostar','Eurostar','往<b>倫敦</b>。有座位號，越早買越便宜'],['bus','長途巴士','Coach','Car、Autocar','往<b>聖米歇爾山</b>，像遊覽車。保證有位']]]];
 const quick=`<div class="cd qk">${QK.map(([h,t,a],g)=>`<h3>${h}<small>${t}</small></h3><ul>${a.map((x,i)=>`<li><button type="button" data-mo="${x[5]??g*3+i}">${x[0][0]==='<'?x[0]:`<b class="qs qi">${ic(x[0])}</b>`}<span><b>${x[1]}</b><small translate="no">${x[2]===x[3]?x[2]:`${x[2]} / ${x[3]}`}</small><span>${x[4]}</span></span></button></li>`).join('')}</ul>`).join('')}<p class="note">點一種車，看怎麼買票。倫敦的車在最下面。</p></div>`;
+$('free').innerHTML=`<h2 class="t">免費景點</h2><div class="cd"><p>這些地方不用買票，行程裡也標了「免費」。</p><ul class="cost">${D.filter(d=>FREE[num(d)]).map(d=>`<li><span>${Object.entries(FREE[num(d)]).map(([i,x])=>x.split('|')[1]||d.tl[i][1].replace(/（[^）]*）/g,'')).join('、')}</span><b><a href="#${d.id}">${d.n}</a></b></li>`).join('')}</ul><p class="note">冰島跟團的 2/7 到 2/11 沒有列，門票照旅行社的安排。美術館的特展要另外買票。</p></div>`;
 $('ways').innerHTML=`<h2 class="t">巴士、火車、地鐵怎麼分</h2>${quick}<div class="cd mt12"><h3>要先買票的只有這些</h3><ul class="cost">${[['2/5 雷恩高鐵','有座位號'],['2/5 聖米歇爾山巴士','保證有位'],['2/14、2/18 Eurostar','有座位號'],['2/17 劍橋火車','沒有劃位']].map(([a,b])=>`<li><span>${a}</span><b>${b}</b></li>`).join('')}</ul><p class="note">地鐵、RER、L 線、公車都是到站再刷，沒有對號座位。Navigo 週票例外，1/29 起先用手機買好最省事。</p><p class="note">最容易搞混：巴黎的單程票叫 Métro-Train-RER，這裡的 Train 只有近郊火車。去雷恩要另外買票。</p><p class="note">下面的照片是同類型的車，實際塗裝可能不同。</p></div><h2 class="t">巴黎和法國</h2>${MO.fr.map((x,i)=>modeCard(x,0,i)).join('')}<h2 class="t">倫敦和劍橋</h2>${MO.uk.map(x=>modeCard(x,1)).join('')}<h2 class="t">車站裡會看到的字</h2><div class="cd"><table class="sg"><thead><tr><th>中文</th><th>英文</th><th>法文</th></tr></thead><tbody translate="no">${SIGN.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="gn">依據：<a href="https://www.bonjour-ratp.fr/actualites/articles/tarifs-forfaits-navigo-tickets-2027/">RATP 2027 票價</a>、<a href="https://www.service-public.gouv.fr/particuliers/actualites/A18679?lang=en">法國政府公告</a>、<a href="https://www.sncf-connect.com/aide/le-placement-bord-des-trains">TGV 座位說明</a>、<a href="https://help.raileurope.com/article/44554-eurostar">Eurostar 座位</a>、<a href="https://keolis-armor.com/en/mKa-Book-your-ticket.html">Keolis 訂票</a></p>`;
 $('ways').addEventListener('click',e=>{const b=e.target.closest('[data-mo]');if(b)$('mo-'+b.dataset.mo).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'})});
 // 時間表每一段搭什麼：代號＋車票提醒
@@ -1562,7 +1579,7 @@ tl:d=>{const n=num(d),on=live(d),W=walk(d);return `<p class="tbar"><button type=
     by=buyCard(d,i),has=[bt&&'時刻表',wr&&'漫步路線',wy&&'看照片走',by&&'買菜清單',ml.length&&(ck(n,ml[0][1])?'怎麼煮':'菜單、別間'),cf.length&&'咖啡廳',tp&&'照片',sh.length&&'小店、超市',wk.length&&'步行路線'].filter(Boolean),
     chip=spots(n,((LN[n]||[])[i]||'').split('・').filter(z=>!(ml.length&&RX.includes(z))).join('・')),
     btn=has.length?`<button type="button" class="db" data-x="${i}" data-t="${has.join('、')}" aria-expanded="${o}" aria-controls="dx-${i}">${o?'收起':has.join('、')}</button>`:'';
-  return `${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<div>${GO[n][i-1].replace(/^\S+ /,'')}${chips(n,i-1)}</div></li>`:''}<li class="s${i===on?' on':''}${o?' op':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><div class="hx"><div><time>${x[0]}${must(d,x)?'<i class="mu">一定要搭上</i>':x[3]?'<i>固定班次</i>':''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1].replace(/（[^）]*）/g,z=>`<span class="te">${z}</span>`)}</h3></div>${tp?`<button type="button" class="thb" data-x="${i}" aria-label="打開照片：${PH[tp[0]][0]}">${img(tp[0])}</button>`:''}</div>${must(d,x)?`<p class="lt">${must(d,x)[5]}</p>`:''}${stay(n,i)}${x[2]?`<p>${x[2]}</p>`:''}${lcRow(n,i)}${ml.map(([,m,a])=>{const p=a.find(r=>r[8]),c=ck(n,m);return c?`<p class="fst"><b>今晚煮</b><span>${c.t}</span></p>`:`<p class="fst"><b>${m}首選</b><span translate="no">${p[0]}</span><small>${p[2]?p[2]+' 分，':''}${BKT[(BK[p[0]]||[0])[0]]}</small></p>`}).join('')}${cf.slice(0,1).map(c=>`<p class="fst"><b>想喝咖啡</b><span translate="no">${c[1]}</span><small>${c[3]} 分${cf.length>1?`，另有 ${cf.length-1} 間`:''}</small></p>`).join('')}${chip||btn?`<div class="pl">${chip}${btn}</div>`:''}${has.length?`<div class="dx" id="dx-${i}"${o?'':' hidden'}>${bt||''}${walkCard(wr)}${way(wy)}${pics(tp)}${by}${mealCard(d,i)}${cafeCard(d,i)}${shopCard(d,i)}${wk.map(wlink).join('')}</div>`:''}</li>`}).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
+  return `${i?`<li class="go">${ic(GO[n][i-1].split(' ')[0])}<div>${GO[n][i-1].replace(/^\S+ /,'')}${chips(n,i-1)}</div></li>`:''}<li class="s${i===on?' on':''}${o?' op':''}${i===d.tl.length-1?' z':''}" id="tl-${i}"><div class="hx"><div><time>${x[0]}${must(d,x)?'<i class="mu">一定要搭上</i>':x[3]?'<i>固定班次</i>':''}${free(n,i)?`<i class="fr">${free(n,i)}</i>`:''}${i===on?'<i class="on">現在</i>':''}</time><h3>${x[1].replace(/（[^）]*）/g,z=>`<span class="te">${z}</span>`)}</h3></div>${tp?`<button type="button" class="thb" data-x="${i}" aria-label="打開照片：${PH[tp[0]][0]}">${img(tp[0])}</button>`:''}</div>${must(d,x)?`<p class="lt">${must(d,x)[5]}</p>`:''}${stay(n,i)}${x[2]?`<p>${x[2]}</p>`:''}${lcRow(n,i)}${ml.map(([,m,a])=>{const p=a.find(r=>r[8]),c=ck(n,m);return c?`<p class="fst"><b>今晚煮</b><span>${c.t}</span></p>`:`<p class="fst"><b>${m}首選</b><span translate="no">${p[0]}</span><small>${p[2]?p[2]+' 分，':''}${BKT[(BK[p[0]]||[0])[0]]}</small></p>`}).join('')}${cf.slice(0,1).map(c=>`<p class="fst"><b>想喝咖啡</b><span translate="no">${c[1]}</span><small>${c[3]} 分${cf.length>1?`，另有 ${cf.length-1} 間`:''}</small></p>`).join('')}${chip||btn?`<div class="pl">${chip}${btn}</div>`:''}${has.length?`<div class="dx" id="dx-${i}"${o?'':' hidden'}>${bt||''}${walkCard(wr)}${way(wy)}${pics(tp)}${by}${mealCard(d,i)}${cafeCard(d,i)}${shopCard(d,i)}${wk.map(wlink).join('')}</div>`:''}</li>`}).join('')}</ol>${n>7&&n<12?'<p class="gn pad">車程是路況好、中途不停的估計，冬天會更久，以導遊安排為準。</p>':''}`},
 eat:d=>Object.entries(d.f).map(([m,a],j)=>`${ck(num(d),m)?`<section class="meal ckm"><h2>晚餐<small>在住宿煮</small></h2>${buyCard(d,COOK[num(d)].b)}${cookCard(num(d))}</div></section>`:''}<section class="meal"><h2>${ck(num(d),m)?'不想煮就在外面吃':m}<small>左右滑，共 ${a.length} 間</small></h2><div class="row" tabindex="0" aria-label="${m}的餐廳">${a.map((r,i)=>`<article class="r" id="eat-${j}-${i}">${r[8]?'<span class="pick">首選</span>':''}<header><div><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}</div>${r[2]?`<div class="sc"><b>${r[2]}</b>${r[3]}</div>`:''}</header>${book(r[0])}${RP[r[0]]?pics([RP[r[0]]]):''}${rec(r[4])}${menuCard(r[0],m)}<p class="k"><b>優</b><span>${r[5]}</span></p><p class="k x"><b>缺</b><span>${r[6]}</span></p>${r[7]||r[1]&&r[1]!=='車上餐車'?`<div class="ln">${r[1]==='車上餐車'?'':`<a href="${map(place(r,d,m))}">${ic('pin')}地圖</a>`}${OFF.test(r[7])?`<a href="${r[7]}">${ic('globe')}官網</a>`:''}</div>`:''}</article>`).join('')}</div></section>`).join('')+cafeRow(d)+glos(d),
 shop:d=>{const g=SH[num(d)],card=(r,k)=>`<article class="sh" id="shop-${k}"><h3 translate="no">${r[0]}</h3><p class="ad" translate="no">${r[1]}</p><p class="hr">${ic('clock')}${r[2]}</p><p>${r[3]}</p>${RP[r[0]]?pics([RP[r[0]]]):''}<a href="${map(r[0].split('、')[0]+' '+r[1]+' '+r[4])}" aria-label="在地圖打開 ${r[0]}">${ic('pin')}地圖</a></article>`;
 return [['附近超市',0,'cart'],['必逛小店',1,'shop']].map(([t,j,k])=>g[j].length?`<section class="shs"><h2>${ic(k)}${t}</h2>${g[j].map((r,i)=>card(r,j+'-'+i)).join('')}</section>`:'').join('')+'<p class="gn pad">時間是 2026 年 12 月底從網路查的，出發前用地圖再看一次。</p>'},
