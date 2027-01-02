@@ -192,9 +192,11 @@ nav::after{content:"";position:absolute;inset:auto 0 -11px;height:12px;pointer-e
 @media(prefers-reduced-motion:no-preference){.hero:hover .bow{animation:wig .5s}}
 @keyframes wig{30%{transform:translateX(-50%) rotate(5deg)}70%{transform:translateX(-50%) rotate(-9deg)}}
 .credit{max-width:1100px;margin:28px auto 0;font-size:14px;line-height:1.6;color:#6e3f4e;text-align:center}
+.oldv{position:fixed;z-index:60;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 24px);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 12px;min-height:52px;padding:8px 22px;border-radius:26px;background:#17294a;color:#fff;font-weight:700;font-size:16px;line-height:1.4;text-decoration:none;box-shadow:0 6px 20px rgba(23,41,74,.35)}.oldv b{color:#ffe574;text-decoration:underline;text-underline-offset:3px}@media print{.oldv{display:none}}
 </style>
 </head>
 <body>
+<a class="oldv" href="mobile/"><span>這是舊行程，不再更新</span><b>打開最新版</b></a>
 <header>
 <div class="in">
 <h1>巴黎冰島英國<wbr>每日行程</h1>
