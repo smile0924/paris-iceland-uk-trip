@@ -7,7 +7,7 @@
 <meta property="og:title" content="巴黎冰島英國集郵冊">
 <meta property="og:description" content="2/2 到 2/19，每天的時間、交通、門票和三餐">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e6f1fc">
+<meta name="theme-color" content="#93c5f3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@500;700;900&display=swap">
@@ -40,6 +40,13 @@ button,input{font:inherit;color:inherit}
 .st.big{--r:4px;--s:17px;padding:11px}
 
 /* 首頁 */
+.hero{background:var(--hero);padding:30px 18px 34px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:9px;background:radial-gradient(circle at 50% 100%,var(--bg) 7px,#0000 7.5px) 0 0/22px 9px round}
+.hero h1{font-size:clamp(40px,12.4vw,58px);line-height:1.08}
+.hero h1 span{display:block}
+.hero .top{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:10px;align-items:center}
+.hero .top>svg{width:112px;height:112px;color:#17468f}
+.hero .sub{margin-top:12px;font-weight:700}
 .next{background:var(--card);border-radius:24px;padding:18px;margin-top:18px}
 .next .n{display:inline-block;background:var(--lemon);border-radius:99px;padding:2px 14px;font-weight:900;margin-bottom:9px}
 .next h2{font-size:22px}.next p{margin-top:5px}.next dl{margin:12px 0 0;display:grid;gap:8px}.next dl div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px}.next dt{color:var(--ac);font-weight:900}.next dd{margin:0;font-weight:700}
@@ -204,7 +211,9 @@ button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disab
 <body>
 <main>
 <div class="view" id="home">
-<h1 class="sro">巴黎、冰島、英國行程</h1>
+<header class="hero"><div class="top"><div><h1><span>巴黎</span><span>冰島</span><span>英國</span></h1></div>
+<svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="35" stroke-width="2"/></g><path id="arc" d="M60 60m-42.500 0a42.500 42.500 0 1 1 85 0a42.500 42.500 0 1 1-85 0" fill="none"/><g fill="currentColor" font-weight="900" font-family="Chiron GoRound TC,Huninn,sans-serif"><text font-size="12"><textPath href="#arc" textLength="258">PARIS ・ ICELAND ・ LONDON ・ </textPath></text><text x="60" y="57" font-size="17" text-anchor="middle">2027</text><text x="60" y="76" font-size="17" text-anchor="middle">2 月</text></g></svg></div>
+<p class="sub">2 月 1 日晚上出發，2 月 20 日早上回到台北</p></header>
 <div class="pad"><div id="next"></div><a class="tz" href="#tz" id="tzc" aria-label="時差，打開說明"></a>
 <h2 class="t">一定要搭上的班次</h2><p>點一班，會打開那天的那一步。實際時間以你們訂到的票為準。</p><div id="must"></div>
 <h2 class="t">每天一張郵票</h2><p>點一張，就會打開那天的行程。</p><div id="alb"></div>
@@ -1619,7 +1628,7 @@ const infoTab=k=>{for(const b of $('itab').children){const y=b.dataset.s===k;b.s
 $('itab').addEventListener('click',e=>{const b=e.target.closest('button');if(b)infoTab(b.dataset.s)});infoTab('rec');
 const route=()=>{const sy=/^#sync=([\w.]*)$/.exec(location.hash);if(sy){getSync(sy[1]);history.replaceState(null,'',location.pathname+'#lists')}
   const sw=swiped,w=['#ways','#buzz','#tz'].includes(location.hash),h=w?'info':location.hash.slice(1),i=D.findIndex(d=>d.id===h),v=i>=0?'day':['tickets','lists','info'].includes(h)?h:'home',same=v==='day'&&!$('day').hidden;
-  for(const x of document.querySelectorAll('.view'))x.hidden=x.id!==v;document.querySelector('meta[name=theme-color]').content=v==='home'||v==='day'?'#e6f1fc':'#93c5f3';
+  for(const x of document.querySelectorAll('.view'))x.hidden=x.id!==v;document.querySelector('meta[name=theme-color]').content=v==='day'?'#e6f1fc':'#93c5f3';
   const k={home:0,day:1,tickets:2,lists:3,info:4}[v];[...$('nav').children].forEach((a,j)=>j===k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   if(v==='day')showDay(i);if(w)infoTab(location.hash==='#buzz'?'rec':'fee');
   if(!(same&&swiped))scrollTo({top:0,behavior:'instant'});if(w)$(location.hash.slice(1)).scrollIntoView({behavior:'instant'});swiped=false;
