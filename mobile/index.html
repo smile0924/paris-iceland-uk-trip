@@ -131,6 +131,7 @@ button,input{font:inherit;color:inherit}
 .bs h3{font-size:17px;line-height:1.4;display:flex;flex-wrap:wrap;column-gap:7px;align-items:baseline}.bs h3 small{font-size:14px;font-weight:700;color:var(--sub)}
 .bs .lt{display:inline-block;margin-top:3px;font-weight:900;font-size:15px}.bs.a .lt{background:var(--lemon);border-radius:10px;padding:2px 10px}.bs p{font-size:14.5px;color:var(--sub);margin-top:4px}
 .bs .ov{opacity:.5}.mor{margin-top:12px}.mor>summary{list-style:none;cursor:pointer;min-height:52px;display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:20px;padding:10px 18px;font-weight:900;line-height:1.4}.mor>summary::-webkit-details-marker{display:none}.mor>summary::after{content:"";margin-left:auto;flex:none;width:9px;height:9px;border:solid var(--ac);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-2px,-2px)}.mor[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}.mt12{margin-top:12px}
+.tz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--card);border-radius:24px;padding:13px 8px;margin-top:12px;color:var(--ink);text-decoration:none;text-align:center;line-height:1.35}.tz span{display:block;font-size:14px;color:var(--sub);font-weight:700}.tz b{display:block;font-size:20px;font-weight:900;color:var(--ac);font-variant-numeric:tabular-nums}.tz i{display:block;font-style:normal;font-size:14px;font-weight:700}.tz>div+div{border-left:2px dotted var(--line)}
 /* 下雨怎麼辦 */
 .rn{margin:0 18px 16px}.rh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.rn>summary .ic{flex:none;width:32px;height:32px}.rn>summary small{display:block;font-size:14.5px;font-weight:700;color:var(--sub);line-height:1.4}.rn>div{background:var(--card);border-radius:24px;padding:16px 18px;margin-top:8px;display:grid;gap:14px;font-size:16px;line-height:1.55}
 .rn h3{font-size:18px;line-height:1.4;display:inline-block;border-radius:12px;padding:3px 12px;margin:0 0 6px -4px;background:var(--soft)}.rn .r1 h3{background:var(--lemon)}.rn ol{list-style:none;margin:6px 0 0;padding:0}.rn ol li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:4px 10px;padding:11px 0;border-top:2px dotted var(--line)}.rn time{font-weight:900;font-size:15px;color:var(--ac);line-height:1.6}.rn h4{font-size:17px;font-weight:900;line-height:1.4}.rn li a,.vg a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:900;font-size:15px;text-decoration:none}.rn li .rh a{margin:-10px 0 -8px}.rn li a .ic,.vg .ic{width:20px;height:20px}.rn .li{margin-top:4px;font-size:15.5px}
@@ -204,7 +205,7 @@ button.left{width:100%;border:0;text-align:left;cursor:pointer}button.left:disab
 <main>
 <div class="view" id="home">
 <h1 class="sro">巴黎、冰島、英國行程</h1>
-<div class="pad"><div id="next"></div>
+<div class="pad"><div id="next"></div><a class="tz" href="#tz" id="tzc" aria-label="時差，打開說明"></a>
 <h2 class="t">一定要搭上的班次</h2><p>點一班，會打開那天的那一步。實際時間以你們訂到的票為準。</p><div id="must"></div>
 <h2 class="t">每天一張郵票</h2><p>點一張，就會打開那天的行程。</p><div id="alb"></div>
 <h2 class="t">天氣和小提醒</h2><ul class="tips" id="tips"></ul><p class="credit">照片作者：Diego Delso、DXR、Eric Kilby 等 186 位，取自維基共享資源，已裁切縮小。<a href="../credits.html">完整名單</a></p></div>
@@ -1258,6 +1259,10 @@ const nextCard=()=>{
   if(goDays<-18)return '<div class="next"><span class="n">旅程結束</span><h2>平安回到台北了</h2><p>點下面的郵票，可以回去看每一天。</p></div>';
   const f=FLY[0];return `<div class="next"><span class="n">${goDays>0?`再 ${goDays} 天出發`:'今天晚上出發'}</span><h2>第一站：桃園機場飛巴黎</h2><dl><div><dt>${f[1].split(' ')[0]} 20:00</dt><dd>最晚到桃園機場第 2 航廈</dd></div><div><dt>${f[4]}</dt><dd>${f[8]} ${f[9]} 起飛</dd></div></dl><a class="btn" href="#tickets">看登機證</a></div>`};
 $('next').innerHTML=nextCard();
+// 時差：四個地方現在幾點，2 月都是冬令時間
+const TZ=[['台灣','Asia/Taipei','現在'],['巴黎','Europe/Paris','慢 7 小時'],['冰島','Atlantic/Reykjavik','慢 8 小時'],['倫敦','Europe/London','慢 8 小時']];
+const clocks=()=>{$('tzc').innerHTML=TZ.map(([n,z,t])=>`<div><span>${n}</span><b>${new Intl.DateTimeFormat('en-GB',{timeZone:z,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date())}</b><i>${t}</i></div>`).join('')};
+clocks();setInterval(clocks,20000);
 const WIDE={2:'notredame',12:'arc',14:'ben2'}; // 每一段的第一張郵票比較寬，換成橫的照片
 const LEGS=[['巴黎','2/2 到 2/6',0,5],['冰島','2/7 到 2/11',5,10],['再回巴黎','2/12 到 2/13',10,12],['英國','2/14 到 2/18',12,17],['回家','2/19',17,18]];
 $('alb').innerHTML=LEGS.map(([n,r,a,b])=>`<section class="${leg(D[a])}"><div class="leg"><h3>${n}</h3><span>${r}</span></div><div class="alb">${D.slice(a,b).map((d,j)=>`<a class="st${num(d)===TODAY?' now':''}${j?'':b-a===1?' w3':' w2'}" href="#${d.id}">${j?img(HP[num(d)],1):img(WIDE[num(d)]||HP[num(d)])}<b>${d.n}<i>${wk(d)}</i></b><span>${d.t}</span></a>`).join('')}</div></section>`).join('');
@@ -1548,7 +1553,7 @@ const toNow=()=>$('tl-'+live(D[cur])).scrollIntoView({block:'start',behavior:'in
 const mark=()=>{if($('day').hidden||seg!=='tl')return;const on=live(D[cur]);document.querySelectorAll('#body .tl .s').forEach((e,i)=>{const t=e.querySelector('time'),b=t.querySelector('.on');e.classList.toggle('on',i===on);if(i!==on)b?.remove();else if(!b)t.insertAdjacentHTML('beforeend','<i class="on">現在</i>')})};
 const tick=()=>{const t=new Date();if(t.toDateString()!==T0.toDateString()){if(navigator.onLine||navigator.serviceWorker?.controller)location.reload();return}
   const m=t.getHours()*60+t.getMinutes();if(m===MIN)return;MIN=m;if(TODAY){$('next').innerHTML=nextCard();mark()}};
-setInterval(tick,20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
+setInterval(tick,20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){clocks();tick()}});
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-eat]');if(b){showSeg('eat');$('eat-'+b.dataset.eat+'-0').closest('.meal').scrollIntoView({block:'start',behavior:'instant'})}});
 let tm,swiped=false;
 $('deck').addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{if($('day').hidden)return;const i=Math.round($('deck').scrollLeft/step());if(i!==cur&&D[i]){swiped=true;location.replace('#'+D[i].id)}},130)},{passive:true});
